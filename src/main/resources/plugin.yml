@@ -1,6 +1,6 @@
 name: KitPvP
 author: Cervinakuy
-main: com.planetgallium.kitpvp.Game
+main: ltd.pulsar.kitpvp.Game
 version: ${project.version}
 description: The ultimate all-in-one KitPvP plugin.
 website: https://www.spigotmc.org/resources/27107/
