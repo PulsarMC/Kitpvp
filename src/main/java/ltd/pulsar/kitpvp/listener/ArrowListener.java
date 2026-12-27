@@ -6,6 +6,7 @@ import ltd.pulsar.kitpvp.util.Resource;
 import ltd.pulsar.kitpvp.util.Toolkit;
 import org.bukkit.Material;
 import org.bukkit.entity.Arrow;
+import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
@@ -24,12 +25,26 @@ public class ArrowListener implements Listener {
 
    @EventHandler
    public void onArrowHit(EntityDamageByEntityEvent e) {
-      if (Toolkit.inArena(e.getEntity()) && e.getEntity() instanceof Player && e.getDamager() instanceof Arrow) {
+      if (e.isCancelled() || !Toolkit.inArena(e.getEntity()) || !(e.getDamager() instanceof Arrow)) {
+         return;
+      }
+
+      Arrow arrow = (Arrow)e.getDamager();
+      if (e.getEntity() instanceof LivingEntity && arrow.getFireTicks() > 0) {
+         LivingEntity target = (LivingEntity)e.getEntity();
+         if (!(target instanceof Player)
+            || !this.config.getBoolean("Arena.NoKitProtection")
+            || this.plugin.getArena().getKits().playerHasKit(target.getName())) {
+            target.setFireTicks(Math.max(target.getFireTicks(), 100));
+         }
+      }
+
+      if (e.getEntity() instanceof Player) {
          Player damagedPlayer = (Player)e.getEntity();
-         Arrow arrow = (Arrow)e.getDamager();
          if (arrow.getShooter() != null && arrow.getShooter() instanceof Player) {
             Player shooter = (Player)arrow.getShooter();
             if (!damagedPlayer.getName().equals(shooter.getName())) {
+               this.plugin.getArena().getHitCache().put(damagedPlayer.getName(), shooter.getName());
                this.doArrowHitMessageIfEnabled(shooter, damagedPlayer);
                this.doArrowReturnIfEnabled(shooter, damagedPlayer);
             }

@@ -18,6 +18,7 @@ import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.entity.Egg;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.EntityType;
+import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.entity.Snowball;
 import org.bukkit.entity.TNTPrimed;
@@ -344,25 +345,52 @@ public class ItemListener implements Listener {
 
    @EventHandler
    public void onProjectileHitsEntity(EntityDamageByEntityEvent e) {
-      if (e.getEntity() instanceof Player && e.getCause() == DamageCause.PROJECTILE) {
-         if (e.getDamager() instanceof Snowball) {
-            Player damagedPlayer = (Player)e.getEntity();
-            Snowball snowball = (Snowball)e.getDamager();
-            this.hitBySnowball(damagedPlayer, snowball);
-         } else if (e.getDamager() instanceof Egg) {
-            Player damagedPlayer = (Player)e.getEntity();
-            Egg egg = (Egg)e.getDamager();
-            this.hitByEgg(damagedPlayer, egg);
-         }
+      if (e.isCancelled() || e.getCause() != DamageCause.PROJECTILE) {
+         return;
+      }
+
+      if (e.getDamager() instanceof Snowball && e.getEntity() instanceof LivingEntity) {
+         LivingEntity target = (LivingEntity)e.getEntity();
+         Snowball snowball = (Snowball)e.getDamager();
+         this.hitBySnowball(e, target, snowball);
+      } else if (e.getDamager() instanceof Egg && e.getEntity() instanceof Player) {
+         Player damagedPlayer = (Player)e.getEntity();
+         Egg egg = (Egg)e.getDamager();
+         this.hitByEgg(damagedPlayer, egg);
       }
    }
 
-   private void hitBySnowball(Player damagedPlayer, Snowball snowball) {
-      if (snowball.getCustomName() != null
-         && snowball.getCustomName().equals("bullet")
-         && Toolkit.inArena(damagedPlayer)
-         && this.arena.getKits().playerHasKit(damagedPlayer.getName())) {
-         damagedPlayer.damage(4.5);
+   private void hitBySnowball(EntityDamageByEntityEvent e, LivingEntity target, Snowball snowball) {
+      if (!Toolkit.inArena(target)) {
+         return;
+      }
+
+      if (target instanceof Player) {
+         Player damagedPlayer = (Player)target;
+         if (this.config.getBoolean("Arena.NoKitProtection") && !this.arena.getKits().playerHasKit(damagedPlayer.getName())) {
+            e.setCancelled(true);
+            return;
+         }
+
+         if (snowball.getShooter() instanceof Player) {
+            Player shooter = (Player)snowball.getShooter();
+            if (!damagedPlayer.getName().equals(shooter.getName())) {
+               this.arena.getHitCache().put(damagedPlayer.getName(), shooter.getName());
+            }
+         }
+      }
+
+      if (snowball.getCustomName() != null && snowball.getCustomName().equals("bullet")) {
+         e.setDamage(4.5);
+      } else if (snowball.getItem() != null
+         && snowball.getItem().hasItemMeta()
+         && snowball.getItem().getItemMeta().hasDisplayName()
+         && snowball.getItem().getItemMeta().getDisplayName().contains("Frost Snowballs")) {
+         e.setDamage(2.5);
+         target.addPotionEffect(new PotionEffect(PotionEffectType.SLOWNESS, 40, 1));
+         target.setFreezeTicks(Math.max(target.getFreezeTicks(), 80));
+      } else if (snowball.getShooter() instanceof Player) {
+         e.setDamage(1.5);
       }
    }
 
@@ -418,9 +446,9 @@ public class ItemListener implements Listener {
    }
 
    private int getItemByMeta(Material type, String displayName, Player p) {
-      int inventorySize = Toolkit.versionToNumber() == 18 ? 39 : 45;
+      int inventorySize = p.getInventory().getSize();
 
-      for (int i = 0; i <= inventorySize; i++) {
+      for (int i = 0; i < inventorySize; i++) {
          ItemStack item = p.getInventory().getItem(i);
          if (item != null && item.getType() == type && Toolkit.hasMatchingDisplayName(item, displayName)) {
             return i;
