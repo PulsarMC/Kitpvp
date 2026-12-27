@@ -1,0 +1,79 @@
+Kit:
+  Permission: kp.kit.poseidon
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&bPoseidon''s Crown'
+      Material: DIAMOND_HELMET
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        aquatic: 1
+        ward: 2
+    Chestplate:
+      Name: '&bPoseidon''s Tunic'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 0
+        Green: 170
+        Blue: 200
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        angelic: 2
+        armored: 1
+    Leggings:
+      Name: '&bPoseidon''s Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 0
+        Green: 150
+        Blue: 190
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 1
+    Boots:
+      Name: '&bPoseidon''s Striders'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 0
+        Green: 170
+        Blue: 200
+      Enchantments:
+        PROTECTION: 2
+        DEPTH_STRIDER: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        waterwalker: 1
+        aqua: 2
+        gears: 1
+  Items:
+    0:
+      Name: '&b&lTrident of the Depths'
+      Material: TRIDENT
+      Enchantments:
+        LOYALTY: 3
+        IMPALING: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        poseidon: 2
+        strife: 2
+        impact: 2
+        deadshot: 2
+        chaos: 1
+    1:
+      Name: '&bTidal Surge &7(Right Click)'
+      Material: HEART_OF_THE_SEA
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -18,10 +18,11 @@ Items:
     BungeeCord:
       Server: Hub
       Enabled: false
-    Commands: []
+    Commands:
+    - 'console: spawn %player%'
 Chat:
   Format: '%level% &e%player% &f%message%'
-  Enabled: true
+  Enabled: false
 Combat:
   HitSound:
     Sound: BLAZE_HIT
@@ -32,7 +33,8 @@ Combat:
     Enabled: true
   ArrowReturn:
     ItemName: '&eReturnable Arrow'
-    NoSpace: '%prefix% &cYou must have at least one slot open in your inventory for you to receive your arrow for your successful shot.'
+    NoSpace: '%prefix% &cYou must have at least one slot open in your inventory for
+      you to receive your arrow for your successful shot.'
     Enabled: true
     Count: 2
 Kill:
@@ -102,7 +104,7 @@ Storage:
 Arena:
   ClearPotionEffectsOnJoin: true
   ClearInventoryOnJoin: true
-  ClearInventoryOnLeave: false
+  ClearInventoryOnLeave: true
   ClearInventoryOnRespawn: true
   ClearInventoryOnKit: true
   ClearKitOnCommandSpawn: true
@@ -112,17 +114,17 @@ Arena:
   PreventHunger: true
   PreventItemDurabilityDamage: false
   PreventChestOpen: true
-  PreventFallDamage: false
+  PreventFallDamage: true
   PreventDeathDrops: true
   PreventArenaSignUseWithKit: true
   KeepWeatherAtSunny: true
   GiveItemsOnClear: true
   GiveItemsOnRespawn: true
-  GiveItemsOnJoin: true
+  GiveItemsOnJoin: false
   NoKitProtection: true
   FancyDeath: true
   ResetKillStreakOnLeave: true
-  ToSpawnOnJoin: true
+  ToSpawnOnJoin: false
   DeathParticles: true
   AbilitiesRequireKit: true
   AddOverflowItemsOnKit: true
@@ -133,3 +135,84 @@ Other:
 Spawn:
   Time: 5
   Enabled: true
+Arenas:
+  ashkitpvp3:
+    '1':
+      World: ashkitpvp3
+      X: -76
+      Y: 38
+      Z: -63
+      Yaw: 180.0
+      Pitch: 0.0
+  baldy:
+    '1':
+      World: baldy
+      X: 111
+      Y: 25
+      Z: -95
+      Yaw: 0.0
+      Pitch: 0.0
+  blue_tree:
+    '1':
+      World: blue_tree
+      X: 70
+      Y: 15
+      Z: 51
+      Yaw: 0.0
+      Pitch: 0.0
+  moisty:
+    '1':
+      World: moisty
+      X: 799
+      Y: 139
+      Z: 19
+      Yaw: 0.0
+      Pitch: 0.0
+  monument:
+    '1':
+      World: monument
+      X: 60
+      Y: 34
+      Z: -28
+      Yaw: 180.0
+      Pitch: 0.0
+  munchy:
+    '1':
+      World: munchy
+      X: 0
+      Y: 65
+      Z: 0
+      Yaw: 0.0
+      Pitch: 0.0
+  onlyhit:
+    '1':
+      World: onlyhit
+      X: -350
+      Y: 128
+      Z: -109
+      Yaw: -90.0
+      Pitch: 0.0
+  peaks:
+    '1':
+      World: peaks
+      X: 5
+      Y: -42
+      Z: -41
+      Yaw: 90.0
+      Pitch: 0.0
+  sumo:
+    '1':
+      World: sumo
+      X: -55
+      Y: 75
+      Z: 87
+      Yaw: 0.0
+      Pitch: 0.0
+  sunflower:
+    '1':
+      World: sunflower
+      X: 118
+      Y: 52
+      Z: 111
+      Yaw: 90.0
+      Pitch: 0.0

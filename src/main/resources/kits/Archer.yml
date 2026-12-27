@@ -2,27 +2,58 @@ Kit:
   Permission: kp.kit.archer
   Cooldown: 0
   Level: 0
+  Health: 20
 Inventory:
   Armor:
     Helmet:
       Name: '&7Archer Helmet'
       Material: CHAINMAIL_HELMET
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        glowing: 1
     Chestplate:
       Name: '&7Archer Chestplate'
       Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        arrowdeflect: 2
     Leggings:
       Name: '&7Archer Leggings'
       Material: CHAINMAIL_LEGGINGS
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
     Boots:
       Name: '&7Archer Boots'
       Material: CHAINMAIL_BOOTS
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+        springs: 1
   Items:
     0:
       Name: '&aArcher''s Sword'
       Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        forcefield: 2
     1:
       Name: '&aArcher''s Bow'
       Material: BOW
+      Enchantments:
+        POWER: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        sniper: 2
+        piercing: 2
+        snare: 1
+        striker: 1
     2:
       Name: '&aFire Arrows &cOFF &7(Right Click)'
       Material: SLIME_BALL
@@ -35,5 +66,5 @@ Inventory:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
     Fill:
-      Name: '&aRegenerative Soup &7(Right Click)'
-      Material: MUSHROOM_SOUP
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

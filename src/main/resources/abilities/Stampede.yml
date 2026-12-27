@@ -4,21 +4,21 @@ Activator:
 Cooldown:
   Cooldown: '60S'
 Message:
-  Message: '%prefix% &7You have used your ability.'
+  Message: '%prefix% &7You have activated &bStampede&7!'
 Sound:
-  Sound: HORSE_ANGRY
-  Pitch: 0
+  Sound: ENTITY_HORSE_ANGRY
+  Pitch: 1
   Volume: 1
 Effects:
   SPEED:
-    Level: 3
-    Duration: 5
+    Amplifier: 3
+    Duration: 6
   REGENERATION:
-    Level: 3
-    Duration: 5
-  INCREASE_DAMAGE:
-    Level: 2
-    Duration: 5
+    Amplifier: 2
+    Duration: 6
+  STRENGTH:
+    Amplifier: 2
+    Duration: 6
   NIGHT_VISION:
-    Level: 1
-    Duration: 5
+    Amplifier: 1
+    Duration: 6

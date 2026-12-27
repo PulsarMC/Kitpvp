@@ -1,0 +1,21 @@
+Activator:
+  Name: '&bGlacial Armor &7(Right Click)'
+  Material: PACKED_ICE
+Cooldown:
+  Cooldown: '40S'
+Message:
+  Message: '%prefix% &bFrost encases your armor!'
+Sound:
+  Sound: BLOCK_GLASS_BREAK
+  Pitch: 1
+  Volume: 1
+Effects:
+  RESISTANCE:
+    Amplifier: 2
+    Duration: 8
+  ABSORPTION:
+    Amplifier: 2
+    Duration: 10
+  REGENERATION:
+    Amplifier: 1
+    Duration: 6

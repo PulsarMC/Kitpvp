@@ -1,0 +1,86 @@
+Kit:
+  Permission: kp.kit.marksman
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&2Marksman Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 35
+        Green: 110
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        glowing: 1
+    Chestplate:
+      Name: '&2Marksman Vest'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        arrowdeflect: 2
+    Leggings:
+      Name: '&2Marksman Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 35
+        Green: 110
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&2Marksman Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 35
+        Green: 110
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 2
+  Items:
+    0:
+      Name: '&a&lViper Crossbow'
+      Material: CROSSBOW
+      Enchantments:
+        QUICK_CHARGE: 2
+        MULTISHOT: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        marksman: 3
+        frenzy: 2
+        missile: 2
+        virus: 1
+        perish: 1
+    1:
+      Name: '&aMarksman''s Blade'
+      Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        forcefield: 2
+        distance: 1
+    2:
+      Name: '&aEagle Eye &7(Right Click)'
+      Material: AMETHYST_SHARD
+    7:
+      Name: '&aMarksman''s Bolts'
+      Material: ARROW
+      Amount: 48
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

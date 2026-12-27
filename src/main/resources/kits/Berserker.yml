@@ -1,0 +1,71 @@
+Kit:
+  Permission: kp.kit.berserker
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&cBerserker Helm'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 160
+        Green: 20
+        Blue: 20
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        overload: 1
+    Chestplate:
+      Name: '&cBerserker Harness'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 130
+        Green: 15
+        Blue: 15
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        reflect: 2
+        chunky: 1
+    Leggings:
+      Name: '&cBerserker Greaves'
+      Material: IRON_LEGGINGS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ragdoll: 2
+    Boots:
+      Name: '&cBerserker Boots'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&c&lGorehowl Battleaxe'
+      Material: IRON_AXE
+      Enchantments:
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        barbarian: 2
+        bleed: 3
+        bluntforce: 2
+        cleave: 2
+        berserk: 2
+        reaper: 1
+    1:
+      Name: '&cBloodlust &7(Right Click)'
+      Material: REDSTONE
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

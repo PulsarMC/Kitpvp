@@ -1,0 +1,21 @@
+Activator:
+  Name: '&5Soul Surge &7(Right Click)'
+  Material: FIRE_CHARGE
+Cooldown:
+  Cooldown: '35S'
+Message:
+  Message: '%prefix% &5Dark energy surges through you!'
+Sound:
+  Sound: ENTITY_WITHER_SHOOT
+  Pitch: 1
+  Volume: 1
+Effects:
+  SPEED:
+    Amplifier: 2
+    Duration: 8
+  STRENGTH:
+    Amplifier: 1
+    Duration: 8
+  REGENERATION:
+    Amplifier: 1
+    Duration: 6

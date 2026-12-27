@@ -2,6 +2,7 @@ Kit:
   Permission: kp.kit.trickster
   Level: 0
   Cooldown: 0
+  Health: 20
 Inventory:
   Armor:
     Helmet:
@@ -12,12 +13,19 @@ Inventory:
         Green: 156
         Blue: 156
       Enchantments:
-        thorns: 1
+        THORNS: 1
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        smokebomb: 1
     Chestplate:
-      Material: DIAMOND_CHESTPLATE
       Name: '&7Trickster Chestplate'
+      Material: DIAMOND_CHESTPLATE
       Enchantments:
-        thorns: 1
+        THORNS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        trickster: 3
     Leggings:
       Name: '&7Trickster Leggings'
       Material: LEATHER_LEGGINGS
@@ -26,7 +34,12 @@ Inventory:
         Green: 156
         Blue: 156
       Enchantments:
-        thorns: 1
+        THORNS: 1
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+        ragdoll: 2
     Boots:
       Name: '&7Trickster Boots'
       Material: LEATHER_BOOTS
@@ -35,16 +48,29 @@ Inventory:
         Green: 156
         Blue: 156
       Enchantments:
-        thorns: 1
+        THORNS: 1
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
   Items:
     0:
       Name: '&7Trickster''s Sword'
       Material: STONE_SWORD
       Enchantments:
-        knockback: 2
+        KNOCKBACK: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        confuse: 2
+        blind: 1
     1:
       Name: '&7Trickster''s Fishing Rod'
       Material: FISHING_ROD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        snap: 2
+        poisonedhook: 1
     2:
       Name: '&aSwitcher Pellets &7(Right Click)'
       Material: EGG
@@ -53,5 +79,5 @@ Inventory:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
     Fill:
-      Name: '&aRegenerative Soup &7(Right Click)'
-      Material: MUSHROOM_SOUP
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

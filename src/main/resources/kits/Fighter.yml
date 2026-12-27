@@ -2,24 +2,50 @@ Kit:
   Permission: kp.kit.fighter
   Cooldown: 0
   Level: 0
+  Health: 20
 Inventory:
   Armor:
     Helmet:
       Name: '&7Fighter Helmet'
       Material: IRON_HELMET
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 1
     Chestplate:
       Name: '&7Fighter Chestplate'
       Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 1
+        angelic: 1
     Leggings:
       Name: '&7Fighter Leggings'
       Material: IRON_LEGGINGS
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        swordsman: 1
     Boots:
       Name: '&7Fighter Boots'
       Material: IRON_BOOTS
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
   Items:
     0:
       Name: '&aFighter''s Sword'
       Material: IRON_SWORD
+      Enchantments:
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        critical: 1
+        rebound: 1
+        featherweight: 1
     1:
       Name: '&aHealth Pack &7(Right Click)'
       Material: ENDER_CHEST
@@ -27,5 +53,5 @@ Inventory:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
     Fill:
-      Name: '&aRegenerative Soup &7(Right Click)'
-      Material: MUSHROOM_SOUP
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

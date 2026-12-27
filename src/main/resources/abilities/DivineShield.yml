@@ -1,0 +1,21 @@
+Activator:
+  Name: '&eDivine Shield &7(Right Click)'
+  Material: SUNFLOWER
+Cooldown:
+  Cooldown: '45S'
+Message:
+  Message: '%prefix% &eA Divine Shield surrounds you!'
+Sound:
+  Sound: ITEM_TOTEM_USE
+  Pitch: 1
+  Volume: 1
+Effects:
+  ABSORPTION:
+    Amplifier: 3
+    Duration: 12
+  REGENERATION:
+    Amplifier: 2
+    Duration: 8
+  RESISTANCE:
+    Amplifier: 1
+    Duration: 8

@@ -4,20 +4,19 @@
 
 Menu:
   General:
-    Title: 'Kits'
+    Title: Kits
     Size: 54
   Items:
-    10:
+    '10':
       Name: '&a&lFighter Kit'
       Material: IRON_CHESTPLATE
       Lore:
       - '&6Ability: &7Rechargeable Health Pack'
+      - '&dEnchants: &7Critical, Rebound, Featherweight,'
+      - '&7Armored, Angelic, Ward, Swordsman, Gears'
       - ' '
-      - '&7- Iron Sword'
-      - '&7- Iron Helmet'
-      - '&7- Iron Chestplate'
-      - '&7- Iron Leggings'
-      - '&7- Iron Boots'
+      - '&7- Iron Sword (Sharpness I)'
+      - '&7- Full Iron Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -26,19 +25,16 @@ Menu:
         - 'player: kp kit Fighter'
         Right-Click:
         - 'player: kp preview Fighter'
-    11:
+    '11':
       Name: '&a&lArcher Kit'
       Material: BOW
       Lore:
       - '&6Ability: &710 Fire Arrows'
+      - '&dEnchants: &7Sniper, Piercing, Snare, Striker,'
+      - '&7Forcefield, Arrow Deflect, Dodge, Gears'
       - ' '
-      - '&7- Stone Sword'
-      - '&7- Bow'
-      - '&7- 64 Arrows'
-      - '&7- Chain Helmet'
-      - '&7- Chain Chestplate'
-      - '&7- Chain Leggings'
-      - '&7- Chain Boots'
+      - '&7- Bow (Power II) + 64 Arrows'
+      - '&7- Stone Sword + Chainmail Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -47,17 +43,16 @@ Menu:
         - 'player: kp kit Archer'
         Right-Click:
         - 'player: kp preview Archer'
-    12:
+    '12':
       Name: '&a&lTank Kit'
-      Material: DIAMOND
+      Material: DIAMOND_CHESTPLATE
       Lore:
       - '&6Ability: &7Rechargeable Speed Boost'
+      - '&dEnchants: &7Chunky, Armored, Overload, Heavy,'
+      - '&7Tank, Reflect, Block, Paralyze, Exalted'
       - ' '
       - '&7- Iron Sword'
-      - '&7- Diamond Helmet'
-      - '&7- Diamond Chestplate'
-      - '&7- Diamond Leggings'
-      - '&7- Diamond Boots'
+      - '&7- Diamond/Iron Heavy Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -66,20 +61,16 @@ Menu:
         - 'player: kp kit Tank'
         Right-Click:
         - 'player: kp preview Tank'
-    13:
+    '13':
       Name: '&a&lSoldier Kit'
-      Material: ARROW
+      Material: IRON_HOE
       Lore:
-      - '&6Ability: &7Gun with 5 ammo'
+      - '&6Ability: &7Gun with 5 Ammo'
+      - '&dEnchants: &7Explosive, Piercing, Berserk,'
+      - '&7Sharpness Hook, Snap, Arrow Deflect, Ward'
       - ' '
-      - '&7- Stone Sword'
-      - '&7- Bow'
-      - '&7- 32 Arrows'
-      - '&7- Fishing Rod'
-      - '&7- Leather Helmet'
-      - '&7- Chain Chestplate'
-      - '&7- Leather Leggings'
-      - '&7- Leather Boots'
+      - '&7- Iron Sword + Bow + Fishing Rod'
+      - '&7- Leather/Chain Tactical Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -88,18 +79,16 @@ Menu:
         - 'player: kp kit Soldier'
         Right-Click:
         - 'player: kp preview Soldier'
-    14:
+    '14':
       Name: '&a&lBomber Kit'
       Material: TNT
       Lore:
-      - '&6Ability: &73 TNT Trails'
+      - '&6Ability: &73 TNT Trails + 16 Throwable TNT'
+      - '&dEnchants: &7Infernal, Creeper Armor, Molten,'
+      - '&7Explosive Demise, Rocket Escape'
       - ' '
-      - '&7- Iron Sword'
-      - '&7- 16 TNT'
-      - '&7- Leather Helmet'
-      - '&7- Leather Chestplate'
-      - '&7- Leather Leggings'
-      - '&7- Leather Boots'
+      - '&7- Iron Sword + Permanent Speed II'
+      - '&7- Blast-Protected Leather Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -108,17 +97,16 @@ Menu:
         - 'player: kp kit Bomber'
         Right-Click:
         - 'player: kp preview Bomber'
-    15:
-      Name: '&a&lKangaroo Kit'
-      Material: SADDLE
+    '15':
+      Name: '&6&lKangaroo Kit'
+      Material: MACE
       Lore:
-      - '&6Ability: &73 Launchers'
+      - '&6Ability: &710 Launchers'
+      - '&dEnchants: &7Jelly Legs, Springs, Aegis, Plummet,'
+      - '&7Launch, Featherweight, Density II, Wind Burst'
       - ' '
-      - '&7- Iron Sword'
-      - '&7- Leather Helmet'
-      - '&7- Leather Chestplate'
-      - '&7- Leather Leggings'
-      - '&7- Leather Boots'
+      - '&7- Kangaroo''s Mace + Iron Sword'
+      - '&7- Reinforced Leather Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -127,18 +115,16 @@ Menu:
         - 'player: kp kit Kangaroo'
         Right-Click:
         - 'player: kp preview Kangaroo'
-    16:
-      Name: '&a&lWarper Kit'    
+    '16':
+      Name: '&a&lWarper Kit'
       Material: ENDER_PEARL
       Lore:
-      - '&6Ability: &73 Teleporters'
+      - '&6Ability: &73 Teleporters + 4 Ender Pearls'
+      - '&dEnchants: &7Magnet, Double Strike, Confuse,'
+      - '&7Trickster, Disappear, Dodge, Gears'
       - ' '
       - '&7- Iron Sword'
-      - '&7- 4 Ender Pearls'
-      - '&7- Leather Helmet'
-      - '&7- Leather Chestplate'
-      - '&7- Leather Leggings'
-      - '&7- Leather Boots'
+      - '&7- Shadow Leather Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -147,18 +133,16 @@ Menu:
         - 'player: kp kit Warper'
         Right-Click:
         - 'player: kp preview Warper'
-    19:
+    '19':
       Name: '&a&lWitch Kit'
       Material: BREWING_STAND
-      Slot: 19
       Lore:
-      - '&6Ability: &7Infinite Potions'
+      - '&6Ability: &7Infinite Potion Switcher'
+      - '&dEnchants: &7Poison, Confuse, Famine,'
+      - '&7Poisoned, Voodoo, Wither, Angelic'
       - ' '
       - '&7- Iron Sword'
-      - '&7- Leather Helmet'
-      - '&7- Leather Chestplate'
-      - '&7- Leather Leggings'
-      - '&7- Leather Boots'
+      - '&7- Alchemist Leather Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -167,17 +151,16 @@ Menu:
         - 'player: kp kit Witch'
         Right-Click:
         - 'player: kp preview Witch'
-    20:
+    '20':
       Name: '&a&lNinja Kit'
       Material: NETHER_STAR
       Lore:
       - '&6Ability: &73 Vanish Stars'
+      - '&dEnchants: &7Blind, Critical, Double Strike,'
+      - '&7Smoke Bomb, Disappear, Dodge, Gears'
       - ' '
-      - '&7- Wooden Sword'
-      - '&7- Leather Helmet'
-      - '&7- Chain Chestplate'
-      - '&7- Chain Leggings'
-      - '&7- Chain Boots'
+      - '&7- Iron Sword (Sharpness I) + Speed I'
+      - '&7- Shadow Chainmail Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -186,17 +169,16 @@ Menu:
         - 'player: kp kit Ninja'
         Right-Click:
         - 'player: kp preview Ninja'
-    21:
-      Name: '&a&lThunderbolt Kit'
-      Material: BLAZE_POWDER
+    '21':
+      Name: '&e&lThunderbolt Kit'
+      Material: BLAZE_ROD
       Lore:
       - '&6Ability: &73 Lightning Strikes'
+      - '&dEnchants: &7Thunderlord, Deranged, Strike,'
+      - '&7Paralyze, Shockwave, Convulse, Reflect'
       - ' '
-      - '&7- Golden Sword'
-      - '&7- Leather Helmet'
-      - '&7- Golden Chestplate'
-      - '&7- Golden Leggings'
-      - '&7- Golden Boots'
+      - '&7- Golden Sword (Sharpness III)'
+      - '&7- Storm Gold Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -205,17 +187,16 @@ Menu:
         - 'player: kp kit Thunderbolt'
         Right-Click:
         - 'player: kp preview Thunderbolt'
-    22:
-      Name: '&a&lVampire Kit'
-      Material: FERMENTED_SPIDER_EYE
+    '22':
+      Name: '&c&lVampire Kit'
+      Material: GHAST_TEAR
       Lore:
-      - '&6Ability: &73 Blood Suckers'
+      - '&6Ability: &75 Blood Suckers'
+      - '&dEnchants: &7Vampire, Lifesteal, Rebound,'
+      - '&7Ravenous, Unholy, Voodoo, Overload'
       - ' '
-      - '&7- Iron Sword'
-      - '&7- Leather Helmet'
-      - '&7- Leather Chestplate'
-      - '&7- Leather Leggings'
-      - '&7- Leather Boots'
+      - '&7- Vampire''s Fang (Iron Sword)'
+      - '&7- Crimson Leather Armor'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -224,17 +205,16 @@ Menu:
         - 'player: kp kit Vampire'
         Right-Click:
         - 'player: kp preview Vampire'
-    23:
+    '23':
       Name: '&a&lRhino Kit'
       Material: DIAMOND_HELMET
       Lore:
-      - '&6Ability: &7Rechargeable Rhino Charge'
+      - '&6Ability: &7Rechargeable Stampede'
+      - '&dEnchants: &7Berserk, Forcefield, Armored,'
+      - '&7Chunky, Heavy, Convulse'
       - ' '
-      - '&7- Iron Sword'
-      - '&7- Diamond Helmet'
-      - '&7- Leather Chestplate'
-      - '&7- Leather Leggings'
-      - '&7- Leather Boots'
+      - '&7- Iron Sword (Knockback I)'
+      - '&7- Diamond Helmet + Reinforced Leather'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -243,17 +223,16 @@ Menu:
         - 'player: kp kit Rhino'
         Right-Click:
         - 'player: kp preview Rhino'
-    24:
+    '24':
       Name: '&a&lTrickster Kit'
       Material: EGG
       Lore:
       - '&6Ability: &74 Switcher Pellets'
+      - '&dEnchants: &7Trickster, Ragdoll, Dodge, Confuse,'
+      - '&7Blind, Snap, Poisoned Hook, Smoke Bomb'
       - ' '
-      - '&7- Stone Sword'
-      - '&7- Leather Helmet'
-      - '&7- Diamond Chestplate'
-      - '&7- Leather Leggings'
-      - '&7- Leather Boots'
+      - '&7- Stone Sword (Knockback II) + Rod'
+      - '&7- Diamond Chestplate + Thorns Leather'
       - ' '
       - '&eLeft-click to select.'
       - '&eRight-click to preview.'
@@ -262,22 +241,151 @@ Menu:
         - 'player: kp kit Trickster'
         Right-Click:
         - 'player: kp preview Trickster'
-    25:
-      Name: '&a&lExample Kit'
-      Material: WOOD_SWORD
+    '25':
+      Name: '&5&lWarlock Kit'
+      Material: FIRE_CHARGE
       Lore:
-      - '&7This is the example of a custom'
-      - '&7kit you can create using KitPvP.'
-      - '&7You can make a custom kit using your'
-      - '&7own inventory, potion effects, and enchantments'
-      - '&7using /kp create kitName. Make sure to add it to'
-      - '&7the menu.yml!'
+      - '&6Ability: &7Rechargeable Soul Surge'
+      - '&dEnchants: &7Piercing, Sniper, Perish, Lifesteal,'
+      - '&7Spirits, Shockwave, Curse, Wither, Overload'
+      - ' '
+      - '&7- The Fiend (Infinity Flame Bow) + Dagger'
+      - '&7- 4 Ender Pearls + Warlock Robes'
+      - ' '
+      - '&eLeft-click to select.'
+      - '&eRight-click to preview.'
       Commands:
         Left-Click:
-        - 'player: kp kit Example'
+        - 'player: kp kit Warlock'
         Right-Click:
-        - 'player: kp preview Example'
-    40:
+        - 'player: kp preview Warlock'
+    '28':
+      Name: '&b&lPoseidon Kit'
+      Material: TRIDENT
+      Lore:
+      - '&6Ability: &7Rechargeable Tidal Surge'
+      - '&dEnchants: &7Poseidon, Strife, Impact, Deadshot,'
+      - '&7Chaos, Water Walker, Aqua, Angelic, Ward'
+      - ' '
+      - '&7- Trident of the Depths (Loyalty III)'
+      - '&7- Diamond Crown + Ocean Leather Armor'
+      - ' '
+      - '&eLeft-click to select.'
+      - '&eRight-click to preview.'
+      Commands:
+        Left-Click:
+        - 'player: kp kit Poseidon'
+        Right-Click:
+        - 'player: kp preview Poseidon'
+    '29':
+      Name: '&6&lPyromancer Kit'
+      Material: BLAZE_POWDER
+      Lore:
+      - '&6Ability: &7Rechargeable Inferno Nova'
+      - '&dEnchants: &7Inflame, Infernal, Hellfire, Molten,'
+      - '&7Obsidian Shield, Extinguish, Lava Walker'
+      - ' '
+      - '&7- Ember Cleaver (Axe) + Hellfire Bow'
+      - '&7- Fireproof Gold/Leather Armor'
+      - ' '
+      - '&eLeft-click to select.'
+      - '&eRight-click to preview.'
+      Commands:
+        Left-Click:
+        - 'player: kp kit Pyromancer'
+        Right-Click:
+        - 'player: kp preview Pyromancer'
+    '30':
+      Name: '&b&lFrostbite Kit'
+      Material: PACKED_ICE
+      Lore:
+      - '&6Ability: &7Rechargeable Glacial Armor'
+      - '&dEnchants: &7Ice Aspect, Permafrost, Paralyze,'
+      - '&7Frozen, Armored, Ward, Gears'
+      - ' '
+      - '&7- Glacier Blade (Iron Sword) + 16 Snowballs'
+      - '&7- Iron Chestplate + Frost Leather Armor'
+      - ' '
+      - '&eLeft-click to select.'
+      - '&eRight-click to preview.'
+      Commands:
+        Left-Click:
+        - 'player: kp kit Frostbite'
+        Right-Click:
+        - 'player: kp preview Frostbite'
+    '31':
+      Name: '&c&lBerserker Kit'
+      Material: IRON_AXE
+      Lore:
+      - '&6Ability: &7Rechargeable Bloodlust'
+      - '&dEnchants: &7Barbarian, Bleed, Blunt Force, Cleave,'
+      - '&7Berserk, Reaper, Overload, Reflect, Ragdoll'
+      - ' '
+      - '&7- Gorehowl Battleaxe (Sharpness I)'
+      - '&7- Crimson Leather + Iron Greaves/Boots'
+      - ' '
+      - '&eLeft-click to select.'
+      - '&eRight-click to preview.'
+      Commands:
+        Left-Click:
+        - 'player: kp kit Berserker'
+        Right-Click:
+        - 'player: kp preview Berserker'
+    '32':
+      Name: '&2&lMarksman Kit'
+      Material: CROSSBOW
+      Lore:
+      - '&6Ability: &7Rechargeable Eagle Eye'
+      - '&dEnchants: &7Marksman, Frenzy, Missile, Virus,'
+      - '&7Perish, Forcefield, Arrow Deflect, Dodge'
+      - ' '
+      - '&7- Viper Crossbow (Quick Charge II, Multishot)'
+      - '&7- Stone Sword + 48 Bolts + Scout Armor'
+      - ' '
+      - '&eLeft-click to select.'
+      - '&eRight-click to preview.'
+      Commands:
+        Left-Click:
+        - 'player: kp kit Marksman'
+        Right-Click:
+        - 'player: kp preview Marksman'
+    '33':
+      Name: '&e&lPaladin Kit'
+      Material: SHIELD
+      Lore:
+      - '&6Ability: &7Rechargeable Divine Shield'
+      - '&dEnchants: &7Exalted, Block, Rebound, Angelic,'
+      - '&7Safeguard, Guardians, Overload, Armored'
+      - ' '
+      - '&7- Oathkeeper (Iron Sword) + Offhand Shield'
+      - '&7- Iron Helm/Chest + Holy Leather Armor'
+      - ' '
+      - '&eLeft-click to select.'
+      - '&eRight-click to preview.'
+      Commands:
+        Left-Click:
+        - 'player: kp kit Paladin'
+        Right-Click:
+        - 'player: kp preview Paladin'
+    '34':
+      Name: '&5&lPhantom Kit'
+      Material: ELYTRA
+      Lore:
+      - '&6Ability: &7Rechargeable Shadow Dash'
+      - '&dEnchants: &7Slingshot, Momentum, Reinforced, Rush,'
+      - '&7Blind, Double Strike, Jelly Legs, Rocket Escape'
+      - ' '
+      - '&7- Nightwing Blade + 16 Boost Rockets'
+      - '&7- Phantom Wings (Elytra) + Shadow Armor'
+      - ' '
+      - '&eLeft-click to select.'
+      - '&eRight-click to preview.'
+      Commands:
+        Left-Click:
+        - 'player: kp kit Phantom'
+        Right-Click:
+        - 'player: kp preview Phantom'
+    '49':
       Name: '&c&lClose'
       Material: BARRIER
       Lore:

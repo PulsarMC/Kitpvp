@@ -1,0 +1,104 @@
+Kit:
+  Permission: kp.kit.warlock
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6&lMaster Warlock Veil'
+      Lore:
+      - '&6&oYou are a master of the demonic world.'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 45
+        Green: 12
+        Blue: 65
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        trickster: 2
+        overload: 1
+    Chestplate:
+      Name: '&eHeroic Warlock Robe'
+      Lore:
+      - '&e&oA chillingly cold dark robeset.'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        curse: 2
+        shockwave: 2
+        spirits: 3
+    Leggings:
+      Name: '&eHeroic Warlock Bottoms'
+      Lore:
+      - '&e&oA light set of dark silk robe bottoms.'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 45
+        Green: 12
+        Blue: 65
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        wither: 2
+        dodge: 2
+    Boots:
+      Name: '&6&lGhostly Call of the Banshee'
+      Lore:
+      - '&6&oSilence.. then suddenly death.'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 45
+        Green: 12
+        Blue: 65
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 1
+        gears: 1
+  Items:
+    0:
+      Name: '&c&lThe Fiend'
+      Lore:
+      - '&c&oA fabled bow cursed with ancient demonic power.'
+      Material: BOW
+      Enchantments:
+        INFINITY: 1
+        UNBREAKING: 3
+        FLAME: 1
+        POWER: 2
+      CustomEnchantments:
+        piercing: 2
+        sniper: 2
+        perish: 2
+    1:
+      Name: '&5Warlock''s Dagger'
+      Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        blind: 1
+        lifesteal: 1
+    2:
+      Name: '&5Soul Surge &7(Right Click)'
+      Material: FIRE_CHARGE
+    3:
+      Name: '&dEnder Pearls'
+      Material: ENDER_PEARL
+      Amount: 4
+    7:
+      Name: '&7Spectral Arrow'
+      Material: ARROW
+      Amount: 1
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

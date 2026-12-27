@@ -1,0 +1,21 @@
+Activator:
+  Name: '&cBloodlust &7(Right Click)'
+  Material: REDSTONE
+Cooldown:
+  Cooldown: '40S'
+Message:
+  Message: '%prefix% &cYou enter a furious Bloodlust!'
+Sound:
+  Sound: ENTITY_ENDER_DRAGON_GROWL
+  Pitch: 1
+  Volume: 1
+Effects:
+  STRENGTH:
+    Amplifier: 2
+    Duration: 7
+  SPEED:
+    Amplifier: 2
+    Duration: 7
+  HASTE:
+    Amplifier: 2
+    Duration: 7

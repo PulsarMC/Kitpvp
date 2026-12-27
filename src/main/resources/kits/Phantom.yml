@@ -1,0 +1,82 @@
+Kit:
+  Permission: kp.kit.phantom
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&5Phantom Visor'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 75
+        Green: 40
+        Blue: 120
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        smokebomb: 2
+    Chestplate:
+      Name: '&5&lPhantom Wings'
+      Material: ELYTRA
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        slingshot: 2
+        momentum: 2
+        reinforced: 2
+        rush: 1
+    Leggings:
+      Name: '&5Phantom Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 75
+        Green: 40
+        Blue: 120
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+        disappear: 1
+    Boots:
+      Name: '&5Phantom Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 75
+        Green: 40
+        Blue: 120
+      Enchantments:
+        PROTECTION: 2
+        FEATHER_FALLING: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        jellylegs: 3
+        gears: 2
+        rocketescape: 1
+  Items:
+    0:
+      Name: '&5&lNightwing Blade'
+      Material: IRON_SWORD
+      Enchantments:
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        blind: 2
+        doublestrike: 2
+        vampire: 1
+        magnet: 1
+    1:
+      Name: '&5Shadow Dash &7(Right Click)'
+      Material: PHANTOM_MEMBRANE
+    2:
+      Name: '&dBoost Rockets'
+      Material: FIREWORK_ROCKET
+      Amount: 16
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,21 @@
+Activator:
+  Name: '&5Shadow Dash &7(Right Click)'
+  Material: PHANTOM_MEMBRANE
+Cooldown:
+  Cooldown: '30S'
+Message:
+  Message: '%prefix% &5You vanish into the shadows!'
+Sound:
+  Sound: ENTITY_PHANTOM_FLAP
+  Pitch: 1
+  Volume: 1
+Effects:
+  SPEED:
+    Amplifier: 3
+    Duration: 7
+  JUMP_BOOST:
+    Amplifier: 2
+    Duration: 7
+  INVISIBILITY:
+    Amplifier: 1
+    Duration: 6

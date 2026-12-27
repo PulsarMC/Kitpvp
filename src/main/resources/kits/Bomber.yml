@@ -2,6 +2,7 @@ Kit:
   Permission: kp.kit.bomber
   Cooldown: 0
   Level: 0
+  Health: 20
 Inventory:
   Armor:
     Helmet:
@@ -11,6 +12,11 @@ Inventory:
         Red: 252
         Green: 45
         Blue: 59
+      Enchantments:
+        BLAST_PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        creeperarmor: 2
     Chestplate:
       Name: '&7Bomber Chestplate'
       Material: LEATHER_CHESTPLATE
@@ -18,6 +24,12 @@ Inventory:
         Red: 252
         Green: 45
         Blue: 59
+      Enchantments:
+        BLAST_PROTECTION: 3
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        molten: 2
     Leggings:
       Name: '&7Bomber Leggings'
       Material: LEATHER_LEGGINGS
@@ -25,6 +37,11 @@ Inventory:
         Red: 252
         Green: 45
         Blue: 59
+      Enchantments:
+        BLAST_PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        explosivedemise: 2
     Boots:
       Name: '&7Bomber Boots'
       Material: LEATHER_BOOTS
@@ -32,10 +49,20 @@ Inventory:
         Red: 252
         Green: 45
         Blue: 59
+      Enchantments:
+        BLAST_PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        rocketescape: 1
   Items:
     0:
       Name: '&aBomber''s Sword'
       Material: IRON_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        infernal: 2
+        epicness: 1
     1:
       Name: '&aThrowable TNT &7(Right Click)'
       Material: TNT
@@ -48,9 +75,9 @@ Inventory:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
     Fill:
-      Name: '&aRegenerative Soup &7(Right Click)'
-      Material: MUSHROOM_SOUP
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW
 Effects:
   SPEED:
     Amplifier: 2
-    Duration: -1
+    Duration: 100000

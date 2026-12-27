@@ -1,0 +1,24 @@
+Activator:
+  Name: '&bTidal Surge &7(Right Click)'
+  Material: HEART_OF_THE_SEA
+Cooldown:
+  Cooldown: '35S'
+Message:
+  Message: '%prefix% &bThe tides surge beneath your feet!'
+Sound:
+  Sound: ITEM_TRIDENT_RIPTIDE_3
+  Pitch: 1
+  Volume: 1
+Effects:
+  SPEED:
+    Amplifier: 2
+    Duration: 8
+  STRENGTH:
+    Amplifier: 1
+    Duration: 8
+  DOLPHINS_GRACE:
+    Amplifier: 2
+    Duration: 10
+  REGENERATION:
+    Amplifier: 1
+    Duration: 6

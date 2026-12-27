@@ -4,21 +4,21 @@
 
 Scoreboard:
   General:
-    Title: '&0     &r&b&lKIT-PVP     &0'
+    Title: '   &#3B82F6&lK&#85B8FA&lI&#E0EDFF&lT&#FFFFFF&lP&#C084FC&lV&#9333EA&lP   '
     Enabled: true
   Lines:
   - ' '
-  - '&e&lStats'
-  - '&aName: &f%player%'
-  - '&aKills: &f%kills%'
-  - '&aDeaths: &f%deaths%'
-  - '&aK/D Ratio: &f%kd%'
+  - '&#60A5FA&lStats'
+  - '&#BFDBFEName: &f%player%'
+  - '&#BFDBFEKills: &f%kills%'
+  - '&#BFDBFEDeaths: &f%deaths%'
+  - '&#BFDBFEK/D Ratio: &f%kd%'
   - ' '
-  - '&6&lLevel'
-  - '&aLevel: &f%level%/%max_level%'
-  - '&aExperience: &f%xp%/%max_xp%'
+  - '&#A5B4FC&lLevel'
+  - '&#E0E7FFLevel: &f%level%/%max_level%'
+  - '&#E0E7FFExperience: &f%xp%/%max_xp%'
   - ' '
-  - '&c&lKill Streak'
-  - '&f%streak% Kills'
+  - '&#C084FC&lKill Streak'
+  - '&f%streak% &#E9D5FFKills'
   - ' '
-  - '&ewww.myserver.com'
+  - '&#3B82F6p&#639DF8u&#8EB9FAl&#BDD7FDs&#EEF5FFa&#FFFFFFr&#E9D5FF.&#D0A3FDl&#B36EFBt&#9333EAd'

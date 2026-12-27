@@ -2,6 +2,7 @@ Kit:
   Permission: kp.kit.thunderbolt
   Level: 0
   Cooldown: 0
+  Health: 20
 Inventory:
   Armor:
     Helmet:
@@ -11,19 +12,48 @@ Inventory:
         Red: 224
         Green: 249
         Blue: 0
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        reflect: 2
     Chestplate:
       Name: '&7Thunderbolt Chestplate'
-      Material: GOLD_CHESTPLATE
+      Material: GOLDEN_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        shockwave: 2
     Leggings:
       Name: '&7Thunderbolt Leggings'
-      Material: GOLD_LEGGINGS
+      Material: GOLDEN_LEGGINGS
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 1
     Boots:
       Name: '&7Thunderbolt Boots'
-      Material: GOLD_BOOTS
+      Material: GOLDEN_BOOTS
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        convulse: 2
+        gears: 2
   Items:
     0:
-      Name: '&aThunderbolt''s Sword'
-      Material: GOLD_SWORD
+      Name: '&eThunderbolt''s Sword'
+      Material: GOLDEN_SWORD
+      Enchantments:
+        SHARPNESS: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        thunderlord: 2
+        deranged: 1
+        paralyze: 1
+        strike: 2
     1:
       Name: '&aLightning Strike &7(Click Player)'
       Material: BLAZE_ROD
@@ -32,5 +62,5 @@ Inventory:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
     Fill:
-      Name: '&aRegenerative Soup &7(Right Click)'
-      Material: MUSHROOM_SOUP
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

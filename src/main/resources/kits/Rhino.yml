@@ -2,39 +2,63 @@ Kit:
   Permission: kp.kit.rhino
   Cooldown: 0
   Level: 0
+  Health: 20
 Inventory:
   Armor:
     Helmet:
       Name: '&7Rhino Helmet'
       Material: DIAMOND_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 2
     Chestplate:
       Name: '&7Rhino Chestplate'
       Material: LEATHER_CHESTPLATE
-      Amount: 1
       Dye:
         Red: 76
         Green: 76
         Blue: 76
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        chunky: 2
     Leggings:
       Name: '&7Rhino Leggings'
       Material: LEATHER_LEGGINGS
-      Amount: 1
       Dye:
         Red: 76
         Green: 76
         Blue: 76
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        heavy: 2
     Boots:
       Name: '&7Rhino Boots'
       Material: LEATHER_BOOTS
-      Amount: 1
       Dye:
         Red: 76
         Green: 76
         Blue: 76
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        convulse: 2
   Items:
     0:
       Name: '&aRhino''s Sword'
       Material: IRON_SWORD
+      Enchantments:
+        KNOCKBACK: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        berserk: 2
+        forcefield: 2
     1:
       Name: '&aStampede &7(Right Click)'
       Material: FIREWORK_STAR
@@ -42,5 +66,5 @@ Inventory:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
     Fill:
-      Name: '&aRegenerative Soup &7(Right Click)'
-      Material: MUSHROOM_SOUP
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,76 @@
+Kit:
+  Permission: kp.kit.frostbite
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&bFrostbite Crown'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 150
+        Green: 225
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        frozen: 3
+    Chestplate:
+      Name: '&bFrostbite Chestplate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 1
+        ward: 2
+    Leggings:
+      Name: '&bFrostbite Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 120
+        Green: 205
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        frozen: 2
+    Boots:
+      Name: '&bFrostbite Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 150
+        Green: 225
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&b&lGlacier Blade'
+      Material: IRON_SWORD
+      Enchantments:
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        iceaspect: 3
+        permafrost: 2
+        paralyze: 1
+    1:
+      Name: '&bGlacial Armor &7(Right Click)'
+      Material: PACKED_ICE
+    2:
+      Name: '&fFrost Snowballs'
+      Material: SNOWBALL
+      Amount: 16
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

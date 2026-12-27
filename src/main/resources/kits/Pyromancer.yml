@@ -1,0 +1,92 @@
+Kit:
+  Permission: kp.kit.pyromancer
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Pyromancer Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 235
+        Green: 95
+        Blue: 20
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        obsidianshield: 1
+    Chestplate:
+      Name: '&6Pyromancer Plate'
+      Material: GOLDEN_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        molten: 3
+        creeperarmor: 1
+    Leggings:
+      Name: '&6Pyromancer Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 200
+        Green: 50
+        Blue: 15
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        extinguish: 2
+    Boots:
+      Name: '&6Pyromancer Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 235
+        Green: 95
+        Blue: 20
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        lavawalker: 1
+        gears: 1
+  Items:
+    0:
+      Name: '&6&lEmber Cleaver'
+      Material: IRON_AXE
+      Enchantments:
+        FIRE_ASPECT: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        inflame: 2
+        infernal: 2
+        bleed: 1
+        barbarian: 1
+    1:
+      Name: '&cHellfire Bow'
+      Material: BOW
+      Enchantments:
+        FLAME: 1
+        POWER: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        hellfire: 2
+        explosive: 1
+    2:
+      Name: '&6Inferno Nova &7(Right Click)'
+      Material: BLAZE_POWDER
+    7:
+      Name: '&6Blazing Arrows'
+      Material: ARROW
+      Amount: 24
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

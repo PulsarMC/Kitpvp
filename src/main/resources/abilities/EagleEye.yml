@@ -1,0 +1,21 @@
+Activator:
+  Name: '&aEagle Eye &7(Right Click)'
+  Material: AMETHYST_SHARD
+Cooldown:
+  Cooldown: '30S'
+Message:
+  Message: '%prefix% &aYour focus sharpens with Eagle Eye!'
+Sound:
+  Sound: ENTITY_ARROW_HIT_PLAYER
+  Pitch: 2
+  Volume: 1
+Effects:
+  SPEED:
+    Amplifier: 2
+    Duration: 10
+  JUMP_BOOST:
+    Amplifier: 2
+    Duration: 10
+  NIGHT_VISION:
+    Amplifier: 1
+    Duration: 15

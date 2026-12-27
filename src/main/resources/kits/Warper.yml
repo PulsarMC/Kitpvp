@@ -2,6 +2,7 @@ Kit:
   Permission: kp.kit.warper
   Level: 0
   Cooldown: 0
+  Health: 20
 Inventory:
   Armor:
     Helmet:
@@ -11,6 +12,11 @@ Inventory:
         Red: 0
         Green: 0
         Blue: 0
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        trickster: 2
     Chestplate:
       Name: '&7Warper Chestplate'
       Material: LEATHER_CHESTPLATE
@@ -18,6 +24,11 @@ Inventory:
         Red: 0
         Green: 0
         Blue: 0
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        disappear: 2
     Leggings:
       Name: '&7Warper Leggings'
       Material: LEATHER_LEGGINGS
@@ -25,6 +36,11 @@ Inventory:
         Red: 0
         Green: 0
         Blue: 0
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
     Boots:
       Name: '&7Warper Boots'
       Material: LEATHER_BOOTS
@@ -32,21 +48,32 @@ Inventory:
         Red: 0
         Green: 0
         Blue: 0
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
   Items:
     0:
       Name: '&aWarper''s Sword'
       Material: IRON_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        magnet: 2
+        confuse: 1
+        doublestrike: 1
     1:
       Name: '&aEnder Pearls'
       Material: ENDER_PEARL
       Amount: 4
     2:
       Name: '&aNearest Player Teleporter &7(Right Click)'
-      Material: EYE_OF_ENDER
+      Material: ENDER_EYE
       Amount: 3
     8:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
     Fill:
-      Name: '&aRegenerative Soup &7(Right Click)'
-      Material: MUSHROOM_SOUP
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW
