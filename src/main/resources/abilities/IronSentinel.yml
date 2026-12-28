@@ -2,7 +2,7 @@ Activator:
   Name: '&7Iron Sentinel &7(Right Click)'
   Material: IRON_BLOCK
 Cooldown:
-  Cooldown: '28s'
+  Cooldown: '28S'
 Message:
   Message: '%prefix% &7An Iron Sentinel marches forward for 12s!'
 Sound:

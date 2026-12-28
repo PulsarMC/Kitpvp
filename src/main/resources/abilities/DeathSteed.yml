@@ -2,7 +2,7 @@ Activator:
   Name: '&8Skeletal Charger &7(Right Click)'
   Material: BONE
 Cooldown:
-  Cooldown: '26s'
+  Cooldown: '26S'
 Message:
   Message: '%prefix% &8A Skeletal Charger rises beneath you for 16s!'
 Sound:

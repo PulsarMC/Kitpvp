@@ -2,7 +2,7 @@ Activator:
   Name: '&6Dragon''s Roar &7(Right Click)'
   Material: MAGMA_CREAM
 Cooldown:
-  Cooldown: '25s'
+  Cooldown: '25S'
 Message:
   Message: '%prefix% &6Two Blazes erupt to scorch your enemies for 10s!'
 Sound:

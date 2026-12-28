@@ -2,7 +2,7 @@ Activator:
   Name: '&eRoyal Charger &7(Right Click)'
   Material: DIAMOND_HORSE_ARMOR
 Cooldown:
-  Cooldown: '26s'
+  Cooldown: '26S'
 Message:
   Message: '%prefix% &eYou mounted your Royal Charger for 16s!'
 Sound:

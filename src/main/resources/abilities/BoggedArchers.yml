@@ -2,7 +2,7 @@ Activator:
   Name: '&2Bogged Archers &7(Right Click)'
   Material: MOSS_BLOCK
 Cooldown:
-  Cooldown: '24s'
+  Cooldown: '24S'
 Message:
   Message: '%prefix% &2Two Bogged archers fire poison arrows for 11s!'
 Sound:

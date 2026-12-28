@@ -2,7 +2,7 @@ Activator:
   Name: '&aHunter''s Focus &7(Right Click)'
   Material: SPYGLASS
 Cooldown:
-  Cooldown: '20s'
+  Cooldown: '20S'
 Message:
   Message: '%prefix% &aYour aim sharpens in the shadows!'
 Sound:

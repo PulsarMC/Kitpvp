@@ -38,14 +38,15 @@ public class Cooldown {
       String[] units = formattedCooldown.split(":");
 
       for (int i = 0; i < units.length; i++) {
-         if (units[i].toUpperCase().endsWith("D")) {
-            this.days = Integer.parseInt(units[i].split("D")[0]);
-         } else if (units[i].toUpperCase().endsWith("H")) {
-            this.hours = Integer.parseInt(units[i].split("H")[0]);
-         } else if (units[i].toUpperCase().endsWith("M")) {
-            this.minutes = Integer.parseInt(units[i].split("M")[0]);
-         } else if (units[i].toUpperCase().endsWith("S")) {
-            this.seconds = Integer.parseInt(units[i].split("S")[0]);
+         String unit = units[i].trim().toUpperCase();
+         if (unit.endsWith("D")) {
+            this.days = Integer.parseInt(unit.substring(0, unit.length() - 1));
+         } else if (unit.endsWith("H")) {
+            this.hours = Integer.parseInt(unit.substring(0, unit.length() - 1));
+         } else if (unit.endsWith("M")) {
+            this.minutes = Integer.parseInt(unit.substring(0, unit.length() - 1));
+         } else if (unit.endsWith("S")) {
+            this.seconds = Integer.parseInt(unit.substring(0, unit.length() - 1));
          }
       }
    }

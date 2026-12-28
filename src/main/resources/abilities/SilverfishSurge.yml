@@ -2,7 +2,7 @@ Activator:
   Name: '&7Silverfish Surge &7(Right Click)'
   Material: COBBLESTONE
 Cooldown:
-  Cooldown: '20s'
+  Cooldown: '20S'
 Message:
   Message: '%prefix% &7Five rapid Silverfish swarm your target for 10s!'
 Sound:

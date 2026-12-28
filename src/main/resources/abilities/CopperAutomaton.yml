@@ -2,7 +2,7 @@ Activator:
   Name: '&6Storm Sentinel &7(Right Click)'
   Material: COPPER_INGOT
 Cooldown:
-  Cooldown: '28s'
+  Cooldown: '28S'
 Message:
   Message: '%prefix% &6You summoned a Storm Sentinel for 11s!'
 Sound:

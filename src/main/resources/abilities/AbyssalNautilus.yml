@@ -2,7 +2,7 @@ Activator:
   Name: '&3Abyssal Nautilus &7(Right Click)'
   Material: DIAMOND_NAUTILUS_ARMOR
 Cooldown:
-  Cooldown: '26s'
+  Cooldown: '26S'
 Message:
   Message: '%prefix% &3You summoned an Abyssal Nautilus for 15s!'
 Sound:

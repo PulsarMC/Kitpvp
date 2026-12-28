@@ -2,7 +2,7 @@ Activator:
   Name: '&6Battle Cry &7(Right Click)'
   Material: GOAT_HORN
 Cooldown:
-  Cooldown: '22s'
+  Cooldown: '22S'
 Message:
   Message: '%prefix% &6Your Battle Cry shakes the arena!'
 Sound:

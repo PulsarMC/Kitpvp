@@ -2,7 +2,7 @@ Activator:
   Name: '&6Magma Pack &7(Right Click)'
   Material: MAGMA_BLOCK
 Cooldown:
-  Cooldown: '22s'
+  Cooldown: '22S'
 Message:
   Message: '%prefix% &6Three Magma Cubes bounce into battle for 10s!'
 Sound:

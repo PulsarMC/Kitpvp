@@ -2,7 +2,7 @@ Activator:
   Name: '&6Piglin Raid &7(Right Click)'
   Material: GOLD_INGOT
 Cooldown:
-  Cooldown: '24s'
+  Cooldown: '24S'
 Message:
   Message: '%prefix% &6Two Piglin Raiders ambush your foes for 11s!'
 Sound:

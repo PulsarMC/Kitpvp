@@ -2,7 +2,7 @@ Activator:
   Name: '&eSpartan Rush &7(Right Click)'
   Material: SUNFLOWER
 Cooldown:
-  Cooldown: '18s'
+  Cooldown: '18S'
 Message:
   Message: '%prefix% &eGolden battle fury empowers your spear!'
 Sound:

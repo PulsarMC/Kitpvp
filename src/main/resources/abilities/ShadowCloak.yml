@@ -2,7 +2,7 @@ Activator:
   Name: '&8Shadow Cloak &7(Right Click)'
   Material: INK_SAC
 Cooldown:
-  Cooldown: '20s'
+  Cooldown: '20S'
 Message:
   Message: '%prefix% &8You vanish into the shadows!'
 Sound:

@@ -2,7 +2,7 @@ Activator:
   Name: '&eRelease Swarm &7(Right Click)'
   Material: HONEYCOMB
 Cooldown:
-  Cooldown: '22s'
+  Cooldown: '22S'
 Message:
   Message: '%prefix% &eFive furious Killer Bees swarm your foes for 10s!'
 Sound:

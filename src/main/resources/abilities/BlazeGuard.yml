@@ -2,7 +2,7 @@ Activator:
   Name: '&cBlaze Guard &7(Right Click)'
   Material: BLAZE_ROD
 Cooldown:
-  Cooldown: '24s'
+  Cooldown: '24S'
 Message:
   Message: '%prefix% &cTwo Blazes ignite the arena for 10s!'
 Sound:

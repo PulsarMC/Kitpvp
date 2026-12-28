@@ -2,7 +2,7 @@ Activator:
   Name: '&8War Ravager &7(Right Click)'
   Material: SADDLE
 Cooldown:
-  Cooldown: '30s'
+  Cooldown: '30S'
 Message:
   Message: '%prefix% &8A massive War Ravager charges your foes for 10s!'
 Sound:

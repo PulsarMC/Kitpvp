@@ -2,7 +2,7 @@ Activator:
   Name: '&fPolar Guardian &7(Right Click)'
   Material: SNOW_BLOCK
 Cooldown:
-  Cooldown: '25s'
+  Cooldown: '25S'
 Message:
   Message: '%prefix% &fA fierce Polar Bear charges in for 12s!'
 Sound:

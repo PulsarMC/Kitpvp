@@ -2,7 +2,7 @@ Activator:
   Name: '&6Creaking Terror &7(Right Click)'
   Material: RESIN_CLUMP
 Cooldown:
-  Cooldown: '26s'
+  Cooldown: '26S'
 Message:
   Message: '%prefix% &6A Creaking stalks the battlefield for 10s!'
 Sound:
