@@ -19,3 +19,14 @@ commands:
      description: View all available kits.
    cstats:
      description: View your stats.
+   sumo:
+     description: Join, spectate, host, or manage Sumo events.
+     aliases: [sumoevent]
+
+permissions:
+   kp.sumo.host:
+     description: Allows hosting Sumo events via /sumo host.
+     default: op
+   kp.sumo.admin:
+     description: Allows managing and configuring Sumo events.
+     default: op

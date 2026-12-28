@@ -200,14 +200,6 @@ Arenas:
       Z: -41
       Yaw: 90.0
       Pitch: 0.0
-  sumo:
-    '1':
-      World: sumo
-      X: -55
-      Y: 75
-      Z: 87
-      Yaw: 0.0
-      Pitch: 0.0
   sunflower:
     '1':
       World: sunflower

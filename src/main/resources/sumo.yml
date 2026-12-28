@@ -1,0 +1,41 @@
+# Sumo Event Configuration
+
+Sumo:
+  Prefix: '&7[&#3B82F6&lS&#70A8F9&lU&#C084FC&lM&#9333EA&lO&7] '
+  MinPlayers: 2
+  MaxPlayers: 16
+  JoinCountdown: 30
+  MatchCountdown: 5
+  MatchTimeout: 180
+  EliminateY: 61.5
+  KnockbackMultiplier: 1.0
+  WinRewardCommands: []
+  Locations:
+    Lobby:
+      World: sumo
+      X: -54.5
+      Y: 66.5
+      Z: 88.5
+      Yaw: 0.0
+      Pitch: 2.7
+    Spawn1:
+      World: sumo
+      X: -54.5
+      Y: 64.0
+      Z: 109.5
+      Yaw: 0.0
+      Pitch: 0.0
+    Spawn2:
+      World: sumo
+      X: -54.5
+      Y: 64.0
+      Z: 115.5
+      Yaw: 180.0
+      Pitch: 0.0
+    Exit:
+      World: kitspawn
+      X: -94.5
+      Y: 80.0
+      Z: -94.5
+      Yaw: 180.0
+      Pitch: 0.0

@@ -21,6 +21,9 @@ import ltd.pulsar.kitpvp.listener.MenuListener;
 import ltd.pulsar.kitpvp.listener.SignListener;
 import ltd.pulsar.kitpvp.listener.SoupListener;
 import ltd.pulsar.kitpvp.listener.TrackerListener;
+import ltd.pulsar.kitpvp.sumo.SumoCommand;
+import ltd.pulsar.kitpvp.sumo.SumoEventManager;
+import ltd.pulsar.kitpvp.sumo.SumoListener;
 import ltd.pulsar.kitpvp.util.CacheManager;
 import ltd.pulsar.kitpvp.util.Metrics;
 import ltd.pulsar.kitpvp.util.Placeholders;
@@ -41,6 +44,7 @@ public class Game extends JavaPlugin implements Listener {
    private static Game instance;
    private static String prefix = "None";
    private Arena arena;
+   private SumoEventManager sumoEventManager;
    private Infobase database;
    private Resources resources;
    private String updateVersion = "Error";
@@ -55,6 +59,7 @@ public class Game extends JavaPlugin implements Listener {
       prefix = this.resources.getMessages().fetchString("Messages.General.Prefix");
       this.database = new Infobase(this);
       this.arena = new Arena(this, this.resources);
+      this.sumoEventManager = new SumoEventManager(this);
       PluginManager pm = Bukkit.getPluginManager();
       pm.registerEvents(this, this);
       pm.registerEvents(new EventListener(this), this);
@@ -73,11 +78,15 @@ public class Game extends JavaPlugin implements Listener {
       pm.registerEvents(new AbilityListener(this), this);
       pm.registerEvents(new TrackerListener(this), this);
       pm.registerEvents(new MenuListener(this), this);
+      pm.registerEvents(new SumoListener(this, this.sumoEventManager), this);
       pm.registerEvents(this.getArena().getKillStreaks(), this);
       this.getServer().getMessenger().registerOutgoingPluginChannel(this, "BungeeCord");
       MainCommand mainCommand = new MainCommand(this);
       this.getCommand("kitpvp").setExecutor(mainCommand);
       this.getCommand("kitpvp").setTabCompleter(mainCommand);
+      SumoCommand sumoCommand = new SumoCommand(this, this.sumoEventManager);
+      this.getCommand("sumo").setExecutor(sumoCommand);
+      this.getCommand("sumo").setTabCompleter(sumoCommand);
       new Metrics(this);
       (new BukkitRunnable() {
          public void run() {
@@ -148,6 +157,9 @@ public class Game extends JavaPlugin implements Listener {
    }
 
    public void onDisable() {
+      if (this.sumoEventManager != null) {
+         this.sumoEventManager.shutdown();
+      }
    }
 
    public boolean hasPlaceholderAPI() {
@@ -172,6 +184,10 @@ public class Game extends JavaPlugin implements Listener {
 
    public Arena getArena() {
       return this.arena;
+   }
+
+   public SumoEventManager getSumoEventManager() {
+      return this.sumoEventManager;
    }
 
    public Infobase getDatabase() {

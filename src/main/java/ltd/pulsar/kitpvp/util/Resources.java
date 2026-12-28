@@ -21,6 +21,7 @@ public class Resources {
    private final Resource messages;
    private final Resource scoreboard;
    private final Resource signs;
+   private final Resource sumo;
 
    public Resources(Game plugin) {
       this.plugin = plugin;
@@ -35,6 +36,7 @@ public class Resources {
       this.messages = new Resource(plugin, "messages.yml");
       this.scoreboard = new Resource(plugin, "scoreboard.yml");
       this.signs = new Resource(plugin, "signs.yml");
+      this.sumo = new Resource(plugin, "sumo.yml");
       if (!plugin.getDataFolder().exists()) {
          this.kitToResource.put("Archer.yml", new Resource(plugin, "kits/Archer.yml"));
          this.kitToResource.put("Berserker.yml", new Resource(plugin, "kits/Berserker.yml"));
@@ -86,6 +88,7 @@ public class Resources {
       this.messages.load();
       this.scoreboard.load();
       this.signs.load();
+      this.sumo.load();
       this.messages.addCopyDefaultExemption("Messages.Stats.Message");
       this.messages.copyDefaults();
       this.menu.addCopyDefaultExemption("Menu.Items");
@@ -101,6 +104,8 @@ public class Resources {
       this.config.copyDefaults();
       this.abilities.copyDefaults();
       this.signs.copyDefaults();
+      this.sumo.addCopyDefaultExemption("Sumo.WinRewardCommands");
+      this.sumo.copyDefaults();
 
       for (String fileName : this.getPluginDirectoryFiles("kits", true)) {
          if (!this.kitToResource.containsKey(fileName) && !fileName.startsWith(".")) {
@@ -186,6 +191,10 @@ public class Resources {
 
    public Resource getSigns() {
       return this.signs;
+   }
+
+   public Resource getSumo() {
+      return this.sumo;
    }
 
    public Collection<Resource> getAbilityResources() {
