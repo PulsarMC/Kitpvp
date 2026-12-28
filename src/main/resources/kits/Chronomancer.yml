@@ -1,0 +1,74 @@
+Kit:
+  Permission: kp.kit.chronomancer
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&bChrono Crown'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 59
+        Green: 130
+        Blue: 246
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        trickster: 2
+    Chestplate:
+      Name: '&bTemporal Plate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        frozen: 2
+    Leggings:
+      Name: '&bAether Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 147
+        Green: 51
+        Blue: 234
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&bPhase Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 192
+        Green: 132
+        Blue: 252
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 2
+  Items:
+    0:
+      Name: '&b&lChrono Spear'
+      Material: DIAMOND_SPEAR
+      Enchantments:
+        LUNGE: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        paralyze: 2
+        rebound: 2
+    1:
+      Name: '&bTime Warp &7(Right Click)'
+      Material: CLOCK
+    2:
+      Name: '&dPhase Pearls'
+      Material: ENDER_PEARL
+      Amount: 4
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

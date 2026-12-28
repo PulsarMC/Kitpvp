@@ -1,0 +1,66 @@
+Kit:
+  Permission: kp.kit.deathknight
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&8DeathKnight Crown'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 35
+        Green: 35
+        Blue: 42
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        curse: 2
+    Chestplate:
+      Name: '&8DeathKnight Plate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        wither: 2
+    Leggings:
+      Name: '&8DeathKnight Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 45
+        Green: 45
+        Blue: 55
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        undeadruse: 1
+    Boots:
+      Name: '&8DeathKnight Boots'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&8&lSoulreaver Lance'
+      Material: NETHERITE_SPEAR
+      Enchantments:
+        LUNGE: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        vampire: 2
+        reaper: 2
+    1:
+      Name: '&8Skeletal Charger &7(Right Click)'
+      Material: BONE
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

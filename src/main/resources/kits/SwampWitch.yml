@@ -1,0 +1,86 @@
+Kit:
+  Permission: kp.kit.swampwitch
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&2Moss Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 70
+        Green: 120
+        Blue: 60
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        angelic: 2
+    Chestplate:
+      Name: '&2Swamp Coat'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 55
+        Green: 95
+        Blue: 50
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        poisoned: 2
+    Leggings:
+      Name: '&2Bog Leggings'
+      Material: CHAINMAIL_LEGGINGS
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        voodoo: 2
+    Boots:
+      Name: '&2Mire Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 60
+        Green: 85
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&2Bog Dagger'
+      Material: STONE_SWORD
+      Enchantments:
+        SHARPNESS: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        poison: 2
+        virus: 2
+    1:
+      Name: '&2Bogged Archers &7(Right Click)'
+      Material: MOSS_BLOCK
+    2:
+      Name: '&2Venom Splash'
+      Material: SPLASH_POTION
+      Amount: 2
+      Effects:
+        POISON:
+          Amplifier: 1
+          Duration: 8
+    3:
+      Name: '&4Harming Splash'
+      Material: SPLASH_POTION
+      Amount: 2
+      Effects:
+        INSTANT_DAMAGE:
+          Amplifier: 1
+          Duration: 1
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

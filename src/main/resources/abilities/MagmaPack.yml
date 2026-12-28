@@ -1,0 +1,18 @@
+Activator:
+  Name: '&6Magma Pack &7(Right Click)'
+  Material: MAGMA_BLOCK
+Cooldown:
+  Cooldown: '22s'
+Message:
+  Message: '%prefix% &6Three Magma Cubes bounce into battle for 10s!'
+Sound:
+  Sound: ENTITY_MAGMA_CUBE_SQUISH
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: MAGMA_CUBE
+  Count: 3
+  Duration: 10
+  Health: 16
+  Name: '&6%player%''s Magma'
+  Speed: 2

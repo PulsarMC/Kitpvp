@@ -1,0 +1,82 @@
+Kit:
+  Permission: kp.kit.outrider
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Outrider Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 165
+        Green: 110
+        Blue: 60
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 1
+    Chestplate:
+      Name: '&6Outrider Coat'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 1
+    Leggings:
+      Name: '&6Outrider Pants'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 120
+        Green: 80
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&6Outrider Spurs'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 90
+        Green: 60
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 2
+  Items:
+    0:
+      Name: '&6Outrider Spear'
+      Material: IRON_SPEAR
+      Enchantments:
+        LUNGE: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        rebound: 1
+    1:
+      Name: '&6Outrider Crossbow'
+      Material: CROSSBOW
+      Enchantments:
+        QUICK_CHARGE: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        marksman: 2
+        frenzy: 2
+    2:
+      Name: '&6Swift Mustang &7(Right Click)'
+      Material: COPPER_HORSE_ARMOR
+    7:
+      Name: '&6Outrider Bolts'
+      Material: ARROW
+      Amount: 48
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,17 @@
+Activator:
+  Name: '&cBlaze Guard &7(Right Click)'
+  Material: BLAZE_ROD
+Cooldown:
+  Cooldown: '24s'
+Message:
+  Message: '%prefix% &cTwo Blazes ignite the arena for 10s!'
+Sound:
+  Sound: ENTITY_BLAZE_AMBIENT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: BLAZE
+  Count: 2
+  Duration: 10
+  Health: 18
+  Name: '&c%player%''s Blaze'

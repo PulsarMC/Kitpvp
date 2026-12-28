@@ -1,0 +1,80 @@
+Kit:
+  Permission: kp.kit.assassin
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&8Assassin Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 22
+        Green: 22
+        Blue: 26
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        disappear: 2
+    Chestplate:
+      Name: '&8Assassin Tunic'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 28
+        Green: 28
+        Blue: 34
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+        smokebomb: 1
+    Leggings:
+      Name: '&8Assassin Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 22
+        Green: 22
+        Blue: 26
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&8Silent Steps'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 18
+        Green: 18
+        Blue: 22
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 2
+  Items:
+    0:
+      Name: '&8&lNightblade'
+      Material: IRON_SWORD
+      Enchantments:
+        SHARPNESS: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        critical: 3
+        reaper: 2
+        doublestrike: 1
+    1:
+      Name: '&8Shadow Cloak &7(Right Click)'
+      Material: INK_SAC
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW
+Effects:
+  SPEED:
+    Amplifier: 1
+    Duration: 100000

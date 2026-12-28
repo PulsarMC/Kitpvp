@@ -1,0 +1,70 @@
+Kit:
+  Permission: kp.kit.nightmare
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&5Nightmare Mask'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 35
+        Green: 20
+        Blue: 75
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        nightwalker: 1
+    Chestplate:
+      Name: '&5Dreamshroud'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        smokebomb: 2
+    Leggings:
+      Name: '&5Shadow Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 45
+        Green: 25
+        Blue: 90
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        disappear: 2
+    Boots:
+      Name: '&5Dread Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 25
+        Green: 15
+        Blue: 55
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 2
+  Items:
+    0:
+      Name: '&5&lDreadblade'
+      Material: IRON_SWORD
+      Enchantments:
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        blind: 2
+        scare: 2
+    1:
+      Name: '&5Phantom Flock &7(Right Click)'
+      Material: PHANTOM_MEMBRANE
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

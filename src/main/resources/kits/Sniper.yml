@@ -1,0 +1,85 @@
+Kit:
+  Permission: kp.kit.sniper
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&aGhillie Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 50
+        Green: 105
+        Blue: 55
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        glowing: 1
+    Chestplate:
+      Name: '&aGhillie Coat'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        arrowdeflect: 2
+    Leggings:
+      Name: '&aGhillie Pants'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 40
+        Green: 85
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&aSilent Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 50
+        Green: 105
+        Blue: 55
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&aCombat Knife'
+      Material: STONE_SWORD
+      Enchantments:
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        forcefield: 2
+    1:
+      Name: '&a&lDeadeye Longbow'
+      Material: BOW
+      Enchantments:
+        POWER: 3
+        PUNCH: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        sniper: 3
+        longbow: 2
+        piercing: 2
+        bowmaster: 2
+    2:
+      Name: '&aHunter''s Focus &7(Right Click)'
+      Material: SPYGLASS
+    7:
+      Name: '&aSniper Arrows'
+      Material: ARROW
+      Amount: 64
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

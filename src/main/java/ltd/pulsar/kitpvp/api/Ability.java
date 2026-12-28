@@ -20,6 +20,8 @@ public class Ability {
    private int soundVolume;
    private final List<PotionEffect> effects;
    private final List<String> commands;
+   private MountConfig mount;
+   private SummonConfig summon;
 
    public Ability(String name) {
       this.name = name;
@@ -112,5 +114,63 @@ public class Ability {
 
    public List<String> getCommands() {
       return this.commands;
+   }
+
+   public MountConfig getMount() {
+      return this.mount;
+   }
+
+   public void setMount(MountConfig mount) {
+      this.mount = mount;
+   }
+
+   public SummonConfig getSummon() {
+      return this.summon;
+   }
+
+   public void setSummon(SummonConfig summon) {
+      this.summon = summon;
+   }
+
+   public static class MountConfig {
+      public final String type;
+      public final int durationSeconds;
+      public final String armorMaterial;
+      public final double speed;
+      public final double jumpStrength;
+      public final double health;
+      public final String customName;
+
+      public MountConfig(String type, int durationSeconds, String armorMaterial, double speed, double jumpStrength, double health, String customName) {
+         this.type = type;
+         this.durationSeconds = durationSeconds;
+         this.armorMaterial = armorMaterial;
+         this.speed = speed;
+         this.jumpStrength = jumpStrength;
+         this.health = health;
+         this.customName = customName;
+      }
+   }
+
+   public static class SummonConfig {
+      public final String type;
+      public final int count;
+      public final int durationSeconds;
+      public final double health;
+      public final String customName;
+      public final int speedAmplifier;
+      public final int strengthAmplifier;
+      public final boolean baby;
+
+      public SummonConfig(String type, int count, int durationSeconds, double health, String customName, int speedAmplifier, int strengthAmplifier, boolean baby) {
+         this.type = type;
+         this.count = count;
+         this.durationSeconds = durationSeconds;
+         this.health = health;
+         this.customName = customName;
+         this.speedAmplifier = speedAmplifier;
+         this.strengthAmplifier = strengthAmplifier;
+         this.baby = baby;
+      }
    }
 }

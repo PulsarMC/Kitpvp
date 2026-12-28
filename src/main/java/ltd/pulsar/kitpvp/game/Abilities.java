@@ -79,6 +79,29 @@ public class Abilities {
          }
       }
 
+      if (resource.contains("Mount")) {
+         String type = resource.fetchString("Mount.Type");
+         int duration = resource.contains("Mount.Duration") ? resource.getInt("Mount.Duration") : 15;
+         String armor = resource.contains("Mount.Armor") ? resource.fetchString("Mount.Armor") : null;
+         double speed = resource.contains("Mount.Speed") ? resource.getDouble("Mount.Speed") : 0.0;
+         double jump = resource.contains("Mount.Jump") ? resource.getDouble("Mount.Jump") : 0.0;
+         double health = resource.contains("Mount.Health") ? resource.getDouble("Mount.Health") : 0.0;
+         String customName = resource.contains("Mount.Name") ? resource.fetchString("Mount.Name") : null;
+         ability.setMount(new Ability.MountConfig(type, duration, armor, speed, jump, health, customName));
+      }
+
+      if (resource.contains("Summon")) {
+         String type = resource.fetchString("Summon.Type");
+         int count = resource.contains("Summon.Count") ? Math.max(1, resource.getInt("Summon.Count")) : 1;
+         int duration = resource.contains("Summon.Duration") ? resource.getInt("Summon.Duration") : 12;
+         double health = resource.contains("Summon.Health") ? resource.getDouble("Summon.Health") : 0.0;
+         String customName = resource.contains("Summon.Name") ? resource.fetchString("Summon.Name") : null;
+         int speedAmp = resource.contains("Summon.Speed") ? resource.getInt("Summon.Speed") : 0;
+         int strengthAmp = resource.contains("Summon.Strength") ? resource.getInt("Summon.Strength") : 0;
+         boolean baby = resource.contains("Summon.Baby") && resource.getBoolean("Summon.Baby");
+         ability.setSummon(new Ability.SummonConfig(type, count, duration, health, customName, speedAmp, strengthAmp, baby));
+      }
+
       return ability;
    }
 

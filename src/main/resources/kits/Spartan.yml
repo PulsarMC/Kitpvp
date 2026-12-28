@@ -1,0 +1,70 @@
+Kit:
+  Permission: kp.kit.spartan
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&4Spartan Plume'
+      Material: GOLDEN_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 4
+      CustomEnchantments:
+        overload: 1
+    Chestplate:
+      Name: '&4Spartan Cuirass'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        tank: 2
+        armored: 1
+    Leggings:
+      Name: '&4Spartan Skirt'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 180
+        Green: 25
+        Blue: 25
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        chunky: 1
+    Boots:
+      Name: '&4Spartan Sandals'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 1
+  Items:
+    0:
+      Name: '&4&lDory Spear'
+      Material: IRON_SPEAR
+      Enchantments:
+        LUNGE: 1
+        SHARPNESS: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        swordsman: 2
+        berserk: 1
+        block: 2
+    1:
+      Name: '&cPhalanx Rally &7(Right Click)'
+      Material: RED_BANNER
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Offhand:
+      Name: '&4Spartan Hoplon'
+      Material: SHIELD
+      Enchantments:
+        UNBREAKING: 3
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

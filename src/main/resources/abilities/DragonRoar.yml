@@ -1,0 +1,21 @@
+Activator:
+  Name: '&6Dragon''s Roar &7(Right Click)'
+  Material: MAGMA_CREAM
+Cooldown:
+  Cooldown: '25s'
+Message:
+  Message: '%prefix% &6Two Blazes erupt to scorch your enemies for 10s!'
+Sound:
+  Sound: ENTITY_BLAZE_SHOOT
+  Pitch: 1
+  Volume: 1
+Effects:
+  FIRE_RESISTANCE:
+    Amplifier: 1
+    Duration: 12
+Summon:
+  Type: BLAZE
+  Count: 2
+  Duration: 10
+  Health: 16
+  Name: '&6%player%''s Ember'

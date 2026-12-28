@@ -1,0 +1,63 @@
+Kit:
+  Permission: kp.kit.lancer
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&bLancer Helm'
+      Material: IRON_HELMET
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 1
+    Chestplate:
+      Name: '&bLancer Cuirass'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 2
+    Leggings:
+      Name: '&bLancer Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 50
+        Green: 130
+        Blue: 220
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 1
+    Boots:
+      Name: '&bLancer Spurs'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&b&lSteel Lance'
+      Material: IRON_SPEAR
+      Enchantments:
+        LUNGE: 2
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        critical: 2
+        rebound: 1
+    1:
+      Name: '&bLancer''s Warhorse &7(Right Click)'
+      Material: IRON_HORSE_ARMOR
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

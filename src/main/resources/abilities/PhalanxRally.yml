@@ -1,0 +1,21 @@
+Activator:
+  Name: '&cPhalanx Rally &7(Right Click)'
+  Material: RED_BANNER
+Cooldown:
+  Cooldown: '22s'
+Message:
+  Message: '%prefix% &cHold the line! Resistance & Strength surge through you!'
+Sound:
+  Sound: ITEM_SHIELD_BLOCK
+  Pitch: 1
+  Volume: 1
+Effects:
+  RESISTANCE:
+    Amplifier: 2
+    Duration: 7
+  STRENGTH:
+    Amplifier: 1
+    Duration: 7
+  ABSORPTION:
+    Amplifier: 2
+    Duration: 8

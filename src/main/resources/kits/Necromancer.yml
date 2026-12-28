@@ -1,0 +1,71 @@
+Kit:
+  Permission: kp.kit.necromancer
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&2Necro Cowl'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 30
+        Green: 60
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        undeadruse: 2
+    Chestplate:
+      Name: '&2Necro Robe'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        voodoo: 2
+    Leggings:
+      Name: '&2Necro Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 25
+        Green: 45
+        Blue: 30
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        curse: 2
+    Boots:
+      Name: '&2Necro Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 30
+        Green: 60
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&2&lSoul Harvest'
+      Material: STONE_SWORD
+      Enchantments:
+        SHARPNESS: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        wither: 2
+        soulless: 2
+        lifesteal: 1
+    1:
+      Name: '&2Raise Undead &7(Right Click)'
+      Material: ZOMBIE_HEAD
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

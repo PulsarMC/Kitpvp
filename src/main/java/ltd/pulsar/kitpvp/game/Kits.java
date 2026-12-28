@@ -250,6 +250,10 @@ public class Kits {
 
    public void resetPlayerKit(String playerName) {
       this.playerKits.remove(playerName);
+      Player p = Bukkit.getPlayerExact(playerName);
+      if (p != null && this.plugin.getTemporaryEntityManager() != null) {
+         this.plugin.getTemporaryEntityManager().despawnAll(p.getUniqueId());
+      }
    }
 
    private String trimName(String kitNameWithFileEnding) {

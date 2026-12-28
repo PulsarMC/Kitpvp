@@ -1,0 +1,70 @@
+Kit:
+  Permission: kp.kit.slimeking
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&aSlime Crown'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 110
+        Green: 220
+        Blue: 95
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        angelic: 1
+    Chestplate:
+      Name: '&aGelatin Plate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ragdoll: 2
+    Leggings:
+      Name: '&aBouncy Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 90
+        Green: 200
+        Blue: 75
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        jellylegs: 1
+    Boots:
+      Name: '&aSpring Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 110
+        Green: 220
+        Blue: 95
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        springs: 3
+        rocketescape: 1
+  Items:
+    0:
+      Name: '&a&lSlime Scepter'
+      Material: IRON_SWORD
+      Enchantments:
+        KNOCKBACK: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        forcefield: 2
+    1:
+      Name: '&aSlime Squad &7(Right Click)'
+      Material: SLIME_BLOCK
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

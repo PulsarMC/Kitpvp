@@ -1,0 +1,75 @@
+Kit:
+  Permission: kp.kit.cavalier
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Cavalier Plume'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 220
+        Green: 175
+        Blue: 40
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        angelic: 1
+    Chestplate:
+      Name: '&6Cavalier Breastplate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 1
+        ward: 1
+    Leggings:
+      Name: '&6Cavalier Breeches'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 190
+        Green: 40
+        Blue: 40
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 1
+    Boots:
+      Name: '&6Cavalier Boots'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&6Cavalier Saber'
+      Material: IRON_SWORD
+      Enchantments:
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        swordsman: 2
+        rebound: 1
+    1:
+      Name: '&6Cavalier Lance'
+      Material: IRON_SPEAR
+      Enchantments:
+        LUNGE: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        critical: 1
+    2:
+      Name: '&6Gilded Steed &7(Right Click)'
+      Material: GOLDEN_HORSE_ARMOR
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -52,6 +52,14 @@ public class AbilityListener implements Listener {
                   Toolkit.runCommands(p, ability.getCommands(), "none", "none");
                }
 
+               if (ability.getMount() != null) {
+                  Game.getInstance().getTemporaryEntityManager().spawnMount(p, ability.getMount());
+               }
+
+               if (ability.getSummon() != null) {
+                  Game.getInstance().getTemporaryEntityManager().spawnSummon(p, ability.getSummon());
+               }
+
                if (ability.getCooldown() == null) {
                   ItemStack abilityItem = Toolkit.getHandItemForInteraction(e.getOriginalInteractionEvent());
                   abilityItem.setAmount(abilityItem.getAmount() - 1);

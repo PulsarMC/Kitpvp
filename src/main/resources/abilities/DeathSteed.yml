@@ -1,0 +1,18 @@
+Activator:
+  Name: '&8Skeletal Charger &7(Right Click)'
+  Material: BONE
+Cooldown:
+  Cooldown: '26s'
+Message:
+  Message: '%prefix% &8A Skeletal Charger rises beneath you for 16s!'
+Sound:
+  Sound: ENTITY_SKELETON_HORSE_AMBIENT
+  Pitch: 1
+  Volume: 1
+Mount:
+  Type: SKELETON_HORSE
+  Duration: 16
+  Speed: 0.34
+  Jump: 0.85
+  Health: 28
+  Name: '&8%player%''s Death Steed'

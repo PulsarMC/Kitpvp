@@ -1,0 +1,70 @@
+Kit:
+  Permission: kp.kit.beastmaster
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Wolf Pelt Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 135
+        Green: 95
+        Blue: 55
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ravenous: 2
+    Chestplate:
+      Name: '&6Beastmaster Tunic'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 2
+    Leggings:
+      Name: '&6Tracker Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 105
+        Green: 75
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&6Tracker Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 85
+        Green: 60
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 2
+  Items:
+    0:
+      Name: '&6&lFang Hatchet'
+      Material: IRON_AXE
+      Enchantments:
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        bleed: 2
+        beastslayer: 2
+    1:
+      Name: '&6Call Wolf Pack &7(Right Click)'
+      Material: BONE
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

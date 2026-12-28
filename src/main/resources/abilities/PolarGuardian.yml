@@ -1,0 +1,19 @@
+Activator:
+  Name: '&fPolar Guardian &7(Right Click)'
+  Material: SNOW_BLOCK
+Cooldown:
+  Cooldown: '25s'
+Message:
+  Message: '%prefix% &fA fierce Polar Bear charges in for 12s!'
+Sound:
+  Sound: ENTITY_POLAR_BEAR_WARNING
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: POLAR_BEAR
+  Count: 1
+  Duration: 12
+  Health: 32
+  Name: '&f%player%''s Bear'
+  Speed: 2
+  Strength: 1

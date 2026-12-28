@@ -1,0 +1,17 @@
+Activator:
+  Name: '&2Bogged Archers &7(Right Click)'
+  Material: MOSS_BLOCK
+Cooldown:
+  Cooldown: '24s'
+Message:
+  Message: '%prefix% &2Two Bogged archers fire poison arrows for 11s!'
+Sound:
+  Sound: ENTITY_SKELETON_AMBIENT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: BOGGED
+  Count: 2
+  Duration: 11
+  Health: 16
+  Name: '&2%player%''s Bogged'

@@ -1,0 +1,17 @@
+Activator:
+  Name: '&bSummon Breezes &7(Right Click)'
+  Material: BREEZE_ROD
+Cooldown:
+  Cooldown: '24s'
+Message:
+  Message: '%prefix% &bTwo Breezes swirl around you for 10s!'
+Sound:
+  Sound: ENTITY_BREEZE_INHALE
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: BREEZE
+  Count: 2
+  Duration: 10
+  Health: 18
+  Name: '&b%player%''s Breeze'

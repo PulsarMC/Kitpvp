@@ -1,0 +1,76 @@
+Kit:
+  Permission: kp.kit.tempest
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&bStorm Crest'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 65
+        Green: 165
+        Blue: 250
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        shockwave: 2
+    Chestplate:
+      Name: '&bTempest Plate'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        reflect: 2
+    Leggings:
+      Name: '&bLightning Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 145
+        Green: 95
+        Blue: 245
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        jellylegs: 1
+    Boots:
+      Name: '&bThunder Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 65
+        Green: 165
+        Blue: 250
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        springs: 2
+        gears: 1
+  Items:
+    0:
+      Name: '&b&lTempest Spear'
+      Material: COPPER_SPEAR
+      Enchantments:
+        LUNGE: 3
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        thunderlord: 3
+        strike: 2
+    1:
+      Name: '&bStorm Surge &7(Right Click)'
+      Material: LIGHTNING_ROD
+    2:
+      Name: '&fStorm Charges'
+      Material: WIND_CHARGE
+      Amount: 16
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

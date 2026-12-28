@@ -1,0 +1,18 @@
+Activator:
+  Name: '&5Unleash Brood &7(Right Click)'
+  Material: FERMENTED_SPIDER_EYE
+Cooldown:
+  Cooldown: '22s'
+Message:
+  Message: '%prefix% &5Three Venomous Cave Spiders strike for 10s!'
+Sound:
+  Sound: ENTITY_SPIDER_AMBIENT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: CAVE_SPIDER
+  Count: 3
+  Duration: 10
+  Health: 12
+  Name: '&5%player%''s Spider'
+  Speed: 2

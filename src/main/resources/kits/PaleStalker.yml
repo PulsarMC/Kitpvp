@@ -1,0 +1,69 @@
+Kit:
+  Permission: kp.kit.palestalker
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Creaking Mask'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 210
+        Green: 110
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        curse: 2
+    Chestplate:
+      Name: '&6Pale Bark Plate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 2
+    Leggings:
+      Name: '&6Pale Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 175
+        Green: 175
+        Blue: 180
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        disappear: 2
+    Boots:
+      Name: '&6Resin Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 210
+        Green: 110
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&6&lHeartwood Axe'
+      Material: IRON_AXE
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        paralyze: 2
+        blind: 2
+    1:
+      Name: '&6Creaking Terror &7(Right Click)'
+      Material: RESIN_CLUMP
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,19 @@
+Activator:
+  Name: '&7Silverfish Surge &7(Right Click)'
+  Material: COBBLESTONE
+Cooldown:
+  Cooldown: '20s'
+Message:
+  Message: '%prefix% &7Five rapid Silverfish swarm your target for 10s!'
+Sound:
+  Sound: ENTITY_SILVERFISH_AMBIENT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: SILVERFISH
+  Count: 5
+  Duration: 10
+  Health: 10
+  Name: '&7%player%''s Swarm'
+  Speed: 2
+  Strength: 1

@@ -1,0 +1,67 @@
+Kit:
+  Permission: kp.kit.royalguard
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&5Royal Helm'
+      Material: IRON_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        overload: 1
+    Chestplate:
+      Name: '&5Royal Cuirass'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 2
+    Leggings:
+      Name: '&5Royal Tassets'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 115
+        Green: 45
+        Blue: 185
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        exalted: 2
+    Boots:
+      Name: '&5Royal Greaves'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 1
+  Items:
+    0:
+      Name: '&5&lImperial Halberd'
+      Material: NETHERITE_SPEAR
+      Enchantments:
+        LUNGE: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        block: 2
+        rebound: 1
+    1:
+      Name: '&5Imperial Warhorse &7(Right Click)'
+      Material: NETHERITE_HORSE_ARMOR
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Offhand:
+      Name: '&5Royal Crest Shield'
+      Material: SHIELD
+      Enchantments:
+        UNBREAKING: 3
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

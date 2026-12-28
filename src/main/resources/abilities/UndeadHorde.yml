@@ -1,0 +1,19 @@
+Activator:
+  Name: '&2Raise Undead &7(Right Click)'
+  Material: ZOMBIE_HEAD
+Cooldown:
+  Cooldown: '24s'
+Message:
+  Message: '%prefix% &2Three Undead Minions rise for 12s!'
+Sound:
+  Sound: ENTITY_ZOMBIE_AMBIENT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: ZOMBIE
+  Count: 3
+  Duration: 12
+  Health: 18
+  Name: '&2%player%''s Thrall'
+  Speed: 2
+  Strength: 1

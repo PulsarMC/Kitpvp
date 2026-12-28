@@ -1,0 +1,84 @@
+Kit:
+  Permission: kp.kit.nomad
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&eNomad Turban'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 225
+        Green: 195
+        Blue: 130
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        glowing: 1
+    Chestplate:
+      Name: '&eNomad Tunic'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        arrowdeflect: 2
+    Leggings:
+      Name: '&eNomad Trousers'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 200
+        Green: 165
+        Blue: 105
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&eNomad Sandals'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 180
+        Green: 140
+        Blue: 85
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&eNomad Pike'
+      Material: STONE_SPEAR
+      Enchantments:
+        LUNGE: 2
+        SHARPNESS: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        forcefield: 2
+    1:
+      Name: '&eDune Bow'
+      Material: BOW
+      Enchantments:
+        POWER: 2
+        PUNCH: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        longbow: 2
+        sniper: 1
+    2:
+      Name: '&eDesert Camel &7(Right Click)'
+      Material: SAND
+    7:
+      Name: '&eSand Arrows'
+      Material: ARROW
+      Amount: 48
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

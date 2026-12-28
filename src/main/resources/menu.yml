@@ -1,393 +1,1108 @@
-# To learn more about customizing the menu, please
-# visit the menu.yml documentation on GitHub:
-# https://github.com/cervinakuy/KitPvP/wiki/menu.yml
+# Multi-page Kit Menu (3 full pages = 63 kits)
 
 Menu:
   General:
-    Title: Kits
+    Title: '&b&lPulsar Kits'
     Size: 54
-  Items:
-    '10':
-      Name: '&a&lFighter Kit'
-      Material: IRON_CHESTPLATE
-      Lore:
-      - '&6Ability: &7Rechargeable Health Pack'
-      - '&dEnchants: &7Critical, Rebound, Featherweight,'
-      - '&7Armored, Angelic, Ward, Swordsman, Gears'
-      - ' '
-      - '&7- Iron Sword (Sharpness I)'
-      - '&7- Full Iron Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Fighter'
-        Right-Click:
-        - 'player: kp preview Fighter'
-    '11':
-      Name: '&a&lArcher Kit'
-      Material: BOW
-      Lore:
-      - '&6Ability: &710 Fire Arrows'
-      - '&dEnchants: &7Sniper, Piercing, Snare, Striker,'
-      - '&7Forcefield, Arrow Deflect, Dodge, Gears'
-      - ' '
-      - '&7- Bow (Power II) + 64 Arrows'
-      - '&7- Stone Sword + Chainmail Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Archer'
-        Right-Click:
-        - 'player: kp preview Archer'
-    '12':
-      Name: '&a&lTank Kit'
-      Material: DIAMOND_CHESTPLATE
-      Lore:
-      - '&6Ability: &7Rechargeable Speed Boost'
-      - '&dEnchants: &7Chunky, Armored, Overload, Heavy,'
-      - '&7Tank, Reflect, Block, Paralyze, Exalted'
-      - ' '
-      - '&7- Iron Sword'
-      - '&7- Diamond/Iron Heavy Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Tank'
-        Right-Click:
-        - 'player: kp preview Tank'
-    '13':
-      Name: '&a&lSoldier Kit'
-      Material: IRON_HOE
-      Lore:
-      - '&6Ability: &7Gun with 5 Ammo'
-      - '&dEnchants: &7Explosive, Piercing, Berserk,'
-      - '&7Sharpness Hook, Snap, Arrow Deflect, Ward'
-      - ' '
-      - '&7- Iron Sword + Bow + Fishing Rod'
-      - '&7- Leather/Chain Tactical Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Soldier'
-        Right-Click:
-        - 'player: kp preview Soldier'
-    '14':
-      Name: '&a&lBomber Kit'
-      Material: TNT
-      Lore:
-      - '&6Ability: &73 TNT Trails + 16 Throwable TNT'
-      - '&dEnchants: &7Infernal, Creeper Armor, Molten,'
-      - '&7Explosive Demise, Rocket Escape'
-      - ' '
-      - '&7- Iron Sword + Permanent Speed II'
-      - '&7- Blast-Protected Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Bomber'
-        Right-Click:
-        - 'player: kp preview Bomber'
-    '15':
-      Name: '&6&lKangaroo Kit'
-      Material: MACE
-      Lore:
-      - '&6Ability: &710 Launchers'
-      - '&dEnchants: &7Jelly Legs, Springs, Aegis, Plummet,'
-      - '&7Launch, Featherweight, Density II, Wind Burst'
-      - ' '
-      - '&7- Kangaroo''s Mace + Iron Sword'
-      - '&7- Reinforced Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Kangaroo'
-        Right-Click:
-        - 'player: kp preview Kangaroo'
-    '16':
-      Name: '&a&lWarper Kit'
-      Material: ENDER_PEARL
-      Lore:
-      - '&6Ability: &73 Teleporters + 4 Ender Pearls'
-      - '&dEnchants: &7Magnet, Double Strike, Confuse,'
-      - '&7Trickster, Disappear, Dodge, Gears'
-      - ' '
-      - '&7- Iron Sword'
-      - '&7- Shadow Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Warper'
-        Right-Click:
-        - 'player: kp preview Warper'
-    '19':
-      Name: '&a&lWitch Kit'
-      Material: BREWING_STAND
-      Lore:
-      - '&6Ability: &7Infinite Potion Switcher'
-      - '&dEnchants: &7Poison, Confuse, Famine,'
-      - '&7Poisoned, Voodoo, Wither, Angelic'
-      - ' '
-      - '&7- Iron Sword'
-      - '&7- Alchemist Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Witch'
-        Right-Click:
-        - 'player: kp preview Witch'
-    '20':
-      Name: '&a&lNinja Kit'
-      Material: NETHER_STAR
-      Lore:
-      - '&6Ability: &73 Vanish Stars'
-      - '&dEnchants: &7Blind, Critical, Double Strike,'
-      - '&7Smoke Bomb, Disappear, Dodge, Gears'
-      - ' '
-      - '&7- Iron Sword (Sharpness I) + Speed I'
-      - '&7- Shadow Chainmail Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Ninja'
-        Right-Click:
-        - 'player: kp preview Ninja'
-    '21':
-      Name: '&e&lThunderbolt Kit'
-      Material: BLAZE_ROD
-      Lore:
-      - '&6Ability: &73 Lightning Strikes'
-      - '&dEnchants: &7Thunderlord, Deranged, Strike,'
-      - '&7Paralyze, Shockwave, Convulse, Reflect'
-      - ' '
-      - '&7- Golden Sword (Sharpness III)'
-      - '&7- Storm Gold Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Thunderbolt'
-        Right-Click:
-        - 'player: kp preview Thunderbolt'
-    '22':
-      Name: '&c&lVampire Kit'
-      Material: GHAST_TEAR
-      Lore:
-      - '&6Ability: &75 Blood Suckers'
-      - '&dEnchants: &7Vampire, Lifesteal, Rebound,'
-      - '&7Ravenous, Unholy, Voodoo, Overload'
-      - ' '
-      - '&7- Vampire''s Fang (Iron Sword)'
-      - '&7- Crimson Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Vampire'
-        Right-Click:
-        - 'player: kp preview Vampire'
-    '23':
-      Name: '&a&lRhino Kit'
-      Material: DIAMOND_HELMET
-      Lore:
-      - '&6Ability: &7Rechargeable Stampede'
-      - '&dEnchants: &7Berserk, Forcefield, Armored,'
-      - '&7Chunky, Heavy, Convulse'
-      - ' '
-      - '&7- Iron Sword (Knockback I)'
-      - '&7- Diamond Helmet + Reinforced Leather'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Rhino'
-        Right-Click:
-        - 'player: kp preview Rhino'
-    '24':
-      Name: '&a&lTrickster Kit'
-      Material: EGG
-      Lore:
-      - '&6Ability: &74 Switcher Pellets'
-      - '&dEnchants: &7Trickster, Ragdoll, Dodge, Confuse,'
-      - '&7Blind, Snap, Poisoned Hook, Smoke Bomb'
-      - ' '
-      - '&7- Stone Sword (Knockback II) + Rod'
-      - '&7- Diamond Chestplate + Thorns Leather'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Trickster'
-        Right-Click:
-        - 'player: kp preview Trickster'
-    '25':
-      Name: '&5&lWarlock Kit'
-      Material: FIRE_CHARGE
-      Lore:
-      - '&6Ability: &7Rechargeable Soul Surge'
-      - '&dEnchants: &7Piercing, Sniper, Perish, Lifesteal,'
-      - '&7Spirits, Shockwave, Curse, Wither, Overload'
-      - ' '
-      - '&7- The Fiend (Infinity Flame Bow) + Dagger'
-      - '&7- 4 Ender Pearls + Warlock Robes'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Warlock'
-        Right-Click:
-        - 'player: kp preview Warlock'
-    '28':
-      Name: '&b&lPoseidon Kit'
-      Material: TRIDENT
-      Lore:
-      - '&6Ability: &7Rechargeable Tidal Surge'
-      - '&dEnchants: &7Poseidon, Strife, Impact, Deadshot,'
-      - '&7Chaos, Water Walker, Aqua, Angelic, Ward'
-      - ' '
-      - '&7- Trident of the Depths (Loyalty III)'
-      - '&7- Diamond Crown + Ocean Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Poseidon'
-        Right-Click:
-        - 'player: kp preview Poseidon'
-    '29':
-      Name: '&6&lPyromancer Kit'
-      Material: BLAZE_POWDER
-      Lore:
-      - '&6Ability: &7Rechargeable Inferno Nova'
-      - '&dEnchants: &7Inflame, Infernal, Hellfire, Molten,'
-      - '&7Obsidian Shield, Extinguish, Lava Walker'
-      - ' '
-      - '&7- Ember Cleaver (Axe) + Hellfire Bow'
-      - '&7- Fireproof Gold/Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Pyromancer'
-        Right-Click:
-        - 'player: kp preview Pyromancer'
-    '30':
-      Name: '&b&lFrostbite Kit'
-      Material: PACKED_ICE
-      Lore:
-      - '&6Ability: &7Rechargeable Glacial Armor'
-      - '&dEnchants: &7Ice Aspect, Permafrost, Paralyze,'
-      - '&7Frozen, Armored, Ward, Gears'
-      - ' '
-      - '&7- Glacier Blade (Iron Sword) + 16 Snowballs'
-      - '&7- Iron Chestplate + Frost Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Frostbite'
-        Right-Click:
-        - 'player: kp preview Frostbite'
-    '31':
-      Name: '&c&lBerserker Kit'
-      Material: IRON_AXE
-      Lore:
-      - '&6Ability: &7Rechargeable Bloodlust'
-      - '&dEnchants: &7Barbarian, Bleed, Blunt Force, Cleave,'
-      - '&7Berserk, Reaper, Overload, Reflect, Ragdoll'
-      - ' '
-      - '&7- Gorehowl Battleaxe (Sharpness I)'
-      - '&7- Crimson Leather + Iron Greaves/Boots'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Berserker'
-        Right-Click:
-        - 'player: kp preview Berserker'
-    '32':
-      Name: '&2&lMarksman Kit'
-      Material: CROSSBOW
-      Lore:
-      - '&6Ability: &7Rechargeable Eagle Eye'
-      - '&dEnchants: &7Marksman, Frenzy, Missile, Virus,'
-      - '&7Perish, Forcefield, Arrow Deflect, Dodge'
-      - ' '
-      - '&7- Viper Crossbow (Quick Charge II, Multishot)'
-      - '&7- Stone Sword + 48 Bolts + Scout Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Marksman'
-        Right-Click:
-        - 'player: kp preview Marksman'
-    '33':
-      Name: '&e&lPaladin Kit'
-      Material: SHIELD
-      Lore:
-      - '&6Ability: &7Rechargeable Divine Shield'
-      - '&dEnchants: &7Exalted, Block, Rebound, Angelic,'
-      - '&7Safeguard, Guardians, Overload, Armored'
-      - ' '
-      - '&7- Oathkeeper (Iron Sword) + Offhand Shield'
-      - '&7- Iron Helm/Chest + Holy Leather Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Paladin'
-        Right-Click:
-        - 'player: kp preview Paladin'
-    '34':
-      Name: '&5&lPhantom Kit'
-      Material: ELYTRA
-      Lore:
-      - '&6Ability: &7Rechargeable Shadow Dash'
-      - '&dEnchants: &7Slingshot, Momentum, Reinforced, Rush,'
-      - '&7Blind, Double Strike, Jelly Legs, Rocket Escape'
-      - ' '
-      - '&7- Nightwing Blade + 16 Boost Rockets'
-      - '&7- Phantom Wings (Elytra) + Shadow Armor'
-      - ' '
-      - '&eLeft-click to select.'
-      - '&eRight-click to preview.'
-      Commands:
-        Left-Click:
-        - 'player: kp kit Phantom'
-        Right-Click:
-        - 'player: kp preview Phantom'
-    '49':
-      Name: '&c&lClose'
-      Material: BARRIER
-      Lore:
-      - '&7Click to close the Kit Menu.'
-      Commands: []
+  Pages:
+    '1':
+      Title: '&b&lKits &8(Page 1/3 - Classic)'
+      Items:
+        '10':
+          Name: '&a&lFighter Kit'
+          Material: IRON_CHESTPLATE
+          Lore:
+          - '&6Ability: &7Rechargeable Health Pack'
+          - '&dEnchants: &7Critical, Rebound, Featherweight,'
+          - '&7Armored, Angelic, Ward, Swordsman, Gears'
+          - ' '
+          - '&7- Iron Sword (Sharpness I)'
+          - '&7- Full Iron Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Fighter'
+            Right-Click:
+            - 'player: kp preview Fighter'
+        '11':
+          Name: '&a&lArcher Kit'
+          Material: BOW
+          Lore:
+          - '&6Ability: &710 Fire Arrows'
+          - '&dEnchants: &7Sniper, Piercing, Snare, Striker,'
+          - '&7Forcefield, Arrow Deflect, Dodge, Gears'
+          - ' '
+          - '&7- Bow (Power II) + 64 Arrows'
+          - '&7- Stone Sword + Chainmail Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Archer'
+            Right-Click:
+            - 'player: kp preview Archer'
+        '12':
+          Name: '&a&lTank Kit'
+          Material: DIAMOND_CHESTPLATE
+          Lore:
+          - '&6Ability: &7Rechargeable Speed Boost'
+          - '&dEnchants: &7Chunky, Armored, Overload, Heavy,'
+          - '&7Tank, Reflect, Block, Paralyze, Exalted'
+          - ' '
+          - '&7- Iron Sword'
+          - '&7- Diamond/Iron Heavy Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Tank'
+            Right-Click:
+            - 'player: kp preview Tank'
+        '13':
+          Name: '&a&lSoldier Kit'
+          Material: IRON_HOE
+          Lore:
+          - '&6Ability: &7Gun with 5 Ammo'
+          - '&dEnchants: &7Explosive, Piercing, Berserk,'
+          - '&7Sharpness Hook, Snap, Arrow Deflect, Ward'
+          - ' '
+          - '&7- Iron Sword + Bow + Fishing Rod'
+          - '&7- Leather/Chain Tactical Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Soldier'
+            Right-Click:
+            - 'player: kp preview Soldier'
+        '14':
+          Name: '&a&lBomber Kit'
+          Material: TNT
+          Lore:
+          - '&6Ability: &73 TNT Trails + 16 Throwable TNT'
+          - '&dEnchants: &7Infernal, Creeper Armor, Molten,'
+          - '&7Explosive Demise, Rocket Escape'
+          - ' '
+          - '&7- Iron Sword + Permanent Speed II'
+          - '&7- Blast-Protected Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Bomber'
+            Right-Click:
+            - 'player: kp preview Bomber'
+        '15':
+          Name: '&6&lKangaroo Kit'
+          Material: MACE
+          Lore:
+          - '&6Ability: &710 Launchers'
+          - '&dEnchants: &7Jelly Legs, Springs, Aegis, Plummet,'
+          - '&7Launch, Featherweight, Density II, Wind Burst'
+          - ' '
+          - '&7- Kangaroo''s Mace + Iron Sword'
+          - '&7- Reinforced Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Kangaroo'
+            Right-Click:
+            - 'player: kp preview Kangaroo'
+        '16':
+          Name: '&a&lWarper Kit'
+          Material: ENDER_PEARL
+          Lore:
+          - '&6Ability: &73 Teleporters + 4 Ender Pearls'
+          - '&dEnchants: &7Magnet, Double Strike, Confuse,'
+          - '&7Trickster, Disappear, Dodge, Gears'
+          - ' '
+          - '&7- Iron Sword'
+          - '&7- Shadow Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Warper'
+            Right-Click:
+            - 'player: kp preview Warper'
+        '19':
+          Name: '&a&lWitch Kit'
+          Material: BREWING_STAND
+          Lore:
+          - '&6Ability: &7Infinite Potion Switcher'
+          - '&dEnchants: &7Poison, Confuse, Famine,'
+          - '&7Poisoned, Voodoo, Wither, Angelic'
+          - ' '
+          - '&7- Iron Sword'
+          - '&7- Alchemist Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Witch'
+            Right-Click:
+            - 'player: kp preview Witch'
+        '20':
+          Name: '&a&lNinja Kit'
+          Material: NETHER_STAR
+          Lore:
+          - '&6Ability: &73 Vanish Stars'
+          - '&dEnchants: &7Blind, Critical, Double Strike,'
+          - '&7Smoke Bomb, Disappear, Dodge, Gears'
+          - ' '
+          - '&7- Iron Sword (Sharpness I) + Speed I'
+          - '&7- Shadow Chainmail Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Ninja'
+            Right-Click:
+            - 'player: kp preview Ninja'
+        '21':
+          Name: '&e&lThunderbolt Kit'
+          Material: BLAZE_ROD
+          Lore:
+          - '&6Ability: &73 Lightning Strikes'
+          - '&dEnchants: &7Thunderlord, Deranged, Strike,'
+          - '&7Paralyze, Shockwave, Convulse, Reflect'
+          - ' '
+          - '&7- Golden Sword (Sharpness III)'
+          - '&7- Storm Gold Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Thunderbolt'
+            Right-Click:
+            - 'player: kp preview Thunderbolt'
+        '22':
+          Name: '&c&lVampire Kit'
+          Material: GHAST_TEAR
+          Lore:
+          - '&6Ability: &75 Blood Suckers'
+          - '&dEnchants: &7Vampire, Lifesteal, Rebound,'
+          - '&7Ravenous, Unholy, Voodoo, Overload'
+          - ' '
+          - '&7- Vampire''s Fang (Iron Sword)'
+          - '&7- Crimson Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Vampire'
+            Right-Click:
+            - 'player: kp preview Vampire'
+        '23':
+          Name: '&a&lRhino Kit'
+          Material: DIAMOND_HELMET
+          Lore:
+          - '&6Ability: &7Rechargeable Stampede'
+          - '&dEnchants: &7Berserk, Forcefield, Armored,'
+          - '&7Chunky, Heavy, Convulse'
+          - ' '
+          - '&7- Iron Sword (Knockback I)'
+          - '&7- Diamond Helmet + Reinforced Leather'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Rhino'
+            Right-Click:
+            - 'player: kp preview Rhino'
+        '24':
+          Name: '&a&lTrickster Kit'
+          Material: EGG
+          Lore:
+          - '&6Ability: &74 Switcher Pellets'
+          - '&dEnchants: &7Trickster, Ragdoll, Dodge, Confuse,'
+          - '&7Blind, Snap, Poisoned Hook, Smoke Bomb'
+          - ' '
+          - '&7- Stone Sword (Knockback II) + Rod'
+          - '&7- Diamond Chestplate + Thorns Leather'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Trickster'
+            Right-Click:
+            - 'player: kp preview Trickster'
+        '25':
+          Name: '&5&lWarlock Kit'
+          Material: FIRE_CHARGE
+          Lore:
+          - '&6Ability: &7Rechargeable Soul Surge'
+          - '&dEnchants: &7Piercing, Sniper, Perish, Lifesteal,'
+          - '&7Spirits, Shockwave, Curse, Wither, Overload'
+          - ' '
+          - '&7- The Fiend (Infinity Flame Bow) + Dagger'
+          - '&7- 4 Ender Pearls + Warlock Robes'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Warlock'
+            Right-Click:
+            - 'player: kp preview Warlock'
+        '28':
+          Name: '&b&lPoseidon Kit'
+          Material: TRIDENT
+          Lore:
+          - '&6Ability: &7Rechargeable Tidal Surge'
+          - '&dEnchants: &7Poseidon, Strife, Impact, Deadshot,'
+          - '&7Chaos, Water Walker, Aqua, Angelic, Ward'
+          - ' '
+          - '&7- Trident of the Depths (Loyalty III)'
+          - '&7- Diamond Crown + Ocean Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Poseidon'
+            Right-Click:
+            - 'player: kp preview Poseidon'
+        '29':
+          Name: '&6&lPyromancer Kit'
+          Material: BLAZE_POWDER
+          Lore:
+          - '&6Ability: &7Rechargeable Inferno Nova'
+          - '&dEnchants: &7Inflame, Infernal, Hellfire, Molten,'
+          - '&7Obsidian Shield, Extinguish, Lava Walker'
+          - ' '
+          - '&7- Ember Cleaver (Axe) + Hellfire Bow'
+          - '&7- Fireproof Gold/Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Pyromancer'
+            Right-Click:
+            - 'player: kp preview Pyromancer'
+        '30':
+          Name: '&b&lFrostbite Kit'
+          Material: PACKED_ICE
+          Lore:
+          - '&6Ability: &7Rechargeable Glacial Armor'
+          - '&dEnchants: &7Ice Aspect, Permafrost, Paralyze,'
+          - '&7Frozen, Armored, Ward, Gears'
+          - ' '
+          - '&7- Glacier Blade (Iron Sword) + 16 Snowballs'
+          - '&7- Iron Chestplate + Frost Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Frostbite'
+            Right-Click:
+            - 'player: kp preview Frostbite'
+        '31':
+          Name: '&c&lBerserker Kit'
+          Material: IRON_AXE
+          Lore:
+          - '&6Ability: &7Rechargeable Bloodlust'
+          - '&dEnchants: &7Barbarian, Bleed, Blunt Force, Cleave,'
+          - '&7Berserk, Reaper, Overload, Reflect, Ragdoll'
+          - ' '
+          - '&7- Gorehowl Battleaxe (Sharpness I)'
+          - '&7- Crimson Leather + Iron Greaves/Boots'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Berserker'
+            Right-Click:
+            - 'player: kp preview Berserker'
+        '32':
+          Name: '&2&lMarksman Kit'
+          Material: CROSSBOW
+          Lore:
+          - '&6Ability: &7Rechargeable Eagle Eye'
+          - '&dEnchants: &7Marksman, Frenzy, Missile, Virus,'
+          - '&7Perish, Forcefield, Arrow Deflect, Dodge'
+          - ' '
+          - '&7- Viper Crossbow (Quick Charge II, Multishot)'
+          - '&7- Stone Sword + 48 Bolts + Scout Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Marksman'
+            Right-Click:
+            - 'player: kp preview Marksman'
+        '33':
+          Name: '&e&lPaladin Kit'
+          Material: SHIELD
+          Lore:
+          - '&6Ability: &7Rechargeable Divine Shield'
+          - '&dEnchants: &7Exalted, Block, Rebound, Angelic,'
+          - '&7Safeguard, Guardians, Overload, Armored'
+          - ' '
+          - '&7- Oathkeeper (Iron Sword) + Offhand Shield'
+          - '&7- Iron Helm/Chest + Holy Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Paladin'
+            Right-Click:
+            - 'player: kp preview Paladin'
+        '34':
+          Name: '&5&lPhantom Kit'
+          Material: ELYTRA
+          Lore:
+          - '&6Ability: &7Rechargeable Shadow Dash'
+          - '&dEnchants: &7Slingshot, Momentum, Reinforced, Rush,'
+          - '&7Blind, Double Strike, Jelly Legs, Rocket Escape'
+          - ' '
+          - '&7- Nightwing Blade + 16 Boost Rockets'
+          - '&7- Phantom Wings (Elytra) + Shadow Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Phantom'
+            Right-Click:
+            - 'player: kp preview Phantom'
+    '2':
+      Title: '&b&lKits &8(Page 2/3 - Spears, Riders & Summons)'
+      Items:
+        '10':
+          Name: '&b&lLancer Kit'
+          Material: IRON_SPEAR
+          Lore:
+          - '&6Ability: &7Summon Iron Warhorse (15s)'
+          - '&dEnchants: &7Critical, Rebound, Armored, Gears'
+          - ' '
+          - '&7- Iron Spear (Lunge II, Sharpness I)'
+          - '&7- Iron/Blue Cavalry Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Lancer'
+            Right-Click:
+            - 'player: kp preview Lancer'
+        '11':
+          Name: '&f&lValkyrie Kit'
+          Material: DIAMOND_SPEAR
+          Lore:
+          - '&6Ability: &7Valkyrie Wings (Jump + Slow Fall)'
+          - '&dEnchants: &7Featherweight, Strike, Angelic, Springs'
+          - ' '
+          - '&7- Diamond Spear (Lunge III, Knockback I)'
+          - '&7- Golden & White Winged Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Valkyrie'
+            Right-Click:
+            - 'player: kp preview Valkyrie'
+        '12':
+          Name: '&c&lDragoon Kit'
+          Material: NETHERITE_SPEAR
+          Lore:
+          - '&6Ability: &7Dragon''s Roar (2 Blazes for 10s)'
+          - '&dEnchants: &7Infernal, Cleave, Molten, Obsidian Shield'
+          - ' '
+          - '&7- Netherite Spear (Lunge II, Fire Aspect)'
+          - '&7- Dragonscale Crimson Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Dragoon'
+            Right-Click:
+            - 'player: kp preview Dragoon'
+        '13':
+          Name: '&4&lSpartan Kit'
+          Material: RED_BANNER
+          Lore:
+          - '&6Ability: &7Phalanx Rally (Res II + Str I)'
+          - '&dEnchants: &7Swordsman, Berserk, Block, Tank'
+          - ' '
+          - '&7- Iron Spear (Lunge I, Sharpness II) + Shield'
+          - '&7- Crimson & Bronze Spartan Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Spartan'
+            Right-Click:
+            - 'player: kp preview Spartan'
+        '14':
+          Name: '&6&lCopperguard Kit'
+          Material: COPPER_SPEAR
+          Lore:
+          - '&6Ability: &7Storm Sentinel (Iron Golem 11s)'
+          - '&dEnchants: &7Thunderlord, Shockwave, Reflect, Ward'
+          - ' '
+          - '&7- Copper Spear (Lunge II, Sharpness II)'
+          - '&7- Oxidized Copper Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Copperguard'
+            Right-Click:
+            - 'player: kp preview Copperguard'
+        '15':
+          Name: '&e&lHoplite Kit'
+          Material: GOLDEN_SPEAR
+          Lore:
+          - '&6Ability: &7Spartan Rush (Speed II + Haste II)'
+          - '&dEnchants: &7Bleed, Paralyze, Exalted, Dodge'
+          - ' '
+          - '&7- Golden Spear (Lunge III, Sharpness III)'
+          - '&7- Crossbow + Shield + Gold Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Hoplite'
+            Right-Click:
+            - 'player: kp preview Hoplite'
+        '16':
+          Name: '&e&lJoust Kit'
+          Material: DIAMOND_HORSE_ARMOR
+          Lore:
+          - '&6Ability: &7Royal Charger (Diamond Horse 16s)'
+          - '&dEnchants: &7Ragdoll, Blunt Force, Heavy, Springs'
+          - ' '
+          - '&7- Diamond Spear (Lunge III, Knockback II)'
+          - '&7- Royal Tournament Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Joust'
+            Right-Click:
+            - 'player: kp preview Joust'
+        '19':
+          Name: '&6&lCavalier Kit'
+          Material: GOLDEN_HORSE_ARMOR
+          Lore:
+          - '&6Ability: &7Gilded Steed (Golden Horse 18s)'
+          - '&dEnchants: &7Swordsman, Rebound, Angelic, Gears'
+          - ' '
+          - '&7- Iron Sword + Iron Spear (Lunge II)'
+          - '&7- Noble Knight Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Cavalier'
+            Right-Click:
+            - 'player: kp preview Cavalier'
+        '20':
+          Name: '&8&lDeathKnight Kit'
+          Material: SKELETON_SKULL
+          Lore:
+          - '&6Ability: &7Skeletal Charger (Skeleton Horse 16s)'
+          - '&dEnchants: &7Wither, Vampire, Reaper, Curse'
+          - ' '
+          - '&7- Netherite Spear (Lunge I)'
+          - '&7- Dark Bone & Iron Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit DeathKnight'
+            Right-Click:
+            - 'player: kp preview DeathKnight'
+        '21':
+          Name: '&2&lPlagueRider Kit'
+          Material: ZOMBIE_HEAD
+          Lore:
+          - '&6Ability: &7Plague Steed (Zombie Horse 16s)'
+          - '&dEnchants: &7Poison, Virus, Famine, Poisoned'
+          - ' '
+          - '&7- Iron Spear (Lunge II) + Poison Potions'
+          - '&7- Blighted Leather & Chain Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit PlagueRider'
+            Right-Click:
+            - 'player: kp preview PlagueRider'
+        '22':
+          Name: '&e&lNomad Kit'
+          Material: SAND
+          Lore:
+          - '&6Ability: &7Desert Camel (High-HP Dash Mount 18s)'
+          - '&dEnchants: &7Longbow, Sniper, Arrow Deflect, Dodge'
+          - ' '
+          - '&7- Desert Bow (Power II, Punch I) + Stone Spear'
+          - '&7- Sandstorm Scout Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Nomad'
+            Right-Click:
+            - 'player: kp preview Nomad'
+        '23':
+          Name: '&c&lNetherRider Kit'
+          Material: WARPED_FUNGUS_ON_A_STICK
+          Lore:
+          - '&6Ability: &7War Strider (Fireproof Mount 16s)'
+          - '&dEnchants: &7Infernal, Molten, Lava Walker, Obsidian Shield'
+          - ' '
+          - '&7- Golden Spear (Lunge II, Fire Aspect)'
+          - '&7- Warped Fungus Stick + Nether Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit NetherRider'
+            Right-Click:
+            - 'player: kp preview NetherRider'
+        '24':
+          Name: '&b&lSkyRider Kit'
+          Material: BLUE_HARNESS
+          Lore:
+          - '&6Ability: &7Sky Ghast (Flying Mount 14s)'
+          - '&dEnchants: &7Sniper, Piercing, Jelly Legs, Rocket Escape'
+          - ' '
+          - '&7- Iron Spear (Lunge II) + Sky Bow (Power II)'
+          - '&7- Cloud-Blue Aerial Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit SkyRider'
+            Right-Click:
+            - 'player: kp preview SkyRider'
+        '25':
+          Name: '&6&lOutrider Kit'
+          Material: COPPER_HORSE_ARMOR
+          Lore:
+          - '&6Ability: &7Swift Mustang (Ultra-Fast Horse 15s)'
+          - '&dEnchants: &7Marksman, Frenzy, Dodge, Gears'
+          - ' '
+          - '&7- Quick-Charge Crossbow + Iron Spear'
+          - '&7- Light Ranger Cavalry Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Outrider'
+            Right-Click:
+            - 'player: kp preview Outrider'
+        '28':
+          Name: '&6&lBeastmaster Kit'
+          Material: BONE
+          Lore:
+          - '&6Ability: &7Call Wolf Pack (3 Wolves for 12s)'
+          - '&dEnchants: &7Bleed, Beastslayer, Ravenous, Gears'
+          - ' '
+          - '&7- Hunter''s Axe (Sharpness I)'
+          - '&7- Fur-Trimmed Tracker Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Beastmaster'
+            Right-Click:
+            - 'player: kp preview Beastmaster'
+        '29':
+          Name: '&2&lNecromancer Kit'
+          Material: ZOMBIE_HEAD
+          Lore:
+          - '&6Ability: &7Raise Undead (3 Fast Zombies 12s)'
+          - '&dEnchants: &7Wither, Undead Ruse, Soulless, Voodoo'
+          - ' '
+          - '&7- Necro Blade (Sharpness II)'
+          - '&7- Dark Necromancer Robes'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Necromancer'
+            Right-Click:
+            - 'player: kp preview Necromancer'
+        '30':
+          Name: '&e&lBeekeeper Kit'
+          Material: HONEYCOMB
+          Lore:
+          - '&6Ability: &7Release Swarm (5 Killer Bees 10s)'
+          - '&dEnchants: &7Poison, Confuse, Poisoned, Angelic'
+          - ' '
+          - '&7- Stinger Blade (Iron Sword)'
+          - '&7- Yellow & Black Apiarist Suit'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Beekeeper'
+            Right-Click:
+            - 'player: kp preview Beekeeper'
+        '31':
+          Name: '&b&lEvoker Kit'
+          Material: TOTEM_OF_UNDYING
+          Lore:
+          - '&6Ability: &7Summon Vexes (3 Vexes for 10s)'
+          - '&dEnchants: &7Voodoo, Curse, Perish, Spirits'
+          - ' '
+          - '&7- Evoker''s Fang (Iron Sword)'
+          - '&7- Illager Purple & Gold Robes'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Evoker'
+            Right-Click:
+            - 'player: kp preview Evoker'
+        '32':
+          Name: '&7&lGolemist Kit'
+          Material: IRON_BLOCK
+          Lore:
+          - '&6Ability: &7Iron Sentinel (Iron Golem 12s)'
+          - '&dEnchants: &7Heavy, Chunky, Armored, Reflect'
+          - ' '
+          - '&7- Heavy Iron Blade + Knockback I'
+          - '&7- Forged Iron Plate Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Golemist'
+            Right-Click:
+            - 'player: kp preview Golemist'
+        '33':
+          Name: '&5&lArachnid Kit'
+          Material: FERMENTED_SPIDER_EYE
+          Lore:
+          - '&6Ability: &7Unleash Brood (3 Cave Spiders 10s)'
+          - '&dEnchants: &7Poison, Snare, Blind, Springs'
+          - ' '
+          - '&7- Venom Fang (Iron Sword) + Speed I'
+          - '&7- Dark Webbed Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Arachnid'
+            Right-Click:
+            - 'player: kp preview Arachnid'
+        '34':
+          Name: '&c&lPyroSummoner Kit'
+          Material: BLAZE_ROD
+          Lore:
+          - '&6Ability: &7Blaze Guard (2 Blazes for 10s)'
+          - '&dEnchants: &7Infernal, Immolate, Molten, Fireproof'
+          - ' '
+          - '&7- Blazing Gold Blade (Fire Aspect)'
+          - '&7- Flame-Forged Gold/Leather Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit PyroSummoner'
+            Right-Click:
+            - 'player: kp preview PyroSummoner'
+    '3':
+      Title: '&b&lKits &8(Page 3/3 - Beasts, Elites & Specialists)'
+      Items:
+        '10':
+          Name: '&8&lWitherborn Kit'
+          Material: WITHER_SKELETON_SKULL
+          Lore:
+          - '&6Ability: &7Wither Guard (2 Wither Skeletons 11s)'
+          - '&dEnchants: &7Wither, Reaper, Devour, Unholy'
+          - ' '
+          - '&7- Wither Blade (Iron Sword)'
+          - '&7- Charred Nether Fortress Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Witherborn'
+            Right-Click:
+            - 'player: kp preview Witherborn'
+        '11':
+          Name: '&b&lWindcaller Kit'
+          Material: BREEZE_ROD
+          Lore:
+          - '&6Ability: &7Summon Breezes (2 Breezes 10s)'
+          - '&dEnchants: &7Forcefield, Ragdoll, Jelly Legs, Springs'
+          - ' '
+          - '&7- Iron Spear (Lunge II) + 12 Wind Charges'
+          - '&7- Trial Chamber Gale Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Windcaller'
+            Right-Click:
+            - 'player: kp preview Windcaller'
+        '12':
+          Name: '&2&lSwampWitch Kit'
+          Material: MOSS_BLOCK
+          Lore:
+          - '&6Ability: &7Bogged Archers (2 Bogged for 11s)'
+          - '&dEnchants: &7Poison, Virus, Famine, Angelic'
+          - ' '
+          - '&7- Bog Blade + Poison & Harming Potions'
+          - '&7- Mossy Bog Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit SwampWitch'
+            Right-Click:
+            - 'player: kp preview SwampWitch'
+        '13':
+          Name: '&f&lFrostcaller Kit'
+          Material: SNOW_BLOCK
+          Lore:
+          - '&6Ability: &7Polar Guardian (Polar Bear 12s)'
+          - '&dEnchants: &7Ice Aspect, Permafrost, Frozen, Ward'
+          - ' '
+          - '&7- Diamond Spear (Lunge I)'
+          - '&7- Tundra Fur & Iron Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Frostcaller'
+            Right-Click:
+            - 'player: kp preview Frostcaller'
+        '14':
+          Name: '&5&lNightmare Kit'
+          Material: PHANTOM_MEMBRANE
+          Lore:
+          - '&6Ability: &7Phantom Flock (2 Phantoms 10s)'
+          - '&dEnchants: &7Blind, Disappear, Smoke Bomb, Nightwalker'
+          - ' '
+          - '&7- Nightmare Edge (Iron Sword)'
+          - '&7- Midnight Phantom Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Nightmare'
+            Right-Click:
+            - 'player: kp preview Nightmare'
+        '15':
+          Name: '&7&lSwarmLord Kit'
+          Material: COBBLESTONE
+          Lore:
+          - '&6Ability: &7Silverfish Surge (5 Silverfish 10s)'
+          - '&dEnchants: &7Famine, Bleed, Dodge, Rebound'
+          - ' '
+          - '&7- Hive Cleaver (Stone Sword, Sharp II)'
+          - '&7- Stonehide Chain Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit SwarmLord'
+            Right-Click:
+            - 'player: kp preview SwarmLord'
+        '16':
+          Name: '&6&lPaleStalker Kit'
+          Material: RESIN_CLUMP
+          Lore:
+          - '&6Ability: &7Creaking Terror (Creaking for 10s)'
+          - '&dEnchants: &7Paralyze, Blind, Curse, Disappear'
+          - ' '
+          - '&7- Pale Oak Cleaver (Iron Axe)'
+          - '&7- Pale Garden Bark & Resin Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit PaleStalker'
+            Right-Click:
+            - 'player: kp preview PaleStalker'
+        '19':
+          Name: '&8&lRavagerKnight Kit'
+          Material: SADDLE
+          Lore:
+          - '&6Ability: &7War Ravager (Allied Ravager 10s)'
+          - '&dEnchants: &7Cleave, Heavy, Chunky, Armored'
+          - ' '
+          - '&7- Iron Axe + Iron Spear (Lunge I)'
+          - '&7- Heavy Pillager Iron Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit RavagerKnight'
+            Right-Click:
+            - 'player: kp preview RavagerKnight'
+        '20':
+          Name: '&c&lHoglinTamer Kit'
+          Material: PORKCHOP
+          Lore:
+          - '&6Ability: &7Crimson Boars (2 Hoglins for 10s)'
+          - '&dEnchants: &7Berserk, Blunt Force, Overload, Molten'
+          - ' '
+          - '&7- Crimson Axe (Golden, Sharpness II)'
+          - '&7- Crimson Forest Leather & Gold Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit HoglinTamer'
+            Right-Click:
+            - 'player: kp preview HoglinTamer'
+        '21':
+          Name: '&6&lPiglinBrute Kit'
+          Material: GOLDEN_AXE
+          Lore:
+          - '&6Ability: &7Piglin Raid (2 Piglins for 11s)'
+          - '&dEnchants: &7Barbarian, Cleave, Bleed, Armored'
+          - ' '
+          - '&7- Brute''s Golden Axe (Sharpness III)'
+          - '&7- Bastion Gold & Black Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit PiglinBrute'
+            Right-Click:
+            - 'player: kp preview PiglinBrute'
+        '22':
+          Name: '&6&lMagmaLord Kit'
+          Material: MAGMA_BLOCK
+          Lore:
+          - '&6Ability: &7Magma Pack (3 Magma Cubes 10s)'
+          - '&dEnchants: &7Molten, Infernal, Obsidian Shield, Springs'
+          - ' '
+          - '&7- Magma Blade (Iron, Fire Aspect)'
+          - '&7- Basalt & Lava-Core Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit MagmaLord'
+            Right-Click:
+            - 'player: kp preview MagmaLord'
+        '23':
+          Name: '&a&lSlimeKing Kit'
+          Material: SLIME_BLOCK
+          Lore:
+          - '&6Ability: &7Slime Squad (3 Bouncy Slimes 10s)'
+          - '&dEnchants: &7Springs, Jelly Legs, Ragdoll, Rocket Escape'
+          - ' '
+          - '&7- Bouncy Blade (Iron, Knockback II)'
+          - '&7- Elastic Slime-Green Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit SlimeKing'
+            Right-Click:
+            - 'player: kp preview SlimeKing'
+        '24':
+          Name: '&3&lTideRider Kit'
+          Material: DIAMOND_NAUTILUS_ARMOR
+          Lore:
+          - '&6Ability: &7Abyssal Nautilus (Nautilus Mount 15s)'
+          - '&dEnchants: &7Poseidon, Impact, Water Walker, Aqua'
+          - ' '
+          - '&7- Abyssal Trident (Loyalty II, Impaling II)'
+          - '&7- Deep-Sea Nautilus Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit TideRider'
+            Right-Click:
+            - 'player: kp preview TideRider'
+        '25':
+          Name: '&5&lRoyalGuard Kit'
+          Material: NETHERITE_HORSE_ARMOR
+          Lore:
+          - '&6Ability: &7Imperial Warhorse (Netherite Horse 15s)'
+          - '&dEnchants: &7Exalted, Block, Armored, Overload'
+          - ' '
+          - '&7- Netherite Spear (Lunge II) + Shield'
+          - '&7- Royal Purple & Iron Plate Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit RoyalGuard'
+            Right-Click:
+            - 'player: kp preview RoyalGuard'
+        '28':
+          Name: '&8&lAssassin Kit'
+          Material: INK_SAC
+          Lore:
+          - '&6Ability: &7Shadow Cloak (Invis + Speed III 6s)'
+          - '&dEnchants: &7Critical, Reaper, Double Strike, Disappear'
+          - ' '
+          - '&7- Shadowblade (Iron Sword, Sharp II)'
+          - '&7- Stealth Black Leather Armor + Speed I'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Assassin'
+            Right-Click:
+            - 'player: kp preview Assassin'
+        '29':
+          Name: '&6&lGladiator Kit'
+          Material: GOAT_HORN
+          Lore:
+          - '&6Ability: &7Battle Cry (Str II + Speed II 6s)'
+          - '&dEnchants: &7Swordsman, Critical, Rebound, Berserk'
+          - ' '
+          - '&7- Diamond Spear (Lunge II) + Iron Sword'
+          - '&7- Colosseum Champion Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Gladiator'
+            Right-Click:
+            - 'player: kp preview Gladiator'
+        '30':
+          Name: '&7&lBrawler Kit'
+          Material: ANVIL
+          Lore:
+          - '&6Ability: &7Iron Knuckles (Res II + Str II 6s)'
+          - '&dEnchants: &7Deathpunch, Bonecrusher, Berserk, Heavy'
+          - ' '
+          - '&7- Crusher Axe (Knockback I) + 24 HP'
+          - '&7- Heavy Bruiser Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Brawler'
+            Right-Click:
+            - 'player: kp preview Brawler'
+        '31':
+          Name: '&b&lTempest Kit'
+          Material: LIGHTNING_ROD
+          Lore:
+          - '&6Ability: &7Storm Surge (Speed III + Jump II 7s)'
+          - '&dEnchants: &7Thunderlord, Strike, Shockwave, Springs'
+          - ' '
+          - '&7- Copper Spear (Lunge III) + 16 Wind Charges'
+          - '&7- Electric Storm Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Tempest'
+            Right-Click:
+            - 'player: kp preview Tempest'
+        '32':
+          Name: '&a&lSniper Kit'
+          Material: SPYGLASS
+          Lore:
+          - '&6Ability: &7Hunter''s Focus (Invis 5s + Speed II)'
+          - '&dEnchants: &7Sniper, Longbow, Piercing, Bowmaster'
+          - ' '
+          - '&7- Longbow (Power III, Punch I) + 64 Arrows'
+          - '&7- Camo Ghillie Ranger Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Sniper'
+            Right-Click:
+            - 'player: kp preview Sniper'
+        '33':
+          Name: '&d&lAlchemist Kit'
+          Material: GLISTERING_MELON_SLICE
+          Lore:
+          - '&6Ability: &7Elixir Brew (Regen III + Absorption)'
+          - '&dEnchants: &7Poison, Confuse, Angelic, Restore'
+          - ' '
+          - '&7- Alchemist Blade + Healing/Harming Potions'
+          - '&7- Royal Magenta & White Lab Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Alchemist'
+            Right-Click:
+            - 'player: kp preview Alchemist'
+        '34':
+          Name: '&b&lChronomancer Kit'
+          Material: CLOCK
+          Lore:
+          - '&6Ability: &7Time Warp (Speed III + Regen II + Res II)'
+          - '&dEnchants: &7Paralyze, Frozen, Trickster, Rebound'
+          - ' '
+          - '&7- Diamond Spear (Lunge II) + 4 Ender Pearls'
+          - '&7- Pulsar Blue & Purple Chrono Armor'
+          - ' '
+          - '&eLeft-click to select.'
+          - '&eRight-click to preview.'
+          Commands:
+            Left-Click:
+            - 'player: kp kit Chronomancer'
+            Right-Click:
+            - 'player: kp preview Chronomancer'

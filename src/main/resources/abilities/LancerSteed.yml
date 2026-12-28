@@ -1,0 +1,19 @@
+Activator:
+  Name: '&bLancer''s Warhorse &7(Right Click)'
+  Material: IRON_HORSE_ARMOR
+Cooldown:
+  Cooldown: '25s'
+Message:
+  Message: '%prefix% &bYou mounted your armored Warhorse for 15s!'
+Sound:
+  Sound: ENTITY_HORSE_ARMOR
+  Pitch: 1
+  Volume: 1
+Mount:
+  Type: HORSE
+  Duration: 15
+  Armor: IRON_HORSE_ARMOR
+  Speed: 0.31
+  Jump: 0.8
+  Health: 26
+  Name: '&b%player%''s Warhorse'

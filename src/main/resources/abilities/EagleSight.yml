@@ -1,0 +1,21 @@
+Activator:
+  Name: '&aHunter''s Focus &7(Right Click)'
+  Material: SPYGLASS
+Cooldown:
+  Cooldown: '20s'
+Message:
+  Message: '%prefix% &aYour aim sharpens in the shadows!'
+Sound:
+  Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Pitch: 1
+  Volume: 1
+Effects:
+  INVISIBILITY:
+    Amplifier: 1
+    Duration: 5
+  SPEED:
+    Amplifier: 2
+    Duration: 7
+  NIGHT_VISION:
+    Amplifier: 1
+    Duration: 10

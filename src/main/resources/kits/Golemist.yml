@@ -1,0 +1,62 @@
+Kit:
+  Permission: kp.kit.golemist
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&7Golem Visor'
+      Material: IRON_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        heavy: 2
+    Chestplate:
+      Name: '&7Golem Core'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        chunky: 2
+        armored: 1
+    Leggings:
+      Name: '&7Golem Plates'
+      Material: IRON_LEGGINGS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        reflect: 2
+    Boots:
+      Name: '&7Golem Treads'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 180
+        Green: 185
+        Blue: 190
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 1
+  Items:
+    0:
+      Name: '&7&lForged Cleaver'
+      Material: IRON_SWORD
+      Enchantments:
+        KNOCKBACK: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        bluntforce: 2
+    1:
+      Name: '&7Iron Sentinel &7(Right Click)'
+      Material: IRON_BLOCK
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,19 @@
+Activator:
+  Name: '&6Gilded Steed &7(Right Click)'
+  Material: GOLDEN_HORSE_ARMOR
+Cooldown:
+  Cooldown: '25s'
+Message:
+  Message: '%prefix% &6You summoned your Gilded Steed for 18s!'
+Sound:
+  Sound: ENTITY_HORSE_ARMOR
+  Pitch: 1
+  Volume: 1
+Mount:
+  Type: HORSE
+  Duration: 18
+  Armor: GOLDEN_HORSE_ARMOR
+  Speed: 0.33
+  Jump: 0.9
+  Health: 28
+  Name: '&6%player%''s Steed'

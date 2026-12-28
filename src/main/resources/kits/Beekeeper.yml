@@ -1,0 +1,69 @@
+Kit:
+  Permission: kp.kit.beekeeper
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&eBeekeeper Veil'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 250
+        Green: 215
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        angelic: 2
+    Chestplate:
+      Name: '&eApiarist Jacket'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 35
+        Green: 35
+        Blue: 35
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        poisoned: 2
+    Leggings:
+      Name: '&eApiarist Pants'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 250
+        Green: 215
+        Blue: 45
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&eApiarist Boots'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&e&lQueen''s Stinger'
+      Material: IRON_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        poison: 2
+        confuse: 2
+    1:
+      Name: '&eRelease Swarm &7(Right Click)'
+      Material: HONEYCOMB
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,67 @@
+Kit:
+  Permission: kp.kit.brawler
+  Cooldown: 0
+  Level: 0
+  Health: 24
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&7Bruiser Bandana'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 95
+        Green: 95
+        Blue: 105
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        heavy: 2
+    Chestplate:
+      Name: '&7Bruiser Vest'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        chunky: 2
+    Leggings:
+      Name: '&7Bruiser Pants'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 70
+        Green: 70
+        Blue: 80
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ragdoll: 2
+    Boots:
+      Name: '&7Steel Boots'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 1
+  Items:
+    0:
+      Name: '&7&lSkullcrusher'
+      Material: IRON_AXE
+      Enchantments:
+        KNOCKBACK: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        deathpunch: 2
+        bonecrusher: 2
+        berserk: 2
+    1:
+      Name: '&7Iron Knuckles &7(Right Click)'
+      Material: ANVIL
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

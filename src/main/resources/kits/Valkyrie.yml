@@ -1,0 +1,69 @@
+Kit:
+  Permission: kp.kit.valkyrie
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&fValkyrie Diadem'
+      Material: GOLDEN_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 4
+      CustomEnchantments:
+        angelic: 2
+    Chestplate:
+      Name: '&fValkyrie Plate'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 245
+        Green: 245
+        Blue: 255
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 4
+      CustomEnchantments:
+        ward: 2
+        dodge: 2
+    Leggings:
+      Name: '&fValkyrie Tassets'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 245
+        Green: 220
+        Blue: 120
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 4
+      CustomEnchantments:
+        jellylegs: 1
+    Boots:
+      Name: '&fValkyrie Greaves'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 4
+      CustomEnchantments:
+        springs: 2
+        gears: 1
+  Items:
+    0:
+      Name: '&f&lHeavenly Spear'
+      Material: DIAMOND_SPEAR
+      Enchantments:
+        LUNGE: 3
+        KNOCKBACK: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        featherweight: 2
+        strike: 2
+    1:
+      Name: '&fValkyrie Wings &7(Right Click)'
+      Material: FEATHER
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

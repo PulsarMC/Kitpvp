@@ -1,0 +1,83 @@
+Kit:
+  Permission: kp.kit.skyrider
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&bAviator Goggles'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 110
+        Green: 195
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        glowing: 1
+    Chestplate:
+      Name: '&bSky Harness'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        arrowdeflect: 2
+    Leggings:
+      Name: '&bSky Breeches'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 225
+        Green: 240
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        jellylegs: 1
+    Boots:
+      Name: '&bCloud Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 110
+        Green: 195
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        rocketescape: 1
+        springs: 1
+  Items:
+    0:
+      Name: '&bSky Lance'
+      Material: IRON_SPEAR
+      Enchantments:
+        LUNGE: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        featherweight: 1
+    1:
+      Name: '&bCloudbow'
+      Material: BOW
+      Enchantments:
+        POWER: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        sniper: 2
+        piercing: 2
+    2:
+      Name: '&bSky Ghast &7(Right Click)'
+      Material: BLUE_HARNESS
+    7:
+      Name: '&bSky Arrows'
+      Material: ARROW
+      Amount: 48
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,21 @@
+Activator:
+  Name: '&8Shadow Cloak &7(Right Click)'
+  Material: INK_SAC
+Cooldown:
+  Cooldown: '20s'
+Message:
+  Message: '%prefix% &8You vanish into the shadows!'
+Sound:
+  Sound: ENTITY_ENDERMAN_TELEPORT
+  Pitch: 1
+  Volume: 1
+Effects:
+  INVISIBILITY:
+    Amplifier: 1
+    Duration: 6
+  SPEED:
+    Amplifier: 3
+    Duration: 6
+  STRENGTH:
+    Amplifier: 1
+    Duration: 5

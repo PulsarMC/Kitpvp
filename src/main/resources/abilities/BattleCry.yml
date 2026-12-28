@@ -1,0 +1,21 @@
+Activator:
+  Name: '&6Battle Cry &7(Right Click)'
+  Material: GOAT_HORN
+Cooldown:
+  Cooldown: '22s'
+Message:
+  Message: '%prefix% &6Your Battle Cry shakes the arena!'
+Sound:
+  Sound: EVENT_RAID_HORN
+  Pitch: 1
+  Volume: 1
+Effects:
+  STRENGTH:
+    Amplifier: 2
+    Duration: 6
+  SPEED:
+    Amplifier: 2
+    Duration: 6
+  ABSORPTION:
+    Amplifier: 2
+    Duration: 8

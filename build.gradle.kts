@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "ltd.pulsar"
-version = "2.3.0-26.3"
+version = "2.4.0-26.3"
 
 java {
     toolchain {

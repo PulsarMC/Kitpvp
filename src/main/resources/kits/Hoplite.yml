@@ -1,0 +1,77 @@
+Kit:
+  Permission: kp.kit.hoplite
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&eHoplite Helm'
+      Material: GOLDEN_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        exalted: 2
+    Chestplate:
+      Name: '&eHoplite Plate'
+      Material: GOLDEN_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        armored: 1
+    Leggings:
+      Name: '&eHoplite Greaves'
+      Material: GOLDEN_LEGGINGS
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&eHoplite Boots'
+      Material: GOLDEN_BOOTS
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&e&lGilded Pike'
+      Material: GOLDEN_SPEAR
+      Enchantments:
+        LUNGE: 3
+        SHARPNESS: 3
+        UNBREAKING: 5
+      CustomEnchantments:
+        bleed: 2
+        paralyze: 1
+    1:
+      Name: '&eHoplite Crossbow'
+      Material: CROSSBOW
+      Enchantments:
+        QUICK_CHARGE: 1
+        PIERCING: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        marksman: 1
+    2:
+      Name: '&eSpartan Rush &7(Right Click)'
+      Material: SUNFLOWER
+    7:
+      Name: '&7Hoplite Bolts'
+      Material: ARROW
+      Amount: 32
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Offhand:
+      Name: '&eGolden Buckler'
+      Material: SHIELD
+      Enchantments:
+        UNBREAKING: 3
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

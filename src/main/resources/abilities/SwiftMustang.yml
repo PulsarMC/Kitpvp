@@ -1,0 +1,19 @@
+Activator:
+  Name: '&6Swift Mustang &7(Right Click)'
+  Material: COPPER_HORSE_ARMOR
+Cooldown:
+  Cooldown: '24s'
+Message:
+  Message: '%prefix% &6You mounted your Swift Mustang for 15s!'
+Sound:
+  Sound: ENTITY_HORSE_GALLOP
+  Pitch: 1
+  Volume: 1
+Mount:
+  Type: HORSE
+  Duration: 15
+  Armor: COPPER_HORSE_ARMOR
+  Speed: 0.37
+  Jump: 0.9
+  Health: 24
+  Name: '&6%player%''s Mustang'

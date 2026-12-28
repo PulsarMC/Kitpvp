@@ -1,0 +1,73 @@
+Kit:
+  Permission: kp.kit.magmalord
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Magma Crown'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 220
+        Green: 90
+        Blue: 20
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        obsidianshield: 1
+    Chestplate:
+      Name: '&6Lava Core'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        molten: 3
+    Leggings:
+      Name: '&6Basalt Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 60
+        Green: 45
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        extinguish: 2
+    Boots:
+      Name: '&6Magma Treads'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 245
+        Green: 130
+        Blue: 25
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        springs: 2
+  Items:
+    0:
+      Name: '&6&lCinder Blade'
+      Material: IRON_SWORD
+      Enchantments:
+        FIRE_ASPECT: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        infernal: 2
+        inflame: 2
+    1:
+      Name: '&6Magma Pack &7(Right Click)'
+      Material: MAGMA_BLOCK
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

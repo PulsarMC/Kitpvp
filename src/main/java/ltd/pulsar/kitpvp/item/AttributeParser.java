@@ -16,6 +16,8 @@ import java.util.Map;
 import java.util.Optional;
 import org.bukkit.Color;
 import org.bukkit.Material;
+import org.bukkit.NamespacedKey;
+import org.bukkit.Registry;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.enchantments.Enchantment;
 import org.bukkit.inventory.ItemStack;
@@ -106,8 +108,12 @@ public class AttributeParser {
             int amplifier = resource.getInt(path + ".Enchantments." + enchantmentName);
             int level = amplifier != 0 ? amplifier : 1;
             Optional<XEnchantment> enchantmentFromConfig = XEnchantment.matchXEnchantment(enchantmentName.toUpperCase());
-            if (enchantmentFromConfig.isPresent() && enchantmentFromConfig.get().getEnchant() != null) {
-               enchantments.put(enchantmentFromConfig.get().getEnchant(), level);
+            Enchantment resolvedVanilla = enchantmentFromConfig.map(XEnchantment::getEnchant).orElse(null);
+            if (resolvedVanilla == null) {
+               resolvedVanilla = Registry.ENCHANTMENT.get(NamespacedKey.minecraft(enchantmentName.toLowerCase()));
+            }
+            if (resolvedVanilla != null) {
+               enchantments.put(resolvedVanilla, level);
             } else if (AdvancedEnchantmentsHook.isCustomEnchantment(enchantmentName)) {
                customEnchantments.put(enchantmentName, level);
             } else {

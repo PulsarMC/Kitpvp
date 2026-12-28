@@ -1,0 +1,18 @@
+Activator:
+  Name: '&8Wither Guard &7(Right Click)'
+  Material: WITHER_SKELETON_SKULL
+Cooldown:
+  Cooldown: '26s'
+Message:
+  Message: '%prefix% &8Two Wither Skeletons emerge for 11s!'
+Sound:
+  Sound: ENTITY_WITHER_SKELETON_AMBIENT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: WITHER_SKELETON
+  Count: 2
+  Duration: 11
+  Health: 20
+  Name: '&8%player%''s Wither Guard'
+  Speed: 2

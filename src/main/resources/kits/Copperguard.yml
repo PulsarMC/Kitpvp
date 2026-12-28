@@ -1,0 +1,71 @@
+Kit:
+  Permission: kp.kit.copperguard
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Copper Helm'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 200
+        Green: 110
+        Blue: 65
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        shockwave: 2
+    Chestplate:
+      Name: '&6Copper Plate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        reflect: 2
+    Leggings:
+      Name: '&6Copper Leggings'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 75
+        Green: 165
+        Blue: 145
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 2
+    Boots:
+      Name: '&6Copper Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 200
+        Green: 110
+        Blue: 65
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&6&lVoltaic Spear'
+      Material: COPPER_SPEAR
+      Enchantments:
+        LUNGE: 2
+        SHARPNESS: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        thunderlord: 2
+        spark: 2
+    1:
+      Name: '&6Storm Sentinel &7(Right Click)'
+      Material: COPPER_INGOT
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

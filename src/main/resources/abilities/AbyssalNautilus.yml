@@ -1,0 +1,25 @@
+Activator:
+  Name: '&3Abyssal Nautilus &7(Right Click)'
+  Material: DIAMOND_NAUTILUS_ARMOR
+Cooldown:
+  Cooldown: '26s'
+Message:
+  Message: '%prefix% &3You summoned an Abyssal Nautilus for 15s!'
+Sound:
+  Sound: ENTITY_DOLPHIN_SPLASH
+  Pitch: 1
+  Volume: 1
+Effects:
+  DOLPHINS_GRACE:
+    Amplifier: 1
+    Duration: 15
+  WATER_BREATHING:
+    Amplifier: 1
+    Duration: 15
+Mount:
+  Type: NAUTILUS
+  Duration: 15
+  Armor: DIAMOND_NAUTILUS_ARMOR
+  Speed: 0.3
+  Health: 28
+  Name: '&3%player%''s Nautilus'

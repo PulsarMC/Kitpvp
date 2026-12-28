@@ -1,0 +1,66 @@
+Kit:
+  Permission: kp.kit.hoglintamer
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&cTusk Helm'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 185
+        Green: 70
+        Blue: 80
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        overload: 1
+    Chestplate:
+      Name: '&cBoar Hide'
+      Material: GOLDEN_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        molten: 2
+    Leggings:
+      Name: '&cCrimson Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 145
+        Green: 45
+        Blue: 55
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        chunky: 1
+    Boots:
+      Name: '&cCrimson Boots'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&c&lTusk Cleaver'
+      Material: GOLDEN_AXE
+      Enchantments:
+        SHARPNESS: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        berserk: 2
+        bluntforce: 2
+    1:
+      Name: '&cCrimson Boars &7(Right Click)'
+      Material: PORKCHOP
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,67 @@
+Kit:
+  Permission: kp.kit.tiderider
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&3Nautilus Shell'
+      Material: DIAMOND_HELMET
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        aqua: 1
+    Chestplate:
+      Name: '&3Tide Cuirass'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 20
+        Green: 115
+        Blue: 160
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 2
+    Leggings:
+      Name: '&3Abyssal Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 15
+        Green: 85
+        Blue: 130
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 1
+    Boots:
+      Name: '&3Coral Treads'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        waterwalker: 1
+  Items:
+    0:
+      Name: '&3&lNautilus Trident'
+      Material: TRIDENT
+      Enchantments:
+        LOYALTY: 2
+        IMPALING: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        poseidon: 2
+        impact: 2
+    1:
+      Name: '&3Abyssal Nautilus &7(Right Click)'
+      Material: DIAMOND_NAUTILUS_ARMOR
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

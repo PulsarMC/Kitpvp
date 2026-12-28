@@ -1,0 +1,63 @@
+Kit:
+  Permission: kp.kit.piglinbrute
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Brute Crown'
+      Material: GOLDEN_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        overload: 1
+    Chestplate:
+      Name: '&6Bastion Plate'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 45
+        Green: 35
+        Blue: 35
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 2
+    Leggings:
+      Name: '&6Bastion Greaves'
+      Material: GOLDEN_LEGGINGS
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        reflect: 2
+    Boots:
+      Name: '&6Bastion Boots'
+      Material: GOLDEN_BOOTS
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 5
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&6&lBastion Cleaver'
+      Material: GOLDEN_AXE
+      Enchantments:
+        SHARPNESS: 3
+        UNBREAKING: 5
+      CustomEnchantments:
+        barbarian: 2
+        cleave: 2
+        bleed: 2
+    1:
+      Name: '&6Piglin Raid &7(Right Click)'
+      Material: GOLD_INGOT
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

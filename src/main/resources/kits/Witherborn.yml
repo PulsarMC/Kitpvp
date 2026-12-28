@@ -1,0 +1,70 @@
+Kit:
+  Permission: kp.kit.witherborn
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&8Wither Visage'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 28
+        Green: 26
+        Blue: 30
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        unholy: 2
+    Chestplate:
+      Name: '&8Wither Plate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        wither: 2
+    Leggings:
+      Name: '&8Wither Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 38
+        Green: 34
+        Blue: 42
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        curse: 2
+    Boots:
+      Name: '&8Ash Treads'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 25
+        Green: 25
+        Blue: 28
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&8&lWithered Claymore'
+      Material: IRON_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        wither: 2
+        reaper: 2
+        devour: 1
+    1:
+      Name: '&8Wither Guard &7(Right Click)'
+      Material: WITHER_SKELETON_SKULL
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

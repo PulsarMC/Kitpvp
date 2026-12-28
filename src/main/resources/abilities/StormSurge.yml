@@ -1,0 +1,18 @@
+Activator:
+  Name: '&bStorm Surge &7(Right Click)'
+  Material: LIGHTNING_ROD
+Cooldown:
+  Cooldown: '18s'
+Message:
+  Message: '%prefix% &bElectric winds supercharge your movement!'
+Sound:
+  Sound: ENTITY_LIGHTNING_BOLT_THUNDER
+  Pitch: 1
+  Volume: 1
+Effects:
+  SPEED:
+    Amplifier: 3
+    Duration: 7
+  JUMP_BOOST:
+    Amplifier: 2
+    Duration: 7

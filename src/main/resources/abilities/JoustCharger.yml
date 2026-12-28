@@ -1,0 +1,19 @@
+Activator:
+  Name: '&eRoyal Charger &7(Right Click)'
+  Material: DIAMOND_HORSE_ARMOR
+Cooldown:
+  Cooldown: '26s'
+Message:
+  Message: '%prefix% &eYou mounted your Royal Charger for 16s!'
+Sound:
+  Sound: ENTITY_HORSE_GALLOP
+  Pitch: 1
+  Volume: 1
+Mount:
+  Type: HORSE
+  Duration: 16
+  Armor: DIAMOND_HORSE_ARMOR
+  Speed: 0.35
+  Jump: 0.85
+  Health: 30
+  Name: '&e%player%''s Charger'

@@ -1,0 +1,73 @@
+Kit:
+  Permission: kp.kit.dragoon
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&cDragoon Helm'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 160
+        Green: 20
+        Blue: 20
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        obsidianshield: 1
+    Chestplate:
+      Name: '&cDragoon Scale'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        molten: 2
+    Leggings:
+      Name: '&cDragoon Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 130
+        Green: 15
+        Blue: 15
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        creeperarmor: 1
+    Boots:
+      Name: '&cDragoon Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 160
+        Green: 20
+        Blue: 20
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        springs: 2
+  Items:
+    0:
+      Name: '&c&lDragonfang Spear'
+      Material: NETHERITE_SPEAR
+      Enchantments:
+        LUNGE: 2
+        FIRE_ASPECT: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        infernal: 2
+        cleave: 2
+    1:
+      Name: '&6Dragon''s Roar &7(Right Click)'
+      Material: MAGMA_CREAM
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

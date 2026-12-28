@@ -1,0 +1,21 @@
+Activator:
+  Name: '&dElixir Brew &7(Right Click)'
+  Material: GLISTERING_MELON_SLICE
+Cooldown:
+  Cooldown: '22s'
+Message:
+  Message: '%prefix% &dYou drink a revitalizing elixir!'
+Sound:
+  Sound: ENTITY_GENERIC_DRINK
+  Pitch: 1
+  Volume: 1
+Effects:
+  REGENERATION:
+    Amplifier: 3
+    Duration: 5
+  ABSORPTION:
+    Amplifier: 2
+    Duration: 10
+  SPEED:
+    Amplifier: 2
+    Duration: 7

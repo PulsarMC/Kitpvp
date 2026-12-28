@@ -1,0 +1,21 @@
+Activator:
+  Name: '&fValkyrie Wings &7(Right Click)'
+  Material: FEATHER
+Cooldown:
+  Cooldown: '16s'
+Message:
+  Message: '%prefix% &fYou soar upward with Valkyrie grace!'
+Sound:
+  Sound: ENTITY_ENDER_DRAGON_FLAP
+  Pitch: 1
+  Volume: 1
+Effects:
+  JUMP_BOOST:
+    Amplifier: 3
+    Duration: 7
+  SPEED:
+    Amplifier: 2
+    Duration: 7
+  SLOW_FALLING:
+    Amplifier: 1
+    Duration: 7

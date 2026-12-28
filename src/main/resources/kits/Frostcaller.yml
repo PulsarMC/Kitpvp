@@ -1,0 +1,70 @@
+Kit:
+  Permission: kp.kit.frostcaller
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&fTundra Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 235
+        Green: 248
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        frozen: 2
+    Chestplate:
+      Name: '&fGlacier Plate'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 2
+    Leggings:
+      Name: '&fArctic Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 180
+        Green: 225
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        frozen: 2
+    Boots:
+      Name: '&fSnow Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 235
+        Green: 248
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&f&lIcicle Lance'
+      Material: DIAMOND_SPEAR
+      Enchantments:
+        LUNGE: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        iceaspect: 2
+        permafrost: 2
+    1:
+      Name: '&fPolar Guardian &7(Right Click)'
+      Material: SNOW_BLOCK
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

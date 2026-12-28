@@ -1,0 +1,67 @@
+Kit:
+  Permission: kp.kit.joust
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&eJoust Visor'
+      Material: IRON_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        heavy: 1
+    Chestplate:
+      Name: '&eJoust Tabard'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 235
+        Green: 195
+        Blue: 45
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 2
+    Leggings:
+      Name: '&eJoust Cuisses'
+      Material: IRON_LEGGINGS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ragdoll: 2
+    Boots:
+      Name: '&eJoust Spurs'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 45
+        Green: 95
+        Blue: 200
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        springs: 1
+  Items:
+    0:
+      Name: '&e&lTourney Lance'
+      Material: DIAMOND_SPEAR
+      Enchantments:
+        LUNGE: 3
+        KNOCKBACK: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        bluntforce: 2
+        critical: 1
+    1:
+      Name: '&eRoyal Charger &7(Right Click)'
+      Material: DIAMOND_HORSE_ARMOR
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

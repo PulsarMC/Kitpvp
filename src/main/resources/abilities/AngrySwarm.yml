@@ -1,0 +1,19 @@
+Activator:
+  Name: '&eRelease Swarm &7(Right Click)'
+  Material: HONEYCOMB
+Cooldown:
+  Cooldown: '22s'
+Message:
+  Message: '%prefix% &eFive furious Killer Bees swarm your foes for 10s!'
+Sound:
+  Sound: ENTITY_BEE_LOOP_AGGRESSIVE
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: BEE
+  Count: 5
+  Duration: 10
+  Health: 10
+  Name: '&e%player%''s Bee'
+  Speed: 2
+  Strength: 2

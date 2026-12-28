@@ -7,6 +7,7 @@ import ltd.pulsar.kitpvp.command.AliasCommand;
 import ltd.pulsar.kitpvp.command.MainCommand;
 import ltd.pulsar.kitpvp.game.Arena;
 import ltd.pulsar.kitpvp.game.Infobase;
+import ltd.pulsar.kitpvp.game.TemporaryEntityManager;
 import ltd.pulsar.kitpvp.listener.AbilityListener;
 import ltd.pulsar.kitpvp.listener.ArenaListener;
 import ltd.pulsar.kitpvp.listener.ArrowListener;
@@ -45,6 +46,7 @@ public class Game extends JavaPlugin implements Listener {
    private static String prefix = "None";
    private Arena arena;
    private SumoEventManager sumoEventManager;
+   private TemporaryEntityManager temporaryEntityManager;
    private Infobase database;
    private Resources resources;
    private String updateVersion = "Error";
@@ -60,6 +62,7 @@ public class Game extends JavaPlugin implements Listener {
       this.database = new Infobase(this);
       this.arena = new Arena(this, this.resources);
       this.sumoEventManager = new SumoEventManager(this);
+      this.temporaryEntityManager = new TemporaryEntityManager(this);
       PluginManager pm = Bukkit.getPluginManager();
       pm.registerEvents(this, this);
       pm.registerEvents(new EventListener(this), this);
@@ -79,6 +82,7 @@ public class Game extends JavaPlugin implements Listener {
       pm.registerEvents(new TrackerListener(this), this);
       pm.registerEvents(new MenuListener(this), this);
       pm.registerEvents(new SumoListener(this, this.sumoEventManager), this);
+      pm.registerEvents(this.temporaryEntityManager, this);
       pm.registerEvents(this.getArena().getKillStreaks(), this);
       this.getServer().getMessenger().registerOutgoingPluginChannel(this, "BungeeCord");
       MainCommand mainCommand = new MainCommand(this);
@@ -160,6 +164,9 @@ public class Game extends JavaPlugin implements Listener {
       if (this.sumoEventManager != null) {
          this.sumoEventManager.shutdown();
       }
+      if (this.temporaryEntityManager != null) {
+         this.temporaryEntityManager.despawnAll();
+      }
    }
 
    public boolean hasPlaceholderAPI() {
@@ -188,6 +195,10 @@ public class Game extends JavaPlugin implements Listener {
 
    public SumoEventManager getSumoEventManager() {
       return this.sumoEventManager;
+   }
+
+   public TemporaryEntityManager getTemporaryEntityManager() {
+      return this.temporaryEntityManager;
    }
 
    public Infobase getDatabase() {

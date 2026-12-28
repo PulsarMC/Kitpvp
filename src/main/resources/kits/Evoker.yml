@@ -1,0 +1,70 @@
+Kit:
+  Permission: kp.kit.evoker
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&bEvoker Hood'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 70
+        Green: 50
+        Blue: 105
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        spirits: 2
+    Chestplate:
+      Name: '&bEvoker Coat'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        voodoo: 2
+        curse: 1
+    Leggings:
+      Name: '&bEvoker Trousers'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 55
+        Green: 45
+        Blue: 75
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Boots:
+      Name: '&bEvoker Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 215
+        Green: 180
+        Blue: 55
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&b&lArcane Fang'
+      Material: IRON_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        perish: 2
+        paralyze: 1
+    1:
+      Name: '&bSummon Vexes &7(Right Click)'
+      Material: TOTEM_OF_UNDYING
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,18 @@
+Activator:
+  Name: '&cCrimson Boars &7(Right Click)'
+  Material: PORKCHOP
+Cooldown:
+  Cooldown: '25s'
+Message:
+  Message: '%prefix% &cTwo furious Hoglins gore your foes for 10s!'
+Sound:
+  Sound: ENTITY_HOGLIN_ANGRY
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: HOGLIN
+  Count: 2
+  Duration: 10
+  Health: 24
+  Name: '&c%player%''s Hoglin'
+  Speed: 2

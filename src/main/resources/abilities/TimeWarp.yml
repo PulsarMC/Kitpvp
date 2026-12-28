@@ -1,0 +1,21 @@
+Activator:
+  Name: '&bTime Warp &7(Right Click)'
+  Material: CLOCK
+Cooldown:
+  Cooldown: '22s'
+Message:
+  Message: '%prefix% &bTime bends around you!'
+Sound:
+  Sound: BLOCK_BEACON_ACTIVATE
+  Pitch: 1
+  Volume: 1
+Effects:
+  SPEED:
+    Amplifier: 3
+    Duration: 6
+  REGENERATION:
+    Amplifier: 2
+    Duration: 5
+  RESISTANCE:
+    Amplifier: 2
+    Duration: 5

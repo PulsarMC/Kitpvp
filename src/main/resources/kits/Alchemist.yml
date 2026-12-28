@@ -1,0 +1,85 @@
+Kit:
+  Permission: kp.kit.alchemist
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&dAlchemist Hat'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 195
+        Green: 70
+        Blue: 195
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        angelic: 2
+    Chestplate:
+      Name: '&dAlchemist Coat'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        restore: 2
+    Leggings:
+      Name: '&dAlchemist Robes'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 240
+        Green: 235
+        Blue: 250
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 2
+    Boots:
+      Name: '&dAlchemist Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 195
+        Green: 70
+        Blue: 195
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&d&lVial Blade'
+      Material: IRON_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        poison: 2
+        confuse: 2
+    1:
+      Name: '&dElixir Brew &7(Right Click)'
+      Material: GLISTERING_MELON_SLICE
+    2:
+      Name: '&cSplash Healing'
+      Material: SPLASH_POTION
+      Amount: 3
+      Effects:
+        INSTANT_HEALTH:
+          Amplifier: 2
+          Duration: 1
+    3:
+      Name: '&5Splash Harming'
+      Material: SPLASH_POTION
+      Amount: 3
+      Effects:
+        INSTANT_DAMAGE:
+          Amplifier: 1
+          Duration: 1
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

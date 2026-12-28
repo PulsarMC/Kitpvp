@@ -1,0 +1,70 @@
+Kit:
+  Permission: kp.kit.ravagerknight
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&8Pillager Helm'
+      Material: IRON_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        heavy: 2
+    Chestplate:
+      Name: '&8Ravager Hide'
+      Material: IRON_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        chunky: 1
+        armored: 1
+    Leggings:
+      Name: '&8Raider Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 80
+        Green: 80
+        Blue: 85
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ward: 1
+    Boots:
+      Name: '&8Raider Boots'
+      Material: IRON_BOOTS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        reflect: 1
+  Items:
+    0:
+      Name: '&8&lSiege Axe'
+      Material: IRON_AXE
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        cleave: 2
+        bluntforce: 2
+    1:
+      Name: '&8Raider Lance'
+      Material: IRON_SPEAR
+      Enchantments:
+        LUNGE: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        ragdoll: 1
+    2:
+      Name: '&8War Ravager &7(Right Click)'
+      Material: SADDLE
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,78 @@
+Kit:
+  Permission: kp.kit.plaguerider
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&2Plague Mask'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 55
+        Green: 110
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        poisoned: 2
+    Chestplate:
+      Name: '&2Plague Mail'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        voodoo: 2
+    Leggings:
+      Name: '&2Plague Greaves'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 40
+        Green: 85
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        famine: 2
+    Boots:
+      Name: '&2Plague Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 55
+        Green: 110
+        Blue: 45
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&2&lBlight Spear'
+      Material: IRON_SPEAR
+      Enchantments:
+        LUNGE: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        poison: 2
+        virus: 2
+    1:
+      Name: '&2Plague Steed &7(Right Click)'
+      Material: ROTTEN_FLESH
+    2:
+      Name: '&2Plague Flask'
+      Material: SPLASH_POTION
+      Amount: 2
+      Effects:
+        POISON:
+          Amplifier: 1
+          Duration: 8
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

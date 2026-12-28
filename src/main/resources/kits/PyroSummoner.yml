@@ -1,0 +1,71 @@
+Kit:
+  Permission: kp.kit.pyrosummoner
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&cFlame Circlet'
+      Material: GOLDEN_HELMET
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 5
+      CustomEnchantments:
+        obsidianshield: 1
+    Chestplate:
+      Name: '&cBlaze Vest'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 230
+        Green: 95
+        Blue: 25
+      Enchantments:
+        PROTECTION: 3
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        molten: 2
+    Leggings:
+      Name: '&cBlaze Greaves'
+      Material: GOLDEN_LEGGINGS
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 5
+      CustomEnchantments:
+        extinguish: 2
+    Boots:
+      Name: '&cCinder Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 255
+        Green: 150
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        FIRE_PROTECTION: 4
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&c&lSolar Edge'
+      Material: GOLDEN_SWORD
+      Enchantments:
+        SHARPNESS: 3
+        FIRE_ASPECT: 1
+        UNBREAKING: 5
+      CustomEnchantments:
+        infernal: 2
+        immolate: 2
+    1:
+      Name: '&cBlaze Guard &7(Right Click)'
+      Material: BLAZE_ROD
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

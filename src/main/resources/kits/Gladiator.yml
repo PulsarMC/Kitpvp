@@ -1,0 +1,75 @@
+Kit:
+  Permission: kp.kit.gladiator
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&6Gladiator Helm'
+      Material: IRON_HELMET
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        overload: 1
+    Chestplate:
+      Name: '&6Arena Harness'
+      Material: LEATHER_CHESTPLATE
+      Dye:
+        Red: 185
+        Green: 130
+        Blue: 50
+      Enchantments:
+        PROTECTION: 3
+        UNBREAKING: 3
+      CustomEnchantments:
+        armored: 1
+        reflect: 1
+    Leggings:
+      Name: '&6Gladiator Greaves'
+      Material: IRON_LEGGINGS
+      Enchantments:
+        PROTECTION: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        chunky: 1
+    Boots:
+      Name: '&6Arena Sandals'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 150
+        Green: 95
+        Blue: 35
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        gears: 1
+  Items:
+    0:
+      Name: '&6&lArena Spear'
+      Material: DIAMOND_SPEAR
+      Enchantments:
+        LUNGE: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        critical: 2
+        rebound: 2
+    1:
+      Name: '&6Gladius'
+      Material: IRON_SWORD
+      Enchantments:
+        UNBREAKING: 3
+      CustomEnchantments:
+        swordsman: 2
+        berserk: 1
+    2:
+      Name: '&6Battle Cry &7(Right Click)'
+      Material: GOAT_HORN
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

@@ -1,0 +1,75 @@
+Kit:
+  Permission: kp.kit.windcaller
+  Cooldown: 0
+  Level: 0
+  Health: 20
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&bGale Crown'
+      Material: LEATHER_HELMET
+      Dye:
+        Red: 165
+        Green: 200
+        Blue: 245
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        dodge: 2
+    Chestplate:
+      Name: '&bCyclone Vest'
+      Material: CHAINMAIL_CHESTPLATE
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        ragdoll: 2
+    Leggings:
+      Name: '&bZephyr Pants'
+      Material: LEATHER_LEGGINGS
+      Dye:
+        Red: 195
+        Green: 225
+        Blue: 255
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        jellylegs: 1
+    Boots:
+      Name: '&bBreeze Boots'
+      Material: LEATHER_BOOTS
+      Dye:
+        Red: 130
+        Green: 175
+        Blue: 240
+      Enchantments:
+        PROTECTION: 2
+        UNBREAKING: 3
+      CustomEnchantments:
+        springs: 2
+        gears: 1
+  Items:
+    0:
+      Name: '&b&lGale Spear'
+      Material: IRON_SPEAR
+      Enchantments:
+        LUNGE: 2
+        KNOCKBACK: 1
+        UNBREAKING: 3
+      CustomEnchantments:
+        forcefield: 2
+    1:
+      Name: '&bSummon Breezes &7(Right Click)'
+      Material: BREEZE_ROD
+    2:
+      Name: '&fWind Charges'
+      Material: WIND_CHARGE
+      Amount: 12
+    8:
+      Name: '&aPlayer Tracker &7(Right Click)'
+      Material: COMPASS
+    Fill:
+      Name: '&aRegenerative Soups &7(Right Click)'
+      Material: MUSHROOM_STEW

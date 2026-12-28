@@ -1,0 +1,21 @@
+Activator:
+  Name: '&cWar Strider &7(Right Click)'
+  Material: CRIMSON_FUNGUS
+Cooldown:
+  Cooldown: '24s'
+Message:
+  Message: '%prefix% &cYou mounted a War Strider for 16s!'
+Sound:
+  Sound: ENTITY_STRIDER_HAPPY
+  Pitch: 1
+  Volume: 1
+Effects:
+  FIRE_RESISTANCE:
+    Amplifier: 1
+    Duration: 18
+Mount:
+  Type: STRIDER
+  Duration: 16
+  Speed: 0.32
+  Health: 28
+  Name: '&c%player%''s Strider'

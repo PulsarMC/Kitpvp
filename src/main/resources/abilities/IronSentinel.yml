@@ -1,0 +1,18 @@
+Activator:
+  Name: '&7Iron Sentinel &7(Right Click)'
+  Material: IRON_BLOCK
+Cooldown:
+  Cooldown: '28s'
+Message:
+  Message: '%prefix% &7An Iron Sentinel marches forward for 12s!'
+Sound:
+  Sound: ENTITY_IRON_GOLEM_HURT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: IRON_GOLEM
+  Count: 1
+  Duration: 12
+  Health: 45
+  Name: '&7%player%''s Golem'
+  Speed: 2

@@ -1,0 +1,18 @@
+Activator:
+  Name: '&5Phantom Flock &7(Right Click)'
+  Material: PHANTOM_MEMBRANE
+Cooldown:
+  Cooldown: '24s'
+Message:
+  Message: '%prefix% &5Two Phantoms swoop down on your enemies for 10s!'
+Sound:
+  Sound: ENTITY_PHANTOM_SWOOP
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: PHANTOM
+  Count: 2
+  Duration: 10
+  Health: 16
+  Name: '&5%player%''s Phantom'
+  Strength: 1
