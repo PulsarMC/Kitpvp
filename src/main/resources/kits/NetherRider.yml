@@ -59,7 +59,7 @@ Inventory:
         UNBREAKING: 5
       CustomEnchantments:
         infernal: 2
-        netherslayer: 2
+        inflame: 1
     1:
       Name: '&cWar Strider &7(Right Click)'
       Material: CRIMSON_FUNGUS
@@ -71,6 +71,13 @@ Inventory:
     8:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
+    3:
+      Name: '&cCrimson Falchion'
+      Material: GOLDEN_SWORD
+      Enchantments:
+        SHARPNESS: 3
+        FIRE_ASPECT: 1
+        UNBREAKING: 3
     Fill:
       Name: '&aRegenerative Soups &7(Right Click)'
       Material: MUSHROOM_STEW

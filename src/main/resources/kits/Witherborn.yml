@@ -21,7 +21,7 @@ Inventory:
       Name: '&8Wither Plate'
       Material: IRON_CHESTPLATE
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 3
       CustomEnchantments:
         wither: 2
@@ -58,7 +58,7 @@ Inventory:
       CustomEnchantments:
         wither: 2
         reaper: 2
-        devour: 1
+        lifesteal: 1
     1:
       Name: '&8Wither Guard &7(Right Click)'
       Material: WITHER_SKELETON_SKULL

@@ -9,7 +9,7 @@ Inventory:
       Name: '&5Royal Helm'
       Material: IRON_HELMET
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 3
       CustomEnchantments:
         overload: 1
@@ -29,7 +29,7 @@ Inventory:
         Green: 45
         Blue: 185
       Enchantments:
-        PROTECTION: 3
+        PROTECTION: 2
         UNBREAKING: 3
       CustomEnchantments:
         exalted: 2
@@ -60,6 +60,11 @@ Inventory:
     Offhand:
       Name: '&5Royal Crest Shield'
       Material: SHIELD
+      Enchantments:
+        UNBREAKING: 3
+    2:
+      Name: '&5Guard Sidearm'
+      Material: STONE_SWORD
       Enchantments:
         UNBREAKING: 3
     Fill:

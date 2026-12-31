@@ -57,8 +57,8 @@ Inventory:
       Enchantments:
         UNBREAKING: 3
       CustomEnchantments:
-        perish: 2
         paralyze: 1
+        reaper: 1
     1:
       Name: '&bSummon Vexes &7(Right Click)'
       Material: TOTEM_OF_UNDYING

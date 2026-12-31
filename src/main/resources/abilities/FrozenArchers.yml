@@ -1,0 +1,17 @@
+Activator:
+  Name: '&bFrozen Archers &7(Right Click)'
+  Material: BLUE_ICE
+Cooldown:
+  Cooldown: '26S'
+Message:
+  Message: '%prefix% &bTwo Strays loose slowing arrows for 10s!'
+Sound:
+  Sound: ENTITY_STRAY_AMBIENT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: STRAY
+  Count: 2
+  Duration: 10
+  Health: 16
+  Name: '&b%player%''s Stray'

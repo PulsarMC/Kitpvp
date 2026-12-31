@@ -50,7 +50,6 @@ Inventory:
         SHARPNESS: 3
         UNBREAKING: 3
       CustomEnchantments:
-        thunderlord: 2
         deranged: 1
         paralyze: 1
         strike: 2

@@ -1,0 +1,14 @@
+Activator:
+  Name: '&2Venom Cloud &7(Right Click)'
+  Material: LIME_DYE
+Cooldown:
+  Cooldown: '28S'
+Message:
+  Message: '%prefix% &2Toxic fumes burst from your hands!'
+Sound:
+  Sound: ENTITY_SPIDER_HURT
+  Pitch: 1
+  Volume: 1
+Commands:
+  - 'console: minecraft:execute at %player% run particle minecraft:item_slime ~ ~1 ~ 2 0.6 2 0.05 100'
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..4,gamemode=!spectator,gamemode=!creative] at @s run effect give @s minecraft:poison 4 1'

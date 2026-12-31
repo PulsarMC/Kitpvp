@@ -2,7 +2,7 @@ Activator:
   Name: '&aSpeed Boost &7(Right Click)'
   Material: FEATHER
 Cooldown:
-  Cooldown: '40S'
+  Cooldown: '35S'
 Message:
   Message: '%prefix% &7You have used a &bSpeed Boost&7.'
 Sound:
@@ -11,5 +11,5 @@ Sound:
   Volume: 1
 Effects:
   SPEED:
-    Amplifier: 7
-    Duration: 10
+    Amplifier: 4
+    Duration: 8

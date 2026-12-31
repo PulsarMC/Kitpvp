@@ -1,0 +1,18 @@
+Activator:
+  Name: '&cAdrenaline &7(Right Click)'
+  Material: SUGAR
+Cooldown:
+  Cooldown: '22S'
+Message:
+  Message: '%prefix% &cYour heart races!'
+Sound:
+  Sound: ENTITY_WARDEN_HEARTBEAT
+  Pitch: 1
+  Volume: 1
+Effects:
+  SPEED:
+    Amplifier: 3
+    Duration: 5
+  HASTE:
+    Amplifier: 2
+    Duration: 5

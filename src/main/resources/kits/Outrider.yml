@@ -62,11 +62,11 @@ Inventory:
       Name: '&6Outrider Crossbow'
       Material: CROSSBOW
       Enchantments:
-        QUICK_CHARGE: 2
+        QUICK_CHARGE: 1
         UNBREAKING: 3
       CustomEnchantments:
-        marksman: 2
-        frenzy: 2
+        marksman: 1
+        frenzy: 1
     2:
       Name: '&6Swift Mustang &7(Right Click)'
       Material: COPPER_HORSE_ARMOR
@@ -77,6 +77,11 @@ Inventory:
     8:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
+    3:
+      Name: '&6Ranger Knife'
+      Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
     Fill:
       Name: '&aRegenerative Soups &7(Right Click)'
       Material: MUSHROOM_STEW

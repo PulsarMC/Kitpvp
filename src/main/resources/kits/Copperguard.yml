@@ -58,14 +58,19 @@ Inventory:
         SHARPNESS: 2
         UNBREAKING: 3
       CustomEnchantments:
-        thunderlord: 2
         spark: 2
+        strike: 2
     1:
       Name: '&6Storm Sentinel &7(Right Click)'
       Material: COPPER_INGOT
     8:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
+    2:
+      Name: '&6Patina Shortsword'
+      Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
     Fill:
       Name: '&aRegenerative Soups &7(Right Click)'
       Material: MUSHROOM_STEW

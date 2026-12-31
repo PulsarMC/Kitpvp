@@ -7,35 +7,35 @@ Sumo:
   JoinCountdown: 30
   MatchCountdown: 5
   MatchTimeout: 180
-  EliminateY: 61.5
+  EliminateY: 59.5
   KnockbackMultiplier: 1.0
   WinRewardCommands: []
   Locations:
     Lobby:
       World: sumo
       X: -54.5
-      Y: 66.5
-      Z: 88.5
+      Y: 75.0
+      Z: 87.5
       Yaw: 0.0
-      Pitch: 2.7
+      Pitch: 0.0
     Spawn1:
       World: sumo
       X: -54.5
       Y: 64.0
-      Z: 109.5
-      Yaw: 0.0
+      Z: 115.5
+      Yaw: -180.0
       Pitch: 0.0
     Spawn2:
       World: sumo
       X: -54.5
       Y: 64.0
-      Z: 115.5
-      Yaw: 180.0
+      Z: 108.5
+      Yaw: 0.0
       Pitch: 0.0
     Exit:
       World: kitspawn
       X: -94.5
       Y: 80.0
       Z: -94.5
-      Yaw: 180.0
+      Yaw: -180.0
       Pitch: 0.0

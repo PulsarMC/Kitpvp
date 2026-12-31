@@ -2,7 +2,7 @@ Activator:
   Name: '&7Iron Knuckles &7(Right Click)'
   Material: ANVIL
 Cooldown:
-  Cooldown: '20S'
+  Cooldown: '24S'
 Message:
   Message: '%prefix% &7Your fists harden like steel!'
 Sound:
@@ -11,8 +11,8 @@ Sound:
   Volume: 1
 Effects:
   RESISTANCE:
-    Amplifier: 2
+    Amplifier: 1
     Duration: 6
   STRENGTH:
-    Amplifier: 2
+    Amplifier: 1
     Duration: 6

@@ -54,7 +54,7 @@ Inventory:
         UNBREAKING: 5
       CustomEnchantments:
         berserk: 2
-        bluntforce: 2
+        bleed: 1
     1:
       Name: '&cCrimson Boars &7(Right Click)'
       Material: PORKCHOP

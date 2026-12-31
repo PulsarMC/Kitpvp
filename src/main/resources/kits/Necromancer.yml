@@ -58,8 +58,8 @@ Inventory:
         UNBREAKING: 3
       CustomEnchantments:
         wither: 2
-        soulless: 2
         lifesteal: 1
+        vampire: 1
     1:
       Name: '&2Raise Undead &7(Right Click)'
       Material: ZOMBIE_HEAD

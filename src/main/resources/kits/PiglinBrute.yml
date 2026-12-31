@@ -21,7 +21,7 @@ Inventory:
         Green: 35
         Blue: 35
       Enchantments:
-        PROTECTION: 3
+        PROTECTION: 2
         UNBREAKING: 3
       CustomEnchantments:
         armored: 2
@@ -32,7 +32,7 @@ Inventory:
         PROTECTION: 2
         UNBREAKING: 5
       CustomEnchantments:
-        reflect: 2
+        reflect: 1
     Boots:
       Name: '&6Bastion Boots'
       Material: GOLDEN_BOOTS
@@ -46,12 +46,12 @@ Inventory:
       Name: '&6&lBastion Cleaver'
       Material: GOLDEN_AXE
       Enchantments:
-        SHARPNESS: 3
+        SHARPNESS: 2
         UNBREAKING: 5
       CustomEnchantments:
         barbarian: 2
         cleave: 2
-        bleed: 2
+        bleed: 1
     1:
       Name: '&6Piglin Raid &7(Right Click)'
       Material: GOLD_INGOT

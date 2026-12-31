@@ -57,8 +57,8 @@ Inventory:
         SHARPNESS: 1
         UNBREAKING: 3
       CustomEnchantments:
-        bleed: 2
-        beastslayer: 2
+        bleed: 1
+        cleave: 2
     1:
       Name: '&6Call Wolf Pack &7(Right Click)'
       Material: BONE

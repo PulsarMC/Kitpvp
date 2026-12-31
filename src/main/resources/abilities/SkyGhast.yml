@@ -2,16 +2,16 @@ Activator:
   Name: '&bSky Ghast &7(Right Click)'
   Material: BLUE_HARNESS
 Cooldown:
-  Cooldown: '30S'
+  Cooldown: '35S'
 Message:
-  Message: '%prefix% &bYou took to the skies on your Happy Ghast for 14s!'
+  Message: '%prefix% &bYou took to the skies on your Happy Ghast for 12s!'
 Sound:
   Sound: ENTITY_GHAST_AMBIENT
   Pitch: 1
   Volume: 1
 Mount:
   Type: HAPPY_GHAST
-  Duration: 14
+  Duration: 12
   Armor: BLUE_HARNESS
   Speed: 0.12
   Health: 24

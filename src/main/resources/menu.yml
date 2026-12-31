@@ -175,7 +175,7 @@ Menu:
           Material: BLAZE_ROD
           Lore:
           - '&6Ability: &73 Lightning Strikes'
-          - '&dEnchants: &7Thunderlord, Deranged, Strike,'
+          - '&dEnchants: &7Deranged, Strike,'
           - '&7Paralyze, Shockwave, Convulse, Reflect'
           - ' '
           - '&7- Golden Sword (Sharpness III)'
@@ -196,7 +196,7 @@ Menu:
           - '&dEnchants: &7Vampire, Lifesteal, Rebound,'
           - '&7Ravenous, Unholy, Voodoo, Overload'
           - ' '
-          - '&7- Vampire''s Fang (Iron Sword)'
+          - '&7- Vampire''s Fang (Iron Sword, Sharpness I)'
           - '&7- Crimson Leather Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -214,7 +214,7 @@ Menu:
           - '&dEnchants: &7Berserk, Forcefield, Armored,'
           - '&7Chunky, Heavy, Convulse'
           - ' '
-          - '&7- Iron Sword (Knockback I)'
+          - '&7- Iron Sword (Sharpness I, Knockback I)'
           - '&7- Diamond Helmet + Reinforced Leather'
           - ' '
           - '&eLeft-click to select.'
@@ -232,7 +232,7 @@ Menu:
           - '&dEnchants: &7Trickster, Ragdoll, Dodge, Confuse,'
           - '&7Blind, Snap, Poisoned Hook, Smoke Bomb'
           - ' '
-          - '&7- Stone Sword (Knockback II) + Rod'
+          - '&7- Stone Sword (Sharpness I, Knockback II) + Rod'
           - '&7- Diamond Chestplate + Thorns Leather'
           - ' '
           - '&eLeft-click to select.'
@@ -248,7 +248,7 @@ Menu:
           Lore:
           - '&6Ability: &7Rechargeable Soul Surge'
           - '&dEnchants: &7Piercing, Sniper, Perish, Lifesteal,'
-          - '&7Spirits, Shockwave, Curse, Wither, Overload'
+          - '&7Spirits, Shockwave, Curse, Wither'
           - ' '
           - '&7- The Fiend (Infinity Flame Bow) + Dagger'
           - '&7- 4 Ender Pearls + Warlock Robes'
@@ -319,7 +319,7 @@ Menu:
           Material: IRON_AXE
           Lore:
           - '&6Ability: &7Rechargeable Bloodlust'
-          - '&dEnchants: &7Barbarian, Bleed, Blunt Force, Cleave,'
+          - '&dEnchants: &7Barbarian, Bleed, Cleave,'
           - '&7Berserk, Reaper, Overload, Reflect, Ragdoll'
           - ' '
           - '&7- Gorehowl Battleaxe (Sharpness I)'
@@ -356,7 +356,7 @@ Menu:
           Lore:
           - '&6Ability: &7Rechargeable Divine Shield'
           - '&dEnchants: &7Exalted, Block, Rebound, Angelic,'
-          - '&7Safeguard, Guardians, Overload, Armored'
+          - '&7Safeguard, Overload, Armored'
           - ' '
           - '&7- Oathkeeper (Iron Sword) + Offhand Shield'
           - '&7- Iron Helm/Chest + Holy Leather Armor'
@@ -396,7 +396,7 @@ Menu:
           - '&6Ability: &7Summon Iron Warhorse (15s)'
           - '&dEnchants: &7Critical, Rebound, Armored, Gears'
           - ' '
-          - '&7- Iron Spear (Lunge II, Sharpness I)'
+          - '&7- Iron Spear (Lunge II, Sharpness I) + Stone Sword'
           - '&7- Iron/Blue Cavalry Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -413,7 +413,7 @@ Menu:
           - '&6Ability: &7Valkyrie Wings (Jump + Slow Fall)'
           - '&dEnchants: &7Featherweight, Strike, Angelic, Springs'
           - ' '
-          - '&7- Diamond Spear (Lunge III, Knockback I)'
+          - '&7- Diamond Spear (Lunge III, Knockback I) + Stone Sword'
           - '&7- Golden & White Winged Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -430,7 +430,7 @@ Menu:
           - '&6Ability: &7Dragon''s Roar (2 Blazes for 10s)'
           - '&dEnchants: &7Infernal, Cleave, Molten, Obsidian Shield'
           - ' '
-          - '&7- Netherite Spear (Lunge II, Fire Aspect)'
+          - '&7- Netherite Spear (Lunge II, Fire Aspect) + Stone Sword'
           - '&7- Dragonscale Crimson Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -444,10 +444,10 @@ Menu:
           Name: '&4&lSpartan Kit'
           Material: RED_BANNER
           Lore:
-          - '&6Ability: &7Phalanx Rally (Res II + Str I)'
+          - '&6Ability: &7Phalanx Rally (Res I + Str I)'
           - '&dEnchants: &7Swordsman, Berserk, Block, Tank'
           - ' '
-          - '&7- Iron Spear (Lunge I, Sharpness II) + Shield'
+          - '&7- Iron Spear (Lunge I, Sharpness II) + Xiphos + Shield'
           - '&7- Crimson & Bronze Spartan Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -461,10 +461,10 @@ Menu:
           Name: '&6&lCopperguard Kit'
           Material: COPPER_SPEAR
           Lore:
-          - '&6Ability: &7Storm Sentinel (Iron Golem 11s)'
-          - '&dEnchants: &7Thunderlord, Shockwave, Reflect, Ward'
+          - '&6Ability: &7Storm Sentinel (Iron Golem 9s)'
+          - '&dEnchants: &7Strike, Shockwave, Reflect, Ward'
           - ' '
-          - '&7- Copper Spear (Lunge II, Sharpness II)'
+          - '&7- Copper Spear (Lunge II, Sharpness II) + Stone Sword'
           - '&7- Oxidized Copper Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -482,7 +482,7 @@ Menu:
           - '&dEnchants: &7Bleed, Paralyze, Exalted, Dodge'
           - ' '
           - '&7- Golden Spear (Lunge III, Sharpness III)'
-          - '&7- Crossbow + Shield + Gold Armor'
+          - '&7- Golden Sword + Crossbow + Shield + Gold Armor'
           - ' '
           - '&eLeft-click to select.'
           - '&eRight-click to preview.'
@@ -495,10 +495,10 @@ Menu:
           Name: '&e&lJoust Kit'
           Material: DIAMOND_HORSE_ARMOR
           Lore:
-          - '&6Ability: &7Royal Charger (Diamond Horse 16s)'
-          - '&dEnchants: &7Ragdoll, Blunt Force, Heavy, Springs'
+          - '&6Ability: &7Royal Charger (Diamond Horse 14s)'
+          - '&dEnchants: &7Ragdoll, Distance, Heavy, Springs'
           - ' '
-          - '&7- Diamond Spear (Lunge III, Knockback II)'
+          - '&7- Diamond Spear (Lunge III, Knockback II) + Stone Sword'
           - '&7- Royal Tournament Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -512,7 +512,7 @@ Menu:
           Name: '&6&lCavalier Kit'
           Material: GOLDEN_HORSE_ARMOR
           Lore:
-          - '&6Ability: &7Gilded Steed (Golden Horse 18s)'
+          - '&6Ability: &7Gilded Steed (Golden Horse 15s)'
           - '&dEnchants: &7Swordsman, Rebound, Angelic, Gears'
           - ' '
           - '&7- Iron Sword + Iron Spear (Lunge II)'
@@ -529,10 +529,10 @@ Menu:
           Name: '&8&lDeathKnight Kit'
           Material: SKELETON_SKULL
           Lore:
-          - '&6Ability: &7Skeletal Charger (Skeleton Horse 16s)'
+          - '&6Ability: &7Skeletal Charger (Skeleton Horse 15s)'
           - '&dEnchants: &7Wither, Vampire, Reaper, Curse'
           - ' '
-          - '&7- Netherite Spear (Lunge I)'
+          - '&7- Netherite Spear (Lunge I) + Stone Sword'
           - '&7- Dark Bone & Iron Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -546,10 +546,10 @@ Menu:
           Name: '&2&lPlagueRider Kit'
           Material: ZOMBIE_HEAD
           Lore:
-          - '&6Ability: &7Plague Steed (Zombie Horse 16s)'
-          - '&dEnchants: &7Poison, Virus, Famine, Poisoned'
+          - '&6Ability: &7Plague Steed (Zombie Horse 15s)'
+          - '&dEnchants: &7Poison, Reaper, Famine, Poisoned'
           - ' '
-          - '&7- Iron Spear (Lunge II) + Poison Potions'
+          - '&7- Iron Spear (Lunge II) + Stone Sword + Poison Potions'
           - '&7- Blighted Leather & Chain Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -563,10 +563,10 @@ Menu:
           Name: '&e&lNomad Kit'
           Material: SAND
           Lore:
-          - '&6Ability: &7Desert Camel (High-HP Dash Mount 18s)'
+          - '&6Ability: &7Desert Camel (High-HP Dash Mount 16s)'
           - '&dEnchants: &7Longbow, Sniper, Arrow Deflect, Dodge'
           - ' '
-          - '&7- Desert Bow (Power II, Punch I) + Stone Spear'
+          - '&7- Desert Bow (Power II, Punch I) + Stone Spear + Sword'
           - '&7- Sandstorm Scout Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -583,7 +583,7 @@ Menu:
           - '&6Ability: &7War Strider (Fireproof Mount 16s)'
           - '&dEnchants: &7Infernal, Molten, Lava Walker, Obsidian Shield'
           - ' '
-          - '&7- Golden Spear (Lunge II, Fire Aspect)'
+          - '&7- Golden Spear (Lunge II, Fire Aspect) + Golden Sword'
           - '&7- Warped Fungus Stick + Nether Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -597,10 +597,10 @@ Menu:
           Name: '&b&lSkyRider Kit'
           Material: BLUE_HARNESS
           Lore:
-          - '&6Ability: &7Sky Ghast (Flying Mount 14s)'
+          - '&6Ability: &7Sky Ghast (Flying Mount 12s)'
           - '&dEnchants: &7Sniper, Piercing, Jelly Legs, Rocket Escape'
           - ' '
-          - '&7- Iron Spear (Lunge II) + Sky Bow (Power II)'
+          - '&7- Iron Spear (Lunge II) + Sky Bow (Power II) + Stone Sword'
           - '&7- Cloud-Blue Aerial Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -614,10 +614,10 @@ Menu:
           Name: '&6&lOutrider Kit'
           Material: COPPER_HORSE_ARMOR
           Lore:
-          - '&6Ability: &7Swift Mustang (Ultra-Fast Horse 15s)'
+          - '&6Ability: &7Swift Mustang (Ultra-Fast Horse 14s)'
           - '&dEnchants: &7Marksman, Frenzy, Dodge, Gears'
           - ' '
-          - '&7- Quick-Charge Crossbow + Iron Spear'
+          - '&7- Quick-Charge Crossbow + Iron Spear + Stone Sword'
           - '&7- Light Ranger Cavalry Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -632,7 +632,7 @@ Menu:
           Material: BONE
           Lore:
           - '&6Ability: &7Call Wolf Pack (3 Wolves for 12s)'
-          - '&dEnchants: &7Bleed, Beastslayer, Ravenous, Gears'
+          - '&dEnchants: &7Bleed, Cleave, Ravenous, Gears'
           - ' '
           - '&7- Hunter''s Axe (Sharpness I)'
           - '&7- Fur-Trimmed Tracker Armor'
@@ -649,7 +649,7 @@ Menu:
           Material: ZOMBIE_HEAD
           Lore:
           - '&6Ability: &7Raise Undead (3 Fast Zombies 12s)'
-          - '&dEnchants: &7Wither, Undead Ruse, Soulless, Voodoo'
+          - '&dEnchants: &7Wither, Undead Ruse, Vampire, Voodoo'
           - ' '
           - '&7- Necro Blade (Sharpness II)'
           - '&7- Dark Necromancer Robes'
@@ -682,8 +682,8 @@ Menu:
           Name: '&b&lEvoker Kit'
           Material: TOTEM_OF_UNDYING
           Lore:
-          - '&6Ability: &7Summon Vexes (3 Vexes for 10s)'
-          - '&dEnchants: &7Voodoo, Curse, Perish, Spirits'
+          - '&6Ability: &7Summon Vexes (2 Vexes for 10s)'
+          - '&dEnchants: &7Voodoo, Curse, Reaper, Spirits'
           - ' '
           - '&7- Evoker''s Fang (Iron Sword)'
           - '&7- Illager Purple & Gold Robes'
@@ -699,8 +699,8 @@ Menu:
           Name: '&7&lGolemist Kit'
           Material: IRON_BLOCK
           Lore:
-          - '&6Ability: &7Iron Sentinel (Iron Golem 12s)'
-          - '&dEnchants: &7Heavy, Chunky, Armored, Reflect'
+          - '&6Ability: &7Iron Sentinel (Iron Golem 9s)'
+          - '&dEnchants: &7Heavy, Chunky, Forcefield, Reflect'
           - ' '
           - '&7- Heavy Iron Blade + Knockback I'
           - '&7- Forged Iron Plate Armor'
@@ -734,7 +734,7 @@ Menu:
           Material: BLAZE_ROD
           Lore:
           - '&6Ability: &7Blaze Guard (2 Blazes for 10s)'
-          - '&dEnchants: &7Infernal, Immolate, Molten, Fireproof'
+          - '&dEnchants: &7Infernal, Inflame, Molten, Fireproof'
           - ' '
           - '&7- Blazing Gold Blade (Fire Aspect)'
           - '&7- Flame-Forged Gold/Leather Armor'
@@ -753,8 +753,8 @@ Menu:
           Name: '&8&lWitherborn Kit'
           Material: WITHER_SKELETON_SKULL
           Lore:
-          - '&6Ability: &7Wither Guard (2 Wither Skeletons 11s)'
-          - '&dEnchants: &7Wither, Reaper, Devour, Unholy'
+          - '&6Ability: &7Wither Guard (2 Wither Skeletons 9s)'
+          - '&dEnchants: &7Wither, Reaper, Lifesteal, Unholy'
           - ' '
           - '&7- Wither Blade (Iron Sword)'
           - '&7- Charred Nether Fortress Armor'
@@ -773,7 +773,7 @@ Menu:
           - '&6Ability: &7Summon Breezes (2 Breezes 10s)'
           - '&dEnchants: &7Forcefield, Ragdoll, Jelly Legs, Springs'
           - ' '
-          - '&7- Iron Spear (Lunge II) + 12 Wind Charges'
+          - '&7- Iron Spear (Lunge II) + Stone Sword + 12 Wind Charges'
           - '&7- Trial Chamber Gale Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -788,7 +788,7 @@ Menu:
           Material: MOSS_BLOCK
           Lore:
           - '&6Ability: &7Bogged Archers (2 Bogged for 11s)'
-          - '&dEnchants: &7Poison, Virus, Famine, Angelic'
+          - '&dEnchants: &7Poison, Confuse, Voodoo, Angelic'
           - ' '
           - '&7- Bog Blade + Poison & Harming Potions'
           - '&7- Mossy Bog Armor'
@@ -807,7 +807,7 @@ Menu:
           - '&6Ability: &7Polar Guardian (Polar Bear 12s)'
           - '&dEnchants: &7Ice Aspect, Permafrost, Frozen, Ward'
           - ' '
-          - '&7- Diamond Spear (Lunge I)'
+          - '&7- Diamond Spear (Lunge I) + Stone Sword'
           - '&7- Tundra Fur & Iron Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -822,7 +822,7 @@ Menu:
           Material: PHANTOM_MEMBRANE
           Lore:
           - '&6Ability: &7Phantom Flock (2 Phantoms 10s)'
-          - '&dEnchants: &7Blind, Disappear, Smoke Bomb, Nightwalker'
+          - '&dEnchants: &7Blind, Disappear, Smoke Bomb, Curse'
           - ' '
           - '&7- Nightmare Edge (Iron Sword)'
           - '&7- Midnight Phantom Armor'
@@ -841,7 +841,7 @@ Menu:
           - '&6Ability: &7Silverfish Surge (5 Silverfish 10s)'
           - '&dEnchants: &7Famine, Bleed, Dodge, Rebound'
           - ' '
-          - '&7- Hive Cleaver (Stone Sword, Sharp II)'
+          - '&7- Hive Cleaver (Stone Sword, Sharp I)'
           - '&7- Stonehide Chain Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -855,7 +855,7 @@ Menu:
           Name: '&6&lPaleStalker Kit'
           Material: RESIN_CLUMP
           Lore:
-          - '&6Ability: &7Creaking Terror (Creaking for 10s)'
+          - '&6Ability: &7Creaking Terror (Creaking for 12s)'
           - '&dEnchants: &7Paralyze, Blind, Curse, Disappear'
           - ' '
           - '&7- Pale Oak Cleaver (Iron Axe)'
@@ -890,7 +890,7 @@ Menu:
           Material: PORKCHOP
           Lore:
           - '&6Ability: &7Crimson Boars (2 Hoglins for 10s)'
-          - '&dEnchants: &7Berserk, Blunt Force, Overload, Molten'
+          - '&dEnchants: &7Berserk, Bleed, Overload, Molten'
           - ' '
           - '&7- Crimson Axe (Golden, Sharpness II)'
           - '&7- Crimson Forest Leather & Gold Armor'
@@ -906,10 +906,10 @@ Menu:
           Name: '&6&lPiglinBrute Kit'
           Material: GOLDEN_AXE
           Lore:
-          - '&6Ability: &7Piglin Raid (2 Piglins for 11s)'
+          - '&6Ability: &7Piglin Raid (2 Piglins for 10s)'
           - '&dEnchants: &7Barbarian, Cleave, Bleed, Armored'
           - ' '
-          - '&7- Brute''s Golden Axe (Sharpness III)'
+          - '&7- Brute''s Golden Axe (Sharpness II)'
           - '&7- Bastion Gold & Black Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -974,10 +974,10 @@ Menu:
           Name: '&5&lRoyalGuard Kit'
           Material: NETHERITE_HORSE_ARMOR
           Lore:
-          - '&6Ability: &7Imperial Warhorse (Netherite Horse 15s)'
+          - '&6Ability: &7Imperial Warhorse (Netherite Horse 14s)'
           - '&dEnchants: &7Exalted, Block, Armored, Overload'
           - ' '
-          - '&7- Netherite Spear (Lunge II) + Shield'
+          - '&7- Netherite Spear (Lunge II) + Stone Sword + Shield'
           - '&7- Royal Purple & Iron Plate Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -994,7 +994,7 @@ Menu:
           - '&6Ability: &7Shadow Cloak (Invis + Speed III 6s)'
           - '&dEnchants: &7Critical, Reaper, Double Strike, Disappear'
           - ' '
-          - '&7- Shadowblade (Iron Sword, Sharp II)'
+          - '&7- Shadowblade (Iron Sword, Sharp I)'
           - '&7- Stealth Black Leather Armor + Speed I'
           - ' '
           - '&eLeft-click to select.'
@@ -1008,7 +1008,7 @@ Menu:
           Name: '&6&lGladiator Kit'
           Material: GOAT_HORN
           Lore:
-          - '&6Ability: &7Battle Cry (Str II + Speed II 6s)'
+          - '&6Ability: &7Battle Cry (Str I + Speed II 6s)'
           - '&dEnchants: &7Swordsman, Critical, Rebound, Berserk'
           - ' '
           - '&7- Diamond Spear (Lunge II) + Iron Sword'
@@ -1025,10 +1025,10 @@ Menu:
           Name: '&7&lBrawler Kit'
           Material: ANVIL
           Lore:
-          - '&6Ability: &7Iron Knuckles (Res II + Str II 6s)'
-          - '&dEnchants: &7Deathpunch, Bonecrusher, Berserk, Heavy'
+          - '&6Ability: &7Iron Knuckles (Res I + Str I 6s)'
+          - '&dEnchants: &7Barbarian, Cleave, Berserk, Heavy'
           - ' '
-          - '&7- Crusher Axe (Knockback I) + 24 HP'
+          - '&7- Crusher Axe (Sharpness I, Knockback I) + 24 HP'
           - '&7- Heavy Bruiser Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -1043,9 +1043,9 @@ Menu:
           Material: LIGHTNING_ROD
           Lore:
           - '&6Ability: &7Storm Surge (Speed III + Jump II 7s)'
-          - '&dEnchants: &7Thunderlord, Strike, Shockwave, Springs'
+          - '&dEnchants: &7Spark, Strike, Shockwave, Springs'
           - ' '
-          - '&7- Copper Spear (Lunge III) + 16 Wind Charges'
+          - '&7- Copper Spear (Lunge III) + Stone Sword + 16 Wind Charges'
           - '&7- Electric Storm Armor'
           - ' '
           - '&eLeft-click to select.'
@@ -1076,7 +1076,7 @@ Menu:
           Name: '&d&lAlchemist Kit'
           Material: GLISTERING_MELON_SLICE
           Lore:
-          - '&6Ability: &7Elixir Brew (Regen III + Absorption)'
+          - '&6Ability: &7Elixir Brew (Regen II + Absorption)'
           - '&dEnchants: &7Poison, Confuse, Angelic, Restore'
           - ' '
           - '&7- Alchemist Blade + Healing/Harming Potions'
@@ -1093,10 +1093,10 @@ Menu:
           Name: '&b&lChronomancer Kit'
           Material: CLOCK
           Lore:
-          - '&6Ability: &7Time Warp (Speed III + Regen II + Res II)'
+          - '&6Ability: &7Time Warp (Speed III + Regen II + Res I)'
           - '&dEnchants: &7Paralyze, Frozen, Trickster, Rebound'
           - ' '
-          - '&7- Diamond Spear (Lunge II) + 4 Ender Pearls'
+          - '&7- Diamond Spear (Lunge II) + Stone Sword + 4 Pearls'
           - '&7- Pulsar Blue & Purple Chrono Armor'
           - ' '
           - '&eLeft-click to select.'

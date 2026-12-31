@@ -2,9 +2,9 @@ Activator:
   Name: '&6Piglin Raid &7(Right Click)'
   Material: GOLD_INGOT
 Cooldown:
-  Cooldown: '24S'
+  Cooldown: '26S'
 Message:
-  Message: '%prefix% &6Two Piglin Raiders ambush your foes for 11s!'
+  Message: '%prefix% &6Two Piglin Raiders ambush your foes for 10s!'
 Sound:
   Sound: ENTITY_PIGLIN_ANGRY
   Pitch: 1
@@ -12,7 +12,7 @@ Sound:
 Summon:
   Type: PIGLIN
   Count: 2
-  Duration: 11
+  Duration: 10
   Health: 18
   Name: '&6%player%''s Raider'
-  Speed: 2
+  Speed: 1

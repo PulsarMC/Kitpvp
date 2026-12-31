@@ -1,0 +1,18 @@
+Activator:
+  Name: '&eSand Revenants &7(Right Click)'
+  Material: DEAD_BUSH
+Cooldown:
+  Cooldown: '26S'
+Message:
+  Message: '%prefix% &eTwo Husks claw out of the sand for 11s!'
+Sound:
+  Sound: ENTITY_HUSK_AMBIENT
+  Pitch: 1
+  Volume: 1
+Summon:
+  Type: HUSK
+  Count: 2
+  Duration: 11
+  Health: 20
+  Name: '&e%player%''s Revenant'
+  Speed: 2

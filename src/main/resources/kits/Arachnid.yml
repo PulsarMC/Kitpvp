@@ -57,7 +57,7 @@ Inventory:
       Enchantments:
         UNBREAKING: 3
       CustomEnchantments:
-        poison: 3
+        poison: 2
         blind: 2
     1:
       Name: '&5Unleash Brood &7(Right Click)'

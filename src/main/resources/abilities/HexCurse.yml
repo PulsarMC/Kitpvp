@@ -1,0 +1,15 @@
+Activator:
+  Name: '&5Hex of Weakness &7(Right Click)'
+  Material: ECHO_SHARD
+Cooldown:
+  Cooldown: '32S'
+Message:
+  Message: '%prefix% &5You hex your enemies with frailty!'
+Sound:
+  Sound: ENTITY_ELDER_GUARDIAN_CURSE
+  Pitch: 1
+  Volume: 1
+Commands:
+  - 'console: minecraft:execute at %player% run particle minecraft:witch ~ ~1 ~ 2 0.6 2 0.05 100'
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..5,gamemode=!spectator,gamemode=!creative] at @s run effect give @s minecraft:weakness 4 0'
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..5,gamemode=!spectator,gamemode=!creative] at @s run effect give @s minecraft:mining_fatigue 4 0'

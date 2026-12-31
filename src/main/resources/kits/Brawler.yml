@@ -52,10 +52,11 @@ Inventory:
       Enchantments:
         KNOCKBACK: 1
         UNBREAKING: 3
+        SHARPNESS: 1
       CustomEnchantments:
-        deathpunch: 2
-        bonecrusher: 2
         berserk: 2
+        barbarian: 1
+        cleave: 2
     1:
       Name: '&7Iron Knuckles &7(Right Click)'
       Material: ANVIL

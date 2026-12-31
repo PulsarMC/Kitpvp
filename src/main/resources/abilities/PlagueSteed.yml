@@ -2,16 +2,16 @@ Activator:
   Name: '&2Plague Steed &7(Right Click)'
   Material: ROTTEN_FLESH
 Cooldown:
-  Cooldown: '26S'
+  Cooldown: '30S'
 Message:
-  Message: '%prefix% &2You summoned a Plague Steed for 16s!'
+  Message: '%prefix% &2You summoned a Plague Steed for 15s!'
 Sound:
   Sound: ENTITY_ZOMBIE_HORSE_AMBIENT
   Pitch: 1
   Volume: 1
 Mount:
   Type: ZOMBIE_HORSE
-  Duration: 16
+  Duration: 15
   Speed: 0.33
   Jump: 0.8
   Health: 30

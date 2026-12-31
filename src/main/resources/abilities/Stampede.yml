@@ -2,7 +2,7 @@ Activator:
   Name: '&aStampede &7(Right Click)'
   Material: FIREWORK_STAR
 Cooldown:
-  Cooldown: '60S'
+  Cooldown: '40S'
 Message:
   Message: '%prefix% &7You have activated &bStampede&7!'
 Sound:
@@ -12,13 +12,13 @@ Sound:
 Effects:
   SPEED:
     Amplifier: 3
-    Duration: 6
+    Duration: 8
   REGENERATION:
     Amplifier: 2
     Duration: 6
   STRENGTH:
-    Amplifier: 2
-    Duration: 6
+    Amplifier: 1
+    Duration: 8
   NIGHT_VISION:
     Amplifier: 1
     Duration: 6

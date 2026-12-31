@@ -54,11 +54,11 @@ Inventory:
       Name: '&2Bog Dagger'
       Material: STONE_SWORD
       Enchantments:
-        SHARPNESS: 2
+        SHARPNESS: 1
         UNBREAKING: 3
       CustomEnchantments:
         poison: 2
-        virus: 2
+        confuse: 1
     1:
       Name: '&2Bogged Archers &7(Right Click)'
       Material: MOSS_BLOCK

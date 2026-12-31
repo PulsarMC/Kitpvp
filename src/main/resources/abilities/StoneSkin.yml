@@ -1,0 +1,18 @@
+Activator:
+  Name: '&7Stone Skin &7(Right Click)'
+  Material: BRICK
+Cooldown:
+  Cooldown: '28S'
+Message:
+  Message: '%prefix% &7Your skin turns to stone, but your legs grow heavy!'
+Sound:
+  Sound: BLOCK_STONE_PLACE
+  Pitch: 1
+  Volume: 1
+Effects:
+  RESISTANCE:
+    Amplifier: 2
+    Duration: 5
+  SLOWNESS:
+    Amplifier: 2
+    Duration: 5

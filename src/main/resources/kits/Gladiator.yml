@@ -9,7 +9,7 @@ Inventory:
       Name: '&6Gladiator Helm'
       Material: IRON_HELMET
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 3
       CustomEnchantments:
         overload: 1
@@ -21,7 +21,7 @@ Inventory:
         Green: 130
         Blue: 50
       Enchantments:
-        PROTECTION: 3
+        PROTECTION: 2
         UNBREAKING: 3
       CustomEnchantments:
         armored: 1

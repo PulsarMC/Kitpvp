@@ -2,16 +2,16 @@ Activator:
   Name: '&8Skeletal Charger &7(Right Click)'
   Material: BONE
 Cooldown:
-  Cooldown: '26S'
+  Cooldown: '30S'
 Message:
-  Message: '%prefix% &8A Skeletal Charger rises beneath you for 16s!'
+  Message: '%prefix% &8A Skeletal Charger rises beneath you for 15s!'
 Sound:
   Sound: ENTITY_SKELETON_HORSE_AMBIENT
   Pitch: 1
   Volume: 1
 Mount:
   Type: SKELETON_HORSE
-  Duration: 16
+  Duration: 15
   Speed: 0.34
   Jump: 0.85
   Health: 28

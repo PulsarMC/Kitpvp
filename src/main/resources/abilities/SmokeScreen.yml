@@ -1,0 +1,21 @@
+Activator:
+  Name: '&8Smoke Screen &7(Right Click)'
+  Material: GUNPOWDER
+Cooldown:
+  Cooldown: '30S'
+Message:
+  Message: '%prefix% &8You disappear in a cloud of smoke!'
+Sound:
+  Sound: ENTITY_CREEPER_PRIMED
+  Pitch: 1
+  Volume: 1
+Effects:
+  INVISIBILITY:
+    Amplifier: 1
+    Duration: 4
+  SPEED:
+    Amplifier: 2
+    Duration: 4
+Commands:
+  - 'console: minecraft:execute at %player% run particle minecraft:large_smoke ~ ~1 ~ 2 0.6 2 0.05 150'
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..4,gamemode=!spectator,gamemode=!creative] at @s run effect give @s minecraft:blindness 3 0'

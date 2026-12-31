@@ -2,7 +2,7 @@ Activator:
   Name: '&6Call Wolf Pack &7(Right Click)'
   Material: BONE
 Cooldown:
-  Cooldown: '22S'
+  Cooldown: '24S'
 Message:
   Message: '%prefix% &6Three fierce Timber Wolves answer your call for 12s!'
 Sound:
@@ -16,4 +16,3 @@ Summon:
   Health: 18
   Name: '&6%player%''s Wolf'
   Speed: 2
-  Strength: 1

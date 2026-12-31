@@ -17,7 +17,7 @@ Inventory:
       Name: '&eHoplite Plate'
       Material: GOLDEN_CHESTPLATE
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 5
       CustomEnchantments:
         armored: 1
@@ -25,7 +25,7 @@ Inventory:
       Name: '&eHoplite Greaves'
       Material: GOLDEN_LEGGINGS
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 5
       CustomEnchantments:
         dodge: 2
@@ -71,6 +71,12 @@ Inventory:
       Name: '&eGolden Buckler'
       Material: SHIELD
       Enchantments:
+        UNBREAKING: 3
+    3:
+      Name: '&eKopis'
+      Material: GOLDEN_SWORD
+      Enchantments:
+        SHARPNESS: 2
         UNBREAKING: 3
     Fill:
       Name: '&aRegenerative Soups &7(Right Click)'

@@ -59,7 +59,7 @@ Inventory:
         UNBREAKING: 5
       CustomEnchantments:
         infernal: 2
-        immolate: 2
+        inflame: 1
     1:
       Name: '&cBlaze Guard &7(Right Click)'
       Material: BLAZE_ROD
