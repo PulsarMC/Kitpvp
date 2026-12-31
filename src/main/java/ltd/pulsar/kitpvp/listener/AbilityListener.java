@@ -2,6 +2,7 @@ package ltd.pulsar.kitpvp.listener;
 
 import ltd.pulsar.kitpvp.Game;
 import ltd.pulsar.kitpvp.api.Ability;
+import ltd.pulsar.kitpvp.api.Kit;
 import ltd.pulsar.kitpvp.api.PlayerAbilityEvent;
 import ltd.pulsar.kitpvp.game.Arena;
 import ltd.pulsar.kitpvp.util.Cooldown;
@@ -21,13 +22,19 @@ public class AbilityListener implements Listener {
       this.resources = plugin.getResources();
    }
 
+   /** A kit that was bought comes with its abilities. */
+   private boolean isUsingUnlockedKit(Player p) {
+      Kit kit = this.arena.getKits().getKitOfPlayer(p.getName());
+      return kit != null && Game.getInstance().getKitUnlocks().requiresUnlock(kit.getName());
+   }
+
    @EventHandler
    public void onAbility(PlayerAbilityEvent e) {
       Player p = e.getPlayer();
       if (this.arena.getUtilities().isCombatActionPermittedInRegion(p)) {
          Ability ability = e.getAbility();
          String abilityPermission = "kp.ability." + ability.getName().toLowerCase();
-         if (!p.hasPermission(abilityPermission)) {
+         if (!p.hasPermission(abilityPermission) && !this.isUsingUnlockedKit(p)) {
             p.sendMessage(this.resources.getMessages().fetchString("Messages.General.Permission").replace("%permission%", abilityPermission));
          } else {
             Cooldown cooldownRemaining = this.arena.getCooldowns().getRemainingCooldown(p, ability);

@@ -52,6 +52,7 @@ public class DeathListener implements Listener {
          CacheManager.getPotionSwitcherUsers().remove(victim.getName());
          this.respawnPlayer(victim);
          this.setDeathMessage(victim);
+         this.plugin.getBounties().clear(victim);
          this.arena.getStats().addToStat("deaths", victim.getName(), 1);
          this.arena.getStats().removeExperience(victim.getName(), this.resources.getLevels().getInt("Levels.Options.Experience-Taken-On-Death"));
          if (this.config.getBoolean("Arena.DeathParticle")) {
@@ -188,6 +189,7 @@ public class DeathListener implements Listener {
    private void creditWithKill(Player victim, final Player killer) {
       if (victim != null && killer != null && !victim.getName().equals(killer.getName())) {
          this.arena.getStats().addToStat("kills", killer.getName(), 1);
+         this.plugin.getBounties().handleKill(victim, killer);
          this.arena.getStats().addExperience(killer, this.resources.getLevels().getInt("Levels.Options.Experience-Given-On-Kill"));
          List<String> killCommands = this.config.getStringList("Kill.Commands");
          killCommands = Toolkit.replaceInList(killCommands, "%victim%", victim.getName());

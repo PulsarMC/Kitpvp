@@ -5,6 +5,8 @@ import ltd.pulsar.kitpvp.game.Arena;
 import ltd.pulsar.kitpvp.menu.KitHolder;
 import ltd.pulsar.kitpvp.menu.KitMenu;
 import ltd.pulsar.kitpvp.menu.PreviewHolder;
+import ltd.pulsar.kitpvp.menu.UnlockHolder;
+import ltd.pulsar.kitpvp.menu.UnlockMenu;
 import ltd.pulsar.kitpvp.util.Resource;
 import ltd.pulsar.kitpvp.util.Toolkit;
 import org.bukkit.Sound;
@@ -38,7 +40,7 @@ public class MenuListener implements Listener {
          Inventory clickedInventory = e.getInventory();
          if (originInventory.getType() == InventoryType.PLAYER
             && clickedInventory.getType() == InventoryType.CHEST
-            && (clickedInventory.getHolder() instanceof KitHolder || clickedInventory.getHolder() instanceof PreviewHolder)) {
+            && (clickedInventory.getHolder() instanceof KitHolder || clickedInventory.getHolder() instanceof PreviewHolder || clickedInventory.getHolder() instanceof UnlockHolder)) {
             e.setCancelled(true);
             return;
          }
@@ -78,6 +80,22 @@ public class MenuListener implements Listener {
                      }
                   }).runTaskLater(this.plugin, 1L);
                }
+            }
+         } else if (e.getClickedInventory().getHolder() instanceof UnlockHolder) {
+            e.setCancelled(true);
+            String kitName = ((UnlockHolder)e.getClickedInventory().getHolder()).getKitName();
+            if (e.getSlot() == UnlockMenu.CONFIRM_SLOT) {
+               this.plugin.getKitUnlocks().purchase(p, kitName);
+            }
+
+            if (e.getSlot() == UnlockMenu.CONFIRM_SLOT || e.getSlot() == UnlockMenu.CANCEL_SLOT) {
+               p.closeInventory();
+               (new BukkitRunnable() {
+                  public void run() {
+                     KitMenu kitMenu = MenuListener.this.arena.getMenus().getKitMenu();
+                     kitMenu.open(p, kitMenu.getLastPage(p));
+                  }
+               }).runTaskLater(this.plugin, 1L);
             }
          } else if (e.getClickedInventory().getHolder() instanceof PreviewHolder) {
             e.setCancelled(true);

@@ -5,13 +5,14 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 
 public class CacheManager {
-   private static final Map<String, String> usernameToUUID = new HashMap<>();
+   private static final Map<String, String> usernameToUUID = new ConcurrentHashMap<>();
    private static final Map<String, Kit> kitCache = new HashMap<>();
    private static final Map<String, Menu> previewMenuCache = new HashMap<>();
    private static final Map<String, Map<String, Long>> abilityCooldowns = new HashMap<>();
-   private static final Map<String, PlayerData> statsCache = new HashMap<>();
+   private static final Map<String, PlayerData> statsCache = new ConcurrentHashMap<>();
    private static final Set<String> potionSwitcherUsers = new HashSet<>();
 
    public static Map<String, String> getUUIDCache() {

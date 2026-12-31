@@ -1,0 +1,89 @@
+# Credits are paid through Vault, so an economy plugin (XaliEco) is needed.
+# Chat messages under Kill, Bounty and Messages.Kill* use MiniMessage tags; the others use & color codes.
+
+Kill:
+  Enabled: true
+  # What every kill pays
+  Credits: 10
+  Anti-Farm:
+    # Players on the same connection earn nothing from each other
+    Block-Same-IP: true
+    # Killing the same player again within this time pays full, then half, then 10%.
+    # Kills that pay 10% or nothing do not raise a bounty.
+    Window-Minutes: 10
+    Full-Kills: 3
+    Half-Kills: 3
+Bounty:
+  Enabled: true
+  # The streak that puts a bounty on a player, what it is then worth, and how it grows
+  Minimum-Streak: 3
+  Base: 25
+  Per-Extra-Kill: 10
+  Maximum: 250
+  Display:
+    Enabled: true
+    Text: '<gradient:#FFE259:#FFA751><b>☠ BOUNTY ☠</b></gradient><newline><#FFD700><bounty> credits'
+  Announce:
+    Enabled: true
+    # A bounty is announced when it is placed, at every multiple of this streak, and when it is claimed
+    Raised-Every: 5
+    Placed: '<gradient:#FFE259:#FFA751><b>☠ BOUNTY</b></gradient> <dark_gray>»</dark_gray> <#FFD700><b><player></b> is on a <streak> killstreak! Take them down for <b><bounty> credits</b>!'
+    Raised: '<gradient:#FFE259:#FFA751><b>☠ BOUNTY</b></gradient> <dark_gray>»</dark_gray> <#FFD700>The bounty on <b><player></b> is now <b><bounty> credits</b>! <gold>(<streak> killstreak)'
+    Claimed: '<gradient:#FFE259:#FFA751><b>☠ BOUNTY CLAIMED</b></gradient> <dark_gray>»</dark_gray> <#FFD700><b><player></b> ended <b><victim></b>''s <streak> killstreak and collected <b><bounty> credits</b>!'
+Unlocks:
+  Enabled: true
+  # Kits on these pages of menu.yml have to be bought. Players with kp.unlock.bypass can use them all.
+  Locked-Pages:
+  - 2
+  - 3
+  # For kits on those pages that have no price of their own
+  Default-Price: 300
+  Prices:
+    Brawler: 200
+    NetherRider: 200
+    PaleStalker: 200
+    SkyRider: 200
+    Tempest: 200
+    TideRider: 200
+    DeathKnight: 250
+    Dragoon: 250
+    PlagueRider: 250
+    PyroSummoner: 250
+    SlimeKing: 250
+    Windcaller: 250
+    Alchemist: 300
+    Beekeeper: 300
+    Chronomancer: 300
+    Joust: 300
+    Lancer: 300
+    MagmaLord: 300
+    Necromancer: 300
+    Nomad: 300
+    RavagerKnight: 300
+    Sniper: 300
+    Valkyrie: 300
+    Arachnid: 400
+    Assassin: 400
+    Beastmaster: 400
+    Cavalier: 400
+    Evoker: 400
+    Gladiator: 400
+    HoglinTamer: 400
+    Hoplite: 400
+    Nightmare: 400
+    Witherborn: 400
+    Copperguard: 500
+    Frostcaller: 500
+    Golemist: 500
+    Outrider: 500
+    PiglinBrute: 500
+    RoyalGuard: 500
+    Spartan: 500
+    SwampWitch: 500
+    SwarmLord: 500
+Messages:
+  Kill: '<#FFD700>+<total> credits <gray>for killing <white><victim>'
+  Kill-Bounty: '<#FFD700>+<total> credits <gray>for killing <white><victim> <gold>(<bounty> bounty)'
+  Unlocked: '%prefix% &7You unlocked the &6%kit% &7kit for &6%price% credits&7! Balance: &6%balance%&7.'
+  Not-Enough: '%prefix% &cYou need &6%missing% &cmore credits to unlock &6%kit%&c.'
+  Unavailable: '%prefix% &cThe kit shop is not available right now. You have not been charged.'

@@ -2,6 +2,7 @@ package ltd.pulsar.kitpvp.util;
 
 import ltd.pulsar.database.TopEntry;
 import ltd.pulsar.kitpvp.Game;
+import ltd.pulsar.kitpvp.economy.Credits;
 import ltd.pulsar.kitpvp.game.Arena;
 import java.util.HashMap;
 import java.util.Map;
@@ -10,10 +11,12 @@ import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
 
 public class Placeholders extends PlaceholderExpansion {
+   private final Game plugin;
    private final Arena arena;
    private final Map<String, String> placeholderAPItoBuiltIn;
 
    public Placeholders(Game plugin) {
+      this.plugin = plugin;
       this.arena = plugin.getArena();
       this.placeholderAPItoBuiltIn = new HashMap<>();
       this.placeholderAPItoBuiltIn.put("stats_kills", "%kills%");
@@ -29,7 +32,11 @@ public class Placeholders extends PlaceholderExpansion {
    }
 
    public String onPlaceholderRequest(Player p, @NotNull String identifier) {
-      if (identifier.contains("top")) {
+      if (p != null && identifier.equals("bounty")) {
+         return String.valueOf(this.plugin.getBounties().getBounty(p));
+      } else if (p != null && identifier.equals("credits")) {
+         return Credits.format(Math.floor(Credits.getBalance(p)));
+      } else if (identifier.contains("top")) {
          return this.handleLeaderboardPlaceholder(identifier);
       } else {
          return p != null ? this.translatePlaceholderAPIPlaceholders(identifier, p.getName()) : null;

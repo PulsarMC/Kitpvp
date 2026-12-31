@@ -38,8 +38,9 @@ public class Stats {
    }
 
    public double getKDRatio(String username) {
-      if (this.getStat("deaths", username) != 0) {
-         double divided = (double)this.getStat("kills", username) / this.getStat("deaths", username);
+      int deaths = this.getStat("deaths", username);
+      if (deaths > 0) {
+         double divided = (double)this.getStat("kills", username) / deaths;
          return Toolkit.round(divided, 2);
       } else {
          return 0.0;
@@ -119,16 +120,30 @@ public class Stats {
       return !this.isPlayerRegistered(username) ? -1 : this.getOrCreateStatsCache(username).getData(identifier);
    }
 
+   /** Stat value for display; players without a stats record yet are shown their starting value. */
+   public int getDisplayStat(String identifier, String username) {
+      int value = this.getStat(identifier, username);
+      if (value >= 0) {
+         return value;
+      }
+
+      return identifier.equals("level") ? this.levels.getInt("Levels.Options.Minimum-Level") : 0;
+   }
+
    public PlayerData getOrCreateStatsCache(String username) {
-      if (!this.isPlayerRegistered(username)) {
+      PlayerData cached = CacheManager.getStatsCache().get(username);
+      if (cached != null) {
+         return cached;
+      }
+
+      if (!this.database.isPlayerRegistered(username)) {
          return new PlayerData(-1, -1, -1, -1);
       }
 
-      if (!CacheManager.getStatsCache().containsKey(username)) {
-         CacheManager.getStatsCache().put(username, this.database.getStatsData(username));
-      }
-
-      return CacheManager.getStatsCache().get(username);
+      // Placeholders are requested off the main thread, so never overwrite an entry added meanwhile
+      PlayerData loaded = this.database.getStatsData(username);
+      PlayerData existing = CacheManager.getStatsCache().putIfAbsent(username, loaded);
+      return existing != null ? existing : loaded;
    }
 
    public int getRegularOrRelativeNeededExperience(String username) {

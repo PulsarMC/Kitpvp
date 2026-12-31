@@ -22,6 +22,7 @@ public class Resources {
    private final Resource scoreboard;
    private final Resource signs;
    private final Resource sumo;
+   private final Resource credits;
 
    public Resources(Game plugin) {
       this.plugin = plugin;
@@ -37,6 +38,7 @@ public class Resources {
       this.scoreboard = new Resource(plugin, "scoreboard.yml");
       this.signs = new Resource(plugin, "signs.yml");
       this.sumo = new Resource(plugin, "sumo.yml");
+      this.credits = new Resource(plugin, "credits.yml");
       if (!plugin.getDataFolder().exists()) {
          this.kitToResource.put("Alchemist.yml", new Resource(plugin, "kits/Alchemist.yml"));
          this.kitToResource.put("Arachnid.yml", new Resource(plugin, "kits/Arachnid.yml"));
@@ -173,6 +175,7 @@ public class Resources {
       this.scoreboard.load();
       this.signs.load();
       this.sumo.load();
+      this.credits.load();
       this.messages.addCopyDefaultExemption("Messages.Stats.Message");
       this.messages.copyDefaults();
       this.menu.addCopyDefaultExemption("Menu.Items");
@@ -191,6 +194,8 @@ public class Resources {
       this.signs.copyDefaults();
       this.sumo.addCopyDefaultExemption("Sumo.WinRewardCommands");
       this.sumo.copyDefaults();
+      this.credits.addCopyDefaultExemption("Unlocks.Prices");
+      this.credits.copyDefaults();
 
       for (String fileName : this.getPluginDirectoryFiles("kits", true)) {
          if (!this.kitToResource.containsKey(fileName) && !fileName.startsWith(".")) {
@@ -280,6 +285,10 @@ public class Resources {
 
    public Resource getSumo() {
       return this.sumo;
+   }
+
+   public Resource getCredits() {
+      return this.credits;
    }
 
    public Collection<Resource> getAbilityResources() {

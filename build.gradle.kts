@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "ltd.pulsar"
-version = "2.4.1-26.3"
+version = "2.5.0-26.3"
 
 java {
     toolchain {
@@ -14,6 +14,9 @@ java {
 
 repositories {
     mavenCentral()
+    maven("https://jitpack.io") {
+        content { includeGroup("com.github.MilkBowl") }
+    }
     maven("https://repo.papermc.io/repository/maven-public/")
     maven("https://repo.extendedclip.com/releases/")
     maven("https://maven.enginehub.org/repo/") {
@@ -31,6 +34,9 @@ dependencies {
     compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.13") {
         exclude(group = "org.bstats", module = "bstats-bukkit")
     }
+    compileOnly("com.github.MilkBowl:VaultAPI:1.7") {
+        isTransitive = false
+    }
     compileOnly("com.googlecode.json-simple:json-simple:1.1.1")
     compileOnly("com.google.code.findbugs:jsr305:3.0.2")
     compileOnly("org.xerial:sqlite-jdbc:3.36.0.3")
@@ -46,6 +52,7 @@ tasks {
     }
 
     processResources {
+        inputs.property("version", project.version.toString())
         filteringCharset = "UTF-8"
         filesMatching("plugin.yml") {
             expand("version" to project.version.toString())

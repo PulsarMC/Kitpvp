@@ -528,7 +528,7 @@ public class Table {
       DataType dataType = field.getDataType();
       String fieldName = field.getName();
       Object data = null;
-      if (dataType == DataType.STRING) {
+      if (dataType == DataType.STRING || dataType == DataType.FIXED_STRING) {
          data = resultSet.getString(fieldName);
       } else if (dataType == DataType.INTEGER) {
          data = resultSet.getInt(fieldName);

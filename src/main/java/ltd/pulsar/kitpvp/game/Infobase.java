@@ -24,6 +24,9 @@ public class Infobase {
    private final Resources resources;
    private final Database database;
    private final Table statsTable;
+   private final Table unlocksTable;
+   private static final int KIT_NAME_MAX_CHARACTERS = 64;
+   private static final int UNLOCK_ID_MAX_CHARACTERS = 101;
    private static final int UUID_MAX_CHARACTERS = 36;
    private static final int USERNAME_MAX_CHARACTERS = 16;
 
@@ -41,6 +44,16 @@ public class Infobase {
                new Field("deaths", DataType.INTEGER),
                new Field("experience", DataType.INTEGER),
                new Field("level", DataType.INTEGER)
+            )
+         );
+
+      this.unlocksTable = this.database
+         .createTable(
+            "kit_unlocks",
+            new Record(
+               new Field("id", DataType.STRING, UNLOCK_ID_MAX_CHARACTERS),
+               new Field("uuid", DataType.FIXED_STRING, 36),
+               new Field("kit", DataType.STRING, KIT_NAME_MAX_CHARACTERS)
             )
          );
 
@@ -67,7 +80,7 @@ public class Infobase {
 
    public boolean isPlayerRegistered(String username) {
       String uuid = this.usernameToUUID(username);
-      return this.tableContainsUUID("stats", uuid);
+      return uuid != null && this.tableContainsUUID("stats", uuid);
    }
 
    public void registerPlayerStats(Player p) {
@@ -98,6 +111,25 @@ public class Infobase {
       }
    }
 
+   public List<String> getUnlockedKits(String uuid) {
+      List<String> kits = new ArrayList<>();
+      for (Record record : this.unlocksTable.searchRecords(this.uuidField("uuid", uuid))) {
+         kits.add((String)record.getFieldValue("kit"));
+      }
+
+      return kits;
+   }
+
+   /** Saves that a player owns a kit. Returns whether it is really stored, as the table only logs its errors. */
+   public boolean addUnlockedKit(String uuid, String kitName) {
+      Field idField = new Field("id", DataType.STRING, uuid + ":" + kitName, UNLOCK_ID_MAX_CHARACTERS);
+      if (this.unlocksTable.getRecord(idField) == null) {
+         this.unlocksTable.insertRecord(new Record(idField, this.uuidField("uuid", uuid), new Field("kit", DataType.STRING, kitName, KIT_NAME_MAX_CHARACTERS)));
+      }
+
+      return this.unlocksTable.getRecord(idField) != null;
+   }
+
    public void exportStats() {
       Resource statsResource = new Resource(this.plugin, "stats.yml");
       statsResource.load();
@@ -122,8 +154,9 @@ public class Infobase {
    }
 
    public String usernameToUUID(String username) {
-      if (CacheManager.getUUIDCache().containsKey(username)) {
-         return CacheManager.getUUIDCache().get(username);
+      String cachedUUID = CacheManager.getUUIDCache().get(username);
+      if (cachedUUID != null) {
+         return cachedUUID;
       }
 
       if (this.verifyTableExists("stats")) {
@@ -132,7 +165,10 @@ public class Infobase {
          if (matchingRecords.size() == 1) {
             Record matchingRecord = matchingRecords.get(0);
             String uuid = (String)matchingRecord.getFieldValue("uuid");
-            CacheManager.getUUIDCache().put(username, uuid);
+            if (uuid != null) {
+               CacheManager.getUUIDCache().put(username, uuid);
+            }
+
             return uuid;
          }
       }

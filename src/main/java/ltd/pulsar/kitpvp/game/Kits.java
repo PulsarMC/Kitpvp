@@ -167,7 +167,9 @@ public class Kits {
       Player p = player;
       if (kit == null) {
          p.sendMessage(this.messages.fetchString("Messages.Error.Lost"));
-      } else if (!p.hasPermission(kit.getPermission())) {
+      } else if (!this.plugin.getKitUnlocks().canUse(p, kit.getName())) {
+         this.arena.getMenus().getUnlockMenu().open(p, kit.getName(), this.plugin.getKitUnlocks().getPrice(kit.getName()));
+      } else if (!this.plugin.getKitUnlocks().requiresUnlock(kit.getName()) && !p.hasPermission(kit.getPermission())) {
          p.sendMessage(this.messages.fetchString("Messages.General.Permission").replace("%permission%", kit.getPermission()));
       } else if (Toolkit.getPermissionAmount(p, "kp.levelbypass.", 0) < kit.getLevel() && this.arena.getStats().getStat("level", p.getName()) < kit.getLevel()) {
          p.sendMessage(this.messages.fetchString("Messages.Other.Needed").replace("%level%", String.valueOf(kit.getLevel())));
