@@ -19,7 +19,7 @@ public class Utilities {
    }
 
    public String getPlayerLevelPrefix(String username) {
-      String playerLevel = String.valueOf(this.arena.getStats().getStat("level", username));
+      String playerLevel = String.valueOf(this.arena.getStats().getDisplayStat("level", username));
       return this.resources.getLevels().fetchString("Levels.Levels." + playerLevel + ".Prefix").replace("%level%", playerLevel);
    }
 
@@ -41,11 +41,11 @@ public class Utilities {
       }
 
       if (s.contains("%xp%")) {
-         s = s.replace("%xp%", String.valueOf(this.arena.getStats().getStat("experience", username)));
+         s = s.replace("%xp%", String.valueOf(this.arena.getStats().getDisplayStat("experience", username)));
       }
 
       if (s.contains("%level%")) {
-         s = s.replace("%level%", String.valueOf(this.arena.getStats().getStat("level", username)));
+         s = s.replace("%level%", String.valueOf(this.arena.getStats().getDisplayStat("level", username)));
       }
 
       if (s.contains("%level_prefix%")) {
@@ -66,11 +66,11 @@ public class Utilities {
       }
 
       if (s.contains("%kills%")) {
-         s = s.replace("%kills%", String.valueOf(this.arena.getStats().getStat("kills", username)));
+         s = s.replace("%kills%", String.valueOf(this.arena.getStats().getDisplayStat("kills", username)));
       }
 
       if (s.contains("%deaths%")) {
-         s = s.replace("%deaths%", String.valueOf(this.arena.getStats().getStat("deaths", username)));
+         s = s.replace("%deaths%", String.valueOf(this.arena.getStats().getDisplayStat("deaths", username)));
       }
 
       if (s.contains("%kit%")) {

@@ -105,6 +105,12 @@ public class Resource extends YamlConfiguration {
       return string;
    }
 
+   /** The string as it is written, without color codes translated: for MiniMessage. */
+   public String getRawString(String path) {
+      String string = super.getString(path);
+      return string != null ? string : "";
+   }
+
    public List<String> getStringList(String path) {
       return Toolkit.colorizeList(super.getStringList(path));
    }

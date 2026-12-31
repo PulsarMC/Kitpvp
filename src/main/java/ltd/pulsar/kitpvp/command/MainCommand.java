@@ -182,6 +182,7 @@ public class MainCommand implements CommandExecutor, TabCompleter {
       this.resources.reload();
       CacheManager.clearCaches();
       this.arena.getAbilities().rebuildCache();
+      this.plugin.getKitUnlocks().reload();
       sender.sendMessage(this.messages.fetchString("Messages.Commands.Reload"));
    }
 
@@ -520,7 +521,7 @@ public class MainCommand implements CommandExecutor, TabCompleter {
                for (String kitName : this.resources.getPluginDirectoryFiles("kits", false)) {
                   Resource kitRes = this.resources.getKit(kitName);
                   String perm = kitRes != null ? kitRes.fetchString("Kit.Permission") : null;
-                  if (perm == null || perm.isEmpty() || sender.hasPermission(perm)) {
+                  if (perm == null || perm.isEmpty() || sender.hasPermission(perm) || this.plugin.getKitUnlocks().requiresUnlock(kitName)) {
                      suggestions.add(kitName);
                   }
                }

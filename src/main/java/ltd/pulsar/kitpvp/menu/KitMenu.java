@@ -1,5 +1,9 @@
 package ltd.pulsar.kitpvp.menu;
 
+import ltd.pulsar.kitpvp.Game;
+import ltd.pulsar.kitpvp.economy.Credits;
+import ltd.pulsar.kitpvp.economy.KitUnlocks;
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.HashMap;
@@ -55,7 +59,27 @@ public class KitMenu {
       return this.lastPage.getOrDefault(p.getUniqueId(), 1);
    }
 
-   private Menu create(int requestedPage) {
+   /** Shows on a kit's menu item whether the player owns it, or what it costs. */
+   private List<String> addUnlockInfo(Player p, String kitName, List<String> lore) {
+      KitUnlocks unlocks = Game.getInstance().getKitUnlocks();
+      List<String> result = new ArrayList<>(lore);
+      if (unlocks.canUse(p, kitName)) {
+         result.add(" ");
+         result.add(unlocks.hasBypass(p) ? "&a&lUNLOCKED &7(Bypass)" : "&a&lUNLOCKED");
+         return result;
+      }
+
+      result.removeIf(line -> line.contains("Left-click") || line.contains("Right-click"));
+      result.add("&c&lLOCKED");
+      result.add("&7Price: &6" + Credits.format(unlocks.getPrice(kitName)) + " credits");
+      result.add("&7Your balance: &e" + Credits.format(Math.floor(Credits.getBalance(p))) + " credits");
+      result.add(" ");
+      result.add("&eLeft-click to unlock.");
+      result.add("&eRight-click to preview.");
+      return result;
+   }
+
+   private Menu create(Player p, int requestedPage) {
       Resource cfg = this.resources.getMenu();
       int totalPages = this.getTotalPages();
       int page = Math.max(1, Math.min(requestedPage, totalPages));
@@ -79,6 +103,11 @@ public class KitMenu {
             String name = cfg.fetchString(itemPath + ".Name");
             Material material = Toolkit.safeMaterial(cfg.fetchString(itemPath + ".Material"));
             List<String> lore = cfg.getStringList(itemPath + ".Lore");
+            String kitName = KitUnlocks.getKitOfMenuItem(cfg, itemPath);
+            if (kitName != null && Game.getInstance().getKitUnlocks().requiresUnlock(kitName)) {
+               lore = this.addUnlockInfo(p, kitName, lore);
+            }
+
             menu.addItem(name, material, lore, Integer.parseInt(slot));
          }
       }
@@ -132,7 +161,7 @@ public class KitMenu {
       int totalPages = this.getTotalPages();
       int clamped = Math.max(1, Math.min(page, totalPages));
       this.lastPage.put(p.getUniqueId(), clamped);
-      Menu menu = this.create(clamped);
+      Menu menu = this.create(p, clamped);
       menu.openMenu(p);
    }
 }

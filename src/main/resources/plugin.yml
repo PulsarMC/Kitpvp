@@ -4,7 +4,7 @@ main: ltd.pulsar.kitpvp.Game
 version: ${version}
 description: The ultimate all-in-one KitPvP plugin.
 website: https://www.spigotmc.org/resources/27107/
-softdepend: [PlaceholderAPI, WorldGuard, AdvancedEnchantments]
+softdepend: [PlaceholderAPI, WorldGuard, AdvancedEnchantments, Vault, XaliEco]
 api-version: '1.21'
 
 commands:
@@ -24,6 +24,9 @@ commands:
      aliases: [sumoevent]
 
 permissions:
+   kp.unlock.bypass:
+     description: Allows using every kit without unlocking it with credits.
+     default: op
    kp.sumo.host:
      description: Allows hosting Sumo events via /sumo host.
      default: op

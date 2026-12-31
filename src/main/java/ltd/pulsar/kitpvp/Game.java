@@ -5,6 +5,8 @@ import com.google.common.io.ByteStreams;
 import ltd.pulsar.kitpvp.api.EventListener;
 import ltd.pulsar.kitpvp.command.AliasCommand;
 import ltd.pulsar.kitpvp.command.MainCommand;
+import ltd.pulsar.kitpvp.economy.Bounties;
+import ltd.pulsar.kitpvp.economy.KitUnlocks;
 import ltd.pulsar.kitpvp.game.Arena;
 import ltd.pulsar.kitpvp.game.Infobase;
 import ltd.pulsar.kitpvp.game.TemporaryEntityManager;
@@ -48,6 +50,8 @@ public class Game extends JavaPlugin implements Listener {
    private SumoEventManager sumoEventManager;
    private TemporaryEntityManager temporaryEntityManager;
    private Infobase database;
+   private KitUnlocks kitUnlocks;
+   private Bounties bounties;
    private Resources resources;
    private String updateVersion = "Error";
    private boolean needsUpdate = false;
@@ -60,7 +64,9 @@ public class Game extends JavaPlugin implements Listener {
       this.resources = new Resources(this);
       prefix = this.resources.getMessages().fetchString("Messages.General.Prefix");
       this.database = new Infobase(this);
+      this.kitUnlocks = new KitUnlocks(this);
       this.arena = new Arena(this, this.resources);
+      this.bounties = new Bounties(this);
       this.sumoEventManager = new SumoEventManager(this);
       this.temporaryEntityManager = new TemporaryEntityManager(this);
       PluginManager pm = Bukkit.getPluginManager();
@@ -83,6 +89,8 @@ public class Game extends JavaPlugin implements Listener {
       pm.registerEvents(new MenuListener(this), this);
       pm.registerEvents(new SumoListener(this, this.sumoEventManager), this);
       pm.registerEvents(this.temporaryEntityManager, this);
+      pm.registerEvents(this.kitUnlocks, this);
+      pm.registerEvents(this.bounties, this);
       pm.registerEvents(this.getArena().getKillStreaks(), this);
       this.getServer().getMessenger().registerOutgoingPluginChannel(this, "BungeeCord");
       MainCommand mainCommand = new MainCommand(this);
@@ -167,6 +175,17 @@ public class Game extends JavaPlugin implements Listener {
       if (this.temporaryEntityManager != null) {
          this.temporaryEntityManager.despawnAll();
       }
+      if (this.bounties != null) {
+         this.bounties.shutdown();
+      }
+   }
+
+   public KitUnlocks getKitUnlocks() {
+      return this.kitUnlocks;
+   }
+
+   public Bounties getBounties() {
+      return this.bounties;
    }
 
    public boolean hasPlaceholderAPI() {
