@@ -16,7 +16,7 @@ Inventory:
         PROTECTION: 2
         UNBREAKING: 3
       CustomEnchantments:
-        nightwalker: 1
+        curse: 1
     Chestplate:
       Name: '&5Dreamshroud'
       Material: CHAINMAIL_CHESTPLATE
@@ -54,10 +54,9 @@ Inventory:
       Name: '&5&lDreadblade'
       Material: IRON_SWORD
       Enchantments:
-        SHARPNESS: 1
         UNBREAKING: 3
       CustomEnchantments:
-        blind: 2
+        blind: 1
         scare: 2
     1:
       Name: '&5Phantom Flock &7(Right Click)'

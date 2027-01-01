@@ -11,8 +11,8 @@ Sound:
   Volume: 1
 Effects:
   SPEED:
-    Amplifier: 2
-    Duration: 10
+    Amplifier: 3
+    Duration: 6
   JUMP_BOOST:
     Amplifier: 2
     Duration: 10

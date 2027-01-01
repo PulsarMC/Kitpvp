@@ -9,7 +9,7 @@ Inventory:
       Name: '&7Golem Visor'
       Material: IRON_HELMET
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 3
       CustomEnchantments:
         heavy: 2
@@ -50,7 +50,7 @@ Inventory:
         KNOCKBACK: 1
         UNBREAKING: 3
       CustomEnchantments:
-        bluntforce: 2
+        forcefield: 2
     1:
       Name: '&7Iron Sentinel &7(Right Click)'
       Material: IRON_BLOCK

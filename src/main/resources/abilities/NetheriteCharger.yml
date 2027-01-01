@@ -2,16 +2,16 @@ Activator:
   Name: '&5Imperial Warhorse &7(Right Click)'
   Material: NETHERITE_HORSE_ARMOR
 Cooldown:
-  Cooldown: '28S'
+  Cooldown: '32S'
 Message:
-  Message: '%prefix% &5You mounted your Imperial Warhorse for 15s!'
+  Message: '%prefix% &5You mounted your Imperial Warhorse for 14s!'
 Sound:
   Sound: ENTITY_HORSE_ARMOR
   Pitch: 1
   Volume: 1
 Mount:
   Type: HORSE
-  Duration: 15
+  Duration: 14
   Armor: NETHERITE_HORSE_ARMOR
   Speed: 0.32
   Jump: 0.85

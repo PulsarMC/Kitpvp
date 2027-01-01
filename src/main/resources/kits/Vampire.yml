@@ -59,6 +59,7 @@ Inventory:
       Material: IRON_SWORD
       Enchantments:
         UNBREAKING: 3
+        SHARPNESS: 1
       CustomEnchantments:
         vampire: 2
         lifesteal: 2

@@ -60,6 +60,7 @@ Inventory:
       Enchantments:
         KNOCKBACK: 2
         UNBREAKING: 3
+        SHARPNESS: 1
       CustomEnchantments:
         confuse: 2
         blind: 1

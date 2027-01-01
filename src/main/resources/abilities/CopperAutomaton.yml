@@ -2,9 +2,9 @@ Activator:
   Name: '&6Storm Sentinel &7(Right Click)'
   Material: COPPER_INGOT
 Cooldown:
-  Cooldown: '28S'
+  Cooldown: '30S'
 Message:
-  Message: '%prefix% &6You summoned a Storm Sentinel for 11s!'
+  Message: '%prefix% &6You summoned a Storm Sentinel for 9s!'
 Sound:
   Sound: ENTITY_IRON_GOLEM_REPAIR
   Pitch: 1
@@ -12,7 +12,7 @@ Sound:
 Summon:
   Type: IRON_GOLEM
   Count: 1
-  Duration: 11
-  Health: 36
+  Duration: 9
+  Health: 32
   Name: '&6%player%''s Sentinel'
-  Speed: 2
+  Speed: 1

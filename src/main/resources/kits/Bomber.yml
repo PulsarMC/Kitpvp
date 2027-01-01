@@ -40,6 +40,7 @@ Inventory:
       Enchantments:
         BLAST_PROTECTION: 3
         UNBREAKING: 3
+        PROTECTION: 1
       CustomEnchantments:
         explosivedemise: 2
     Boots:

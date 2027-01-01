@@ -9,7 +9,7 @@ Inventory:
       Name: '&ePaladin Helm'
       Material: IRON_HELMET
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 3
       CustomEnchantments:
         overload: 1
@@ -17,10 +17,10 @@ Inventory:
       Name: '&ePaladin Breastplate'
       Material: IRON_CHESTPLATE
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 3
       CustomEnchantments:
-        angelic: 2
+        angelic: 1
         armored: 1
     Leggings:
       Name: '&ePaladin Greaves'
@@ -34,7 +34,6 @@ Inventory:
         UNBREAKING: 3
       CustomEnchantments:
         safeguard: 2
-        guardians: 2
     Boots:
       Name: '&ePaladin Boots'
       Material: LEATHER_BOOTS
@@ -56,7 +55,7 @@ Inventory:
         UNBREAKING: 3
       CustomEnchantments:
         exalted: 2
-        block: 2
+        block: 1
         rebound: 2
         critical: 1
     1:

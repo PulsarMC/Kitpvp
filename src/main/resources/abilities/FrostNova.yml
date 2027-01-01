@@ -1,0 +1,15 @@
+Activator:
+  Name: '&bFrost Nova &7(Right Click)'
+  Material: ICE
+Cooldown:
+  Cooldown: '30S'
+Message:
+  Message: '%prefix% &bA wave of frost chills everyone nearby!'
+Sound:
+  Sound: BLOCK_GLASS_BREAK
+  Pitch: 1
+  Volume: 1
+Commands:
+  - 'console: minecraft:execute at %player% run particle minecraft:snowflake ~ ~1 ~ 2.5 0.6 2.5 0.05 120'
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..5,gamemode=!spectator,gamemode=!creative] at @s run effect give @s minecraft:slowness 4 1'
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..5,gamemode=!spectator,gamemode=!creative] at @s run damage @s 3 minecraft:player_attack by %player%'

@@ -16,16 +16,16 @@ Inventory:
         PROTECTION: 2
         UNBREAKING: 3
       CustomEnchantments:
-        frozen: 3
+        frozen: 2
     Chestplate:
       Name: '&bFrostbite Chestplate'
       Material: IRON_CHESTPLATE
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 3
       CustomEnchantments:
         armored: 1
-        ward: 2
+        ward: 1
     Leggings:
       Name: '&bFrostbite Leggings'
       Material: LEATHER_LEGGINGS
@@ -58,7 +58,7 @@ Inventory:
         SHARPNESS: 1
         UNBREAKING: 3
       CustomEnchantments:
-        iceaspect: 3
+        iceaspect: 1
         permafrost: 2
         paralyze: 1
     1:

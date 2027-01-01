@@ -59,8 +59,8 @@ Inventory:
         SHARPNESS: 1
         UNBREAKING: 3
       CustomEnchantments:
-        thunderlord: 3
         strike: 2
+        spark: 2
     1:
       Name: '&bStorm Surge &7(Right Click)'
       Material: LIGHTNING_ROD
@@ -71,6 +71,11 @@ Inventory:
     8:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
+    3:
+      Name: '&bSquall Blade'
+      Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
     Fill:
       Name: '&aRegenerative Soups &7(Right Click)'
       Material: MUSHROOM_STEW

@@ -2,9 +2,9 @@ Activator:
   Name: '&6Creaking Terror &7(Right Click)'
   Material: RESIN_CLUMP
 Cooldown:
-  Cooldown: '26S'
+  Cooldown: '24S'
 Message:
-  Message: '%prefix% &6A Creaking stalks the battlefield for 10s!'
+  Message: '%prefix% &6A Creaking stalks the battlefield for 12s!'
 Sound:
   Sound: ENTITY_WARDEN_NEARBY_CLOSER
   Pitch: 1
@@ -12,7 +12,7 @@ Sound:
 Summon:
   Type: CREAKING
   Count: 1
-  Duration: 10
+  Duration: 12
   Health: 26
   Name: '&6%player%''s Creaking'
   Speed: 2

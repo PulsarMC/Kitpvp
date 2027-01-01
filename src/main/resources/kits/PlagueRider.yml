@@ -58,7 +58,7 @@ Inventory:
         UNBREAKING: 3
       CustomEnchantments:
         poison: 2
-        virus: 2
+        reaper: 1
     1:
       Name: '&2Plague Steed &7(Right Click)'
       Material: ROTTEN_FLESH
@@ -73,6 +73,11 @@ Inventory:
     8:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
+    3:
+      Name: '&2Festering Blade'
+      Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
     Fill:
       Name: '&aRegenerative Soups &7(Right Click)'
       Material: MUSHROOM_STEW

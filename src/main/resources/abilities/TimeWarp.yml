@@ -2,7 +2,7 @@ Activator:
   Name: '&bTime Warp &7(Right Click)'
   Material: CLOCK
 Cooldown:
-  Cooldown: '22S'
+  Cooldown: '26S'
 Message:
   Message: '%prefix% &bTime bends around you!'
 Sound:
@@ -17,5 +17,5 @@ Effects:
     Amplifier: 2
     Duration: 5
   RESISTANCE:
-    Amplifier: 2
+    Amplifier: 1
     Duration: 5

@@ -19,14 +19,13 @@ Inventory:
         UNBREAKING: 3
       CustomEnchantments:
         trickster: 2
-        overload: 1
     Chestplate:
       Name: '&eHeroic Warlock Robe'
       Lore:
       - '&e&oA chillingly cold dark robeset.'
       Material: IRON_CHESTPLATE
       Enchantments:
-        PROTECTION: 2
+        PROTECTION: 1
         UNBREAKING: 3
       CustomEnchantments:
         curse: 2
@@ -72,7 +71,7 @@ Inventory:
         INFINITY: 1
         UNBREAKING: 3
         FLAME: 1
-        POWER: 2
+        POWER: 1
       CustomEnchantments:
         piercing: 2
         sniper: 2

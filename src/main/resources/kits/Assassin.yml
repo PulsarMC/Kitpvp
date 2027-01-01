@@ -59,10 +59,10 @@ Inventory:
       Name: '&8&lNightblade'
       Material: IRON_SWORD
       Enchantments:
-        SHARPNESS: 2
+        SHARPNESS: 1
         UNBREAKING: 3
       CustomEnchantments:
-        critical: 3
+        critical: 2
         reaper: 2
         doublestrike: 1
     1:

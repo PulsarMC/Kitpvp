@@ -54,14 +54,19 @@ Inventory:
         KNOCKBACK: 2
         UNBREAKING: 3
       CustomEnchantments:
-        bluntforce: 2
         critical: 1
+        distance: 1
     1:
       Name: '&eRoyal Charger &7(Right Click)'
       Material: DIAMOND_HORSE_ARMOR
     8:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
+    2:
+      Name: '&eSquire Sword'
+      Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
     Fill:
       Name: '&aRegenerative Soups &7(Right Click)'
       Material: MUSHROOM_STEW

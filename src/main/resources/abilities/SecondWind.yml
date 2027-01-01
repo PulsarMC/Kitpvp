@@ -1,0 +1,16 @@
+Activator:
+  Name: '&aSecond Wind &7(Right Click)'
+  Material: NETHER_WART
+Message:
+  Message: '%prefix% &aYou catch your breath!'
+Sound:
+  Sound: ENTITY_PLAYER_BREATH
+  Pitch: 1
+  Volume: 1
+Effects:
+  REGENERATION:
+    Amplifier: 2
+    Duration: 5
+  ABSORPTION:
+    Amplifier: 1
+    Duration: 8

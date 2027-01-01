@@ -2,16 +2,16 @@ Activator:
   Name: '&eDesert Camel &7(Right Click)'
   Material: SAND
 Cooldown:
-  Cooldown: '25S'
+  Cooldown: '30S'
 Message:
-  Message: '%prefix% &eYou mounted your Desert Camel for 18s! Hold Space to dash!'
+  Message: '%prefix% &eYou mounted your Desert Camel for 16s! Hold Space to dash!'
 Sound:
   Sound: ENTITY_CAMEL_AMBIENT
   Pitch: 1
   Volume: 1
 Mount:
   Type: CAMEL
-  Duration: 18
+  Duration: 16
   Speed: 0.28
   Health: 34
   Name: '&e%player%''s Camel'

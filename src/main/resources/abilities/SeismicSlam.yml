@@ -1,0 +1,15 @@
+Activator:
+  Name: '&6Seismic Slam &7(Right Click)'
+  Material: HEAVY_CORE
+Cooldown:
+  Cooldown: '28S'
+Message:
+  Message: '%prefix% &6The ground erupts beneath your enemies!'
+Sound:
+  Sound: ENTITY_GENERIC_EXPLODE
+  Pitch: 1
+  Volume: 1
+Commands:
+  - 'console: minecraft:execute at %player% run particle minecraft:explosion ~ ~1 ~ 1.5 0.6 1.5 0.05 6'
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..4,gamemode=!spectator,gamemode=!creative] at @s run damage @s 4 minecraft:player_attack by %player%'
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..4,gamemode=!spectator,gamemode=!creative] at @s run effect give @s minecraft:levitation 1 5'

@@ -2,7 +2,7 @@ Activator:
   Name: '&bLancer''s Warhorse &7(Right Click)'
   Material: IRON_HORSE_ARMOR
 Cooldown:
-  Cooldown: '25S'
+  Cooldown: '30S'
 Message:
   Message: '%prefix% &bYou mounted your armored Warhorse for 15s!'
 Sound:

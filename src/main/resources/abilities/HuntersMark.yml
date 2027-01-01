@@ -1,0 +1,17 @@
+Activator:
+  Name: '&eHunter''s Mark &7(Right Click)'
+  Material: GLOW_INK_SAC
+Cooldown:
+  Cooldown: '25S'
+Message:
+  Message: '%prefix% &eNearby prey is revealed!'
+Sound:
+  Sound: ENTITY_ARROW_HIT_PLAYER
+  Pitch: 1
+  Volume: 1
+Effects:
+  SPEED:
+    Amplifier: 2
+    Duration: 5
+Commands:
+  - 'console: minecraft:execute at %player% as @a[distance=0.1..24,gamemode=!spectator,gamemode=!creative] at @s run effect give @s minecraft:glowing 8 0'

@@ -160,9 +160,9 @@ Arenas:
       Z: 51
       Yaw: 0.0
       Pitch: 0.0
-  moisty:
+  Wastelands:
     '1':
-      World: moisty
+      World: Wastelands
       X: 799
       Y: 139
       Z: 19
@@ -176,17 +176,17 @@ Arenas:
       Z: -28
       Yaw: 180.0
       Pitch: 0.0
-  munchy:
+  Munchy:
     '1':
-      World: munchy
+      World: Munchy
       X: 0
       Y: 65
       Z: 0
       Yaw: 0.0
       Pitch: 0.0
-  onlyhit:
+  OnlyHit:
     '1':
-      World: onlyhit
+      World: OnlyHit
       X: -350
       Y: 128
       Z: -109

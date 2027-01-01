@@ -2,16 +2,16 @@ Activator:
   Name: '&bSummon Vexes &7(Right Click)'
   Material: TOTEM_OF_UNDYING
 Cooldown:
-  Cooldown: '24S'
+  Cooldown: '26S'
 Message:
-  Message: '%prefix% &bThree Vexes manifest to hunt your foes for 10s!'
+  Message: '%prefix% &bTwo Vexes manifest to hunt your foes for 10s!'
 Sound:
   Sound: ENTITY_EVOKER_PREPARE_SUMMON
   Pitch: 1
   Volume: 1
 Summon:
   Type: VEX
-  Count: 3
+  Count: 2
   Duration: 10
   Health: 12
   Name: '&b%player%''s Vex'

@@ -10,6 +10,7 @@ Inventory:
       Material: CHAINMAIL_HELMET
       Enchantments:
         UNBREAKING: 3
+        PROTECTION: 1
       CustomEnchantments:
         glowing: 1
     Chestplate:
@@ -25,6 +26,7 @@ Inventory:
       Material: CHAINMAIL_LEGGINGS
       Enchantments:
         UNBREAKING: 3
+        PROTECTION: 1
       CustomEnchantments:
         dodge: 2
     Boots:
@@ -32,6 +34,7 @@ Inventory:
       Material: CHAINMAIL_BOOTS
       Enchantments:
         UNBREAKING: 3
+        PROTECTION: 1
       CustomEnchantments:
         gears: 1
         springs: 1

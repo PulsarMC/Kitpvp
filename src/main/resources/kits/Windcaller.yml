@@ -70,6 +70,11 @@ Inventory:
     8:
       Name: '&aPlayer Tracker &7(Right Click)'
       Material: COMPASS
+    3:
+      Name: '&fGale Blade'
+      Material: STONE_SWORD
+      Enchantments:
+        UNBREAKING: 3
     Fill:
       Name: '&aRegenerative Soups &7(Right Click)'
       Material: MUSHROOM_STEW

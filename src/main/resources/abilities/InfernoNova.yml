@@ -2,7 +2,7 @@ Activator:
   Name: '&6Inferno Nova &7(Right Click)'
   Material: BLAZE_POWDER
 Cooldown:
-  Cooldown: '35S'
+  Cooldown: '30S'
 Message:
   Message: '%prefix% &6Flames erupt around you!'
 Sound:
@@ -11,8 +11,8 @@ Sound:
   Volume: 1
 Effects:
   STRENGTH:
-    Amplifier: 2
-    Duration: 6
+    Amplifier: 1
+    Duration: 8
   SPEED:
     Amplifier: 2
     Duration: 8

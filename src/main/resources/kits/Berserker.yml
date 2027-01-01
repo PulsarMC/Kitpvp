@@ -55,8 +55,7 @@ Inventory:
         UNBREAKING: 3
       CustomEnchantments:
         barbarian: 2
-        bleed: 3
-        bluntforce: 2
+        bleed: 2
         cleave: 2
         berserk: 2
         reaper: 1
